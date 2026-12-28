@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPv4 vs IPv6: IP Address Size, Classes and Notation</title>
+    <meta name="description" content="IPv4 and IPv6 from the IETF standards: 32-bit vs 128-bit addresses, notation, classes A, B and C, private ranges, loopback, CIDR /24 and key differences.">
+    <meta name="keywords" content="ipv4 vs ipv6, difference between ipv4 and ipv6, ip address classes, private ip address range, ipv6 address length, loopback address, cidr notation, computer awareness networking">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html">
+    <meta property="og:title" content="IPv4 vs IPv6: IP Address Size, Classes and Notation">
+    <meta property="og:description" content="IPv4 and IPv6 from the IETF standards: 32-bit vs 128-bit addresses, notation, classes A, B and C, private ranges, loopback, CIDR /24 and key differences.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask",
+  "description": "IPv4 and IPv6 from the IETF standards: 32-bit vs 128-bit addresses, notation, classes A, B and C, private ranges, loopback, CIDR /24 and key differences.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://www.rfc-editor.org/rfc/rfc791",
+    "https://www.rfc-editor.org/rfc/rfc8200",
+    "https://www.rfc-editor.org/rfc/rfc4291",
+    "https://www.rfc-editor.org/rfc/rfc1918",
+    "https://www.rfc-editor.org/rfc/rfc6890",
+    "https://www.rfc-editor.org/rfc/rfc4632"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask",
+      "item": "https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why was IPv6 needed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IPv4 addresses are 32 bits long, which allows 2³² = 4,294,967,296 addresses in total. IPv6 uses 128 bits, which RFC 8200 says supports more levels of hierarchy, far more addressable nodes and simpler autoconfiguration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is 127.0.0.1 the only loopback address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. RFC 6890 lists the whole block 127.0.0.0/8 as loopback. 127.0.0.1 is one address inside that block."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are address classes still used?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for routing. CIDR (RFC 4632) replaced the three class sizes with prefixes of any length, written with a slash, such as /16 or /24. The old A, B and C ranges still appear in exam questions."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask</span>
+            </div>
+            <h1>IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask</h1>
+            <p class="page-subtitle">IPv4 32 bits, IPv6 128 bits • 192.168.1.1 vs 2001:DB8::8:800:200C:417A • Class A 0–127, B 128–191, C 192–223 • Private 10/8, 172.16/12, 192.168/16 • Loopback 127.0.0.0/8 and ::1</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-28</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">What an IP Address Is</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>The Internet Protocol gives each network interface a numeric address. There are two versions: IPv4, specified in RFC 791 (September 1981), and IPv6, whose current specification is RFC 8200.</p>
+<p>An IPv4 address is <strong>32 bits</strong> long, made of four octets of 8 bits each. It is written as four decimal numbers separated by dots, such as 192.168.1.1.</p>
+<p>Each octet holds 8 bits, so each of the four numbers runs from 0 to 2⁸ − 1 = 255. So a number such as 256 or 300 cannot be one of the four parts.</p>
+<p>With 32 bits there are 2³² = 4,294,967,296 possible IPv4 addresses, about 4.3 billion.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">How IPv4 and IPv6 Differ</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Feature</th><th>IPv4</th><th>IPv6</th></tr></thead>
+<tbody>
+<tr><td>Address length</td><td>32 bits (4 octets)</td><td>128 bits</td></tr>
+<tr><td>Written as</td><td>Four decimal numbers with dots: 192.168.1.1</td><td>Eight 16-bit hexadecimal groups with colons: 2001:DB8::8:800:200C:417A</td></tr>
+<tr><td>Loopback</td><td>127.0.0.0/8 block</td><td>::1</td></tr>
+<tr><td>Broadcast</td><td>Yes, for example 255.255.255.255</td><td>None; multicast is used instead</td></tr>
+<tr><td>Anycast</td><td>Not in the RFC 791 address formats</td><td>Defined as a new address type</td></tr>
+<tr><td>Hop counter</td><td>Time to Live (TTL)</td><td>Hop Limit</td></tr>
+<tr><td>Fragmentation</td><td>Sender and routers</td><td>Only the source node</td></tr>
+<tr><td>Header</td><td>The original IPv4 header</td><td>Some IPv4 fields dropped or made optional</td></tr>
+<tr><td>New in IPv6</td><td>-</td><td>Flow labels; authentication and privacy extensions</td></tr>
+</tbody></table></div>
+<p>Both versions put an upper limit on how long a packet can live. IPv4 carries a Time to Live field, and a datagram whose TTL reaches zero before it arrives is destroyed. IPv6 renames the idea Hop Limit: each node that forwards the packet lowers it by 1, and the packet is discarded when it reaches zero. IPv6 also moves fragmentation to the source node, so routers along the path no longer split packets.</p>
+<p>The jump from 32 to 128 bits is much larger than it looks: 2¹²⁸ is 2⁹⁶ times 2³², roughly 7.9 × 10²⁸ times as many addresses as IPv4.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Writing IPv6 Addresses</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>An IPv6 address is 128 bits divided into eight pieces of 16 bits each (128 ÷ 16 = 8). Each piece is written as one to four hexadecimal digits, and the pieces are separated by colons, in the form x:x:x:x:x:x:x:x. For example, ABCD:EF01:2345:6789:ABCD:EF01:2345:6789.</p>
+<p>Two rules shorten the address. First, leading zeros inside a piece may be dropped, so 0DB8 can be written DB8, but every piece needs at least one digit. Second, a double colon <strong>::</strong> replaces one or more whole groups of zeros, and it may appear <strong>only once</strong> in an address. It can also compress zeros at the start or end of an address.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Full form</th><th>Compressed</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>2001:DB8:0:0:8:800:200C:417A</td><td>2001:DB8::8:800:200C:417A</td><td>A unicast address</td></tr>
+<tr><td>FF01:0:0:0:0:0:0:101</td><td>FF01::101</td><td>A multicast address</td></tr>
+<tr><td>0:0:0:0:0:0:0:1</td><td>::1</td><td>Loopback</td></tr>
+<tr><td>0:0:0:0:0:0:0:0</td><td>::</td><td>Unspecified address</td></tr>
+</tbody></table></div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">IPv4 Classes A, B and C</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>RFC 791 split an IPv4 address into a network number followed by a local address, and defined three classes by their first bits. The first bits fix the range of the first octet, which is how exam questions identify a class.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Class</th><th>First bits</th><th>Network bits</th><th>Local (host) bits</th><th>First octet</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>0</td><td>7</td><td>24</td><td>0–127</td></tr>
+<tr><td>B</td><td>10</td><td>14</td><td>16</td><td>128–191</td></tr>
+<tr><td>C</td><td>110</td><td>21</td><td>8</td><td>192–223</td></tr>
+</tbody></table></div>
+<p>A first bit of 0 allows first octets from 0 up to 2⁷ − 1 = 127, the class A range.</p>
+<p>Starting with 10 allows 128 up to 128 + 64 − 1 = 191, the class B range.</p>
+<p>Starting with 110 allows 192 up to 128 + 64 + 32 − 1 = 223, the class C range.</p>
+<p>Above class C, RFC 6890 lists 240.0.0.0/4 as reserved and 255.255.255.255 as the limited broadcast address.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Private, Loopback and Special Addresses</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>Some IPv4 blocks are set aside for special uses. RFC 1918 reserves three blocks for private internets, and RFC 6890 lists the other special-purpose blocks.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Range</th><th>Prefix</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>10.0.0.0 – 10.255.255.255</td><td>10/8</td><td>Private</td></tr>
+<tr><td>172.16.0.0 – 172.31.255.255</td><td>172.16/12</td><td>Private</td></tr>
+<tr><td>192.168.0.0 – 192.168.255.255</td><td>192.168/16</td><td>Private</td></tr>
+<tr><td>127.0.0.0/8</td><td></td><td>Loopback</td></tr>
+<tr><td>169.254.0.0/16</td><td></td><td>Link local</td></tr>
+<tr><td>240.0.0.0/4</td><td></td><td>Reserved</td></tr>
+<tr><td>255.255.255.255</td><td>/32</td><td>Limited broadcast</td></tr>
+</tbody></table></div>
+<p>Note where the middle private block ends: 172.31.255.255. An address such as 172.32.0.1 is outside it.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">CIDR and Subnet Masks</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<p>Classes allowed only three network sizes. Classless Inter-domain Routing (CIDR), described in RFC 4632, replaced them with prefixes of any length. A prefix is written as an address, a slash and the number of bits that form the network part, from 0 to 32.</p>
+<p>So the old class B network 172.16.0.0 with mask 255.255.0.0 becomes 172.16.0.0/16: the first 16 bits of the mask are ones. The class C network 192.168.99.0 becomes 192.168.99.0/24.</p>
+<p>CIDR made address blocks more flexible. Where only three network sizes were available before, a prefix can now describe any power-of-two block from one address up to 2³² addresses.</p>
+<p>The bits that remain after the prefix number the hosts. A /24 leaves 32 − 24 = 8 bits, so the block holds 2⁸ = 256 addresses, matching the /24 row in RFC 4632's table. A /32 is a single address.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Pairs Exams Like to Swap</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+<ul>
+<li><strong>32 vs 128 bits:</strong> the IPv4 and IPv6 address lengths.</li>
+<li><strong>Dots vs colons:</strong> IPv4 uses decimal with dots; IPv6 uses hexadecimal with colons.</li>
+<li><strong>127.0.0.0/8 vs ::1:</strong> loopback in IPv4 and in IPv6.</li>
+<li><strong>Broadcast:</strong> exists in IPv4, absent in IPv6.</li>
+<li><strong>Anycast:</strong> a new address type in IPv6, delivered to the nearest of a group.</li>
+<li><strong>TTL vs Hop Limit:</strong> the same idea in IPv4 and IPv6.</li>
+<li><strong>172.16–172.31 vs 172.32:</strong> inside vs outside the private block.</li>
+</ul>
+<p>Related notes: <a href="internet-protocols.html">HTTP, FTP, SMTP, POP3 and IMAP</a>, <a href="networking-devices.html">networking devices</a>, <a href="computer-networks-lan-man-wan.html">LAN, MAN and WAN</a> and <a href="number-system-conversion.html">binary and hexadecimal conversion</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> How many bits are there in an IPv6 address? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) 32</label>
+                            <label><input type="radio" name="q1" value="b"> (b) 64</label>
+                            <label><input type="radio" name="q1" value="c"> (c) 128</label>
+                            <label><input type="radio" name="q1" value="d"> (d) 256</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (c) 128</p>
+                            <p><strong>💡 Explanation:</strong> RFC 8200 says IPv6 increases the IP address size from 32 bits to 128 bits.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Which of these is a private IPv4 address under RFC 1918? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) 172.32.1.1</label>
+                            <label><input type="radio" name="q2" value="b"> (b) 192.168.10.5</label>
+                            <label><input type="radio" name="q2" value="c"> (c) 11.0.0.1</label>
+                            <label><input type="radio" name="q2" value="d"> (d) 193.168.1.1</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (b) 192.168.10.5</p>
+                            <p><strong>💡 Explanation:</strong> 192.168.10.5 lies inside the private block 192.168.0.0 to 192.168.255.255. The address 172.32.1.1 falls just outside the block that ends at 172.31.255.255, and the other two are not in any private block.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> What is the IPv6 loopback address? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) 127.0.0.1</label>
+                            <label><input type="radio" name="q3" value="b"> (b) ::</label>
+                            <label><input type="radio" name="q3" value="c"> (c) ::1</label>
+                            <label><input type="radio" name="q3" value="d"> (d) FF01::1</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (c) ::1</p>
+                            <p><strong>💡 Explanation:</strong> RFC 4291 gives ::1 as the IPv6 loopback address. :: is the unspecified address, and 127.0.0.0/8 is the IPv4 loopback block.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Which address type does IPv6 NOT have? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) Unicast</label>
+                            <label><input type="radio" name="q4" value="b"> (b) Multicast</label>
+                            <label><input type="radio" name="q4" value="c"> (c) Anycast</label>
+                            <label><input type="radio" name="q4" value="d"> (d) Broadcast</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) Broadcast</p>
+                            <p><strong>💡 Explanation:</strong> RFC 4291 states there are no broadcast addresses in IPv6; multicast takes over their function.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> An IPv4 address with first octet 150 belongs to which classful range? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Class A</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Class B</label>
+                            <label><input type="radio" name="q5" value="c"> (c) Class C</label>
+                            <label><input type="radio" name="q5" value="d"> (d) Reserved</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) Class B</p>
+                            <p><strong>💡 Explanation:</strong> Class B addresses start with the bits 10, which gives a first octet from 128 to 191. 150 falls in that range.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> How many addresses does a /24 IPv4 block contain? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) 24</label>
+                            <label><input type="radio" name="q6" value="b"> (b) 254</label>
+                            <label><input type="radio" name="q6" value="c"> (c) 256</label>
+                            <label><input type="radio" name="q6" value="d"> (d) 65,536</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) 256</p>
+                            <p><strong>💡 Explanation:</strong> A /24 fixes 24 of the 32 bits, leaving 8: 2⁸ = 256 addresses, as RFC 4632&#x27;s table shows.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <h3>Why was IPv6 needed?</h3>
+                    <p>IPv4 addresses are 32 bits long, which allows 2³² = 4,294,967,296 addresses in total. IPv6 uses 128 bits, which RFC 8200 says supports more levels of hierarchy, far more addressable nodes and simpler autoconfiguration.</p>
+                    <h3>Is 127.0.0.1 the only loopback address?</h3>
+                    <p>No. RFC 6890 lists the whole block 127.0.0.0/8 as loopback. 127.0.0.1 is one address inside that block.</p>
+                    <h3>Are address classes still used?</h3>
+                    <p>Not for routing. CIDR (RFC 4632) replaced the three class sizes with prefixes of any length, written with a slash, such as /16 or /24. The old A, B and C ranges still appear in exam questions.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc791" rel="noopener">RFC 791: Internet Protocol</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: IPv4 address length and the class a, b and c formats; the Time to Live field..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc8200" rel="noopener">RFC 8200: Internet Protocol, Version 6 (IPv6) Specification</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: the changes from IPv4 to IPv6: address size, header simplification, flow labels, the Hop Limit field and source-only fragmentation..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc4291" rel="noopener">RFC 4291: IP Version 6 Addressing Architecture</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: IPv6 address types, the absence of broadcast, the text notation, :: compression and the loopback and unspecified addresses..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc1918" rel="noopener">RFC 1918: Address Allocation for Private Internets</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: the three private IPv4 address blocks..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc6890" rel="noopener">RFC 6890: Special-Purpose IP Address Registries</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: the loopback, link-local, reserved and limited broadcast IPv4 blocks..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc4632" rel="noopener">RFC 4632: Classless Inter-domain Routing (CIDR)</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: CIDR slash notation, the class B and C examples and the /24 block size..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 8 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="11">
+            <button class="section-header" onclick="toggleSection(11)" aria-expanded="true" aria-controls="section-11">
+                <span class="section-number">11.</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-11">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="computer-networks-lan-man-wan.html">Computer Networks: LAN, MAN, WAN and PAN</a></li>
+                        <li><a href="network-topologies.html">Network Topologies: Bus, Star, Ring, Mesh</a></li>
+                        <li><a href="transmission-media.html">Transmission Media: Wired and Wireless</a></li>
+                        <li><a href="networking-devices.html">Hub, Switch, Router, Modem and Gateway</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="windows-keyboard-shortcuts.html" class="nav-btn">← Windows Keyboard Shortcuts: Windows Key Combinations, Alt and Ctrl Shortcuts, File Explorer and Screenshot Keys</a>
+            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
+            <a href="internet-protocols.html" class="nav-btn">Internet Protocols HTTP, HTTPS, FTP, SMTP, POP3, IMAP and DNS: What Each Does and Its Default Port →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
