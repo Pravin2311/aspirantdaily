@@ -87,6 +87,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 286,
+          "post": 103,
+          "expected_from_site_trend": 9440.3,
+          "z": -96.1
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 13.328671328671328,
+          "post": 18.25242718446602
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 1,
+              "impressions": 315
+            },
+            "control": {
+              "clicks": 45,
+              "impressions": 998
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 286,
+          "post": 104,
+          "expected_from_site_trend": 10119.5,
+          "z": -99.56
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 13.328671328671328,
+          "post": 18.16346153846154
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 1,
+              "impressions": 706
+            },
+            "control": {
+              "clicks": 130,
+              "impressions": 4936
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -171,6 +275,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 18,
+          "post": 105,
+          "expected_from_site_trend": 16.7,
+          "z": 21.59
+        },
+        "impressions": {
+          "pre": 1308,
+          "post": 33596,
+          "expected_from_site_trend": 8138.7,
+          "z": 282.19
+        },
+        "ctr": {
+          "pre": 0.013761467889908258,
+          "post": 0.003125372068103346
+        },
+        "position": {
+          "pre": 11.022935779816514,
+          "post": 14.558935587569948
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 46,
+              "impressions": 1313
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          }
+        },
+        "verdict": "better than the site trend predicts (not proof of cause)"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 18,
+          "post": 115,
+          "expected_from_site_trend": 18.0,
+          "z": 22.86
+        },
+        "impressions": {
+          "pre": 1308,
+          "post": 36003,
+          "expected_from_site_trend": 8138.7,
+          "z": 308.87
+        },
+        "ctr": {
+          "pre": 0.013761467889908258,
+          "post": 0.003194178262922534
+        },
+        "position": {
+          "pre": 11.022935779816514,
+          "post": 14.631891786795546
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 131,
+              "impressions": 5642
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          }
+        },
+        "verdict": "better than the site trend predicts (not proof of cause)"
       }
     ]
   },
@@ -277,6 +485,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 104,
+          "post": 22,
+          "expected_from_site_trend": 2917.0,
+          "z": -53.6
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 12.23076923076923,
+          "post": 28.318181818181817
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 46,
+              "impressions": 1313
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 104,
+          "post": 22,
+          "expected_from_site_trend": 3126.5,
+          "z": -55.52
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 12.23076923076923,
+          "post": 28.318181818181817
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 131,
+              "impressions": 5642
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -359,6 +671,110 @@
             "control": {
               "clicks": 26,
               "impressions": 502
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 2,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 98,
+          "post": 233,
+          "expected_from_site_trend": 2717.8,
+          "z": -47.66
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.008583690987124463
+        },
+        "position": {
+          "pre": 8.36734693877551,
+          "post": 9.30901287553648
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 46,
+              "impressions": 1313
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 2,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 98,
+          "post": 263,
+          "expected_from_site_trend": 2911.8,
+          "z": -49.09
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0076045627376425855
+        },
+        "position": {
+          "pre": 8.36734693877551,
+          "post": 8.756653992395437
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 1
+            },
+            "control": {
+              "clicks": 131,
+              "impressions": 5641
             }
           }
         },
@@ -448,6 +864,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 3,
+          "post": 35,
+          "expected_from_site_trend": 77.6,
+          "z": -4.83
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 16.0,
+          "post": 52.05714285714286
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 46,
+              "impressions": 1313
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 3,
+          "post": 35,
+          "expected_from_site_trend": 83.1,
+          "z": -5.28
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 16.0,
+          "post": 52.05714285714286
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 131,
+              "impressions": 5642
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -530,6 +1050,110 @@
             "control": {
               "clicks": 26,
               "impressions": 497
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 26,
+          "post": 5,
+          "expected_from_site_trend": 684.9,
+          "z": -25.98
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 13.115384615384615,
+          "post": 10.8
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 10
+            },
+            "control": {
+              "clicks": 46,
+              "impressions": 1303
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 26,
+          "post": 5,
+          "expected_from_site_trend": 734.1,
+          "z": -26.91
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 13.115384615384615,
+          "post": 10.8
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 11
+            },
+            "control": {
+              "clicks": 131,
+              "impressions": 5631
             }
           }
         },
@@ -623,6 +1247,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 7,
+          "expected_from_site_trend": 12.2,
+          "z": -1.5
+        },
+        "impressions": {
+          "pre": 109,
+          "post": 561,
+          "expected_from_site_trend": 3020.8,
+          "z": -44.75
+        },
+        "ctr": {
+          "pre": 0.01834862385321101,
+          "post": 0.012477718360071301
+        },
+        "position": {
+          "pre": 13.889908256880734,
+          "post": 18.294117647058822
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 4,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 46,
+              "impressions": 1313
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-26",
+          "2026-11-22"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 7,
+          "expected_from_site_trend": 13.5,
+          "z": -1.77
+        },
+        "impressions": {
+          "pre": 109,
+          "post": 616,
+          "expected_from_site_trend": 3236.2,
+          "z": -46.06
+        },
+        "ctr": {
+          "pre": 0.01834862385321101,
+          "post": 0.011363636363636364
+        },
+        "position": {
+          "pre": 13.889908256880734,
+          "post": 18.337662337662337
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 9,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 2
+            },
+            "control": {
+              "clicks": 131,
+              "impressions": 5640
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -705,6 +1433,110 @@
             "control": {
               "clicks": 14,
               "impressions": 197
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-27",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 6,
+          "post": 2,
+          "expected_from_site_trend": 50.0,
+          "z": -6.79
+        },
+        "impressions": {
+          "pre": 87,
+          "post": 11,
+          "expected_from_site_trend": 2322.1,
+          "z": -47.96
+        },
+        "ctr": {
+          "pre": 0.06896551724137931,
+          "post": 0.18181818181818182
+        },
+        "position": {
+          "pre": 5.494252873563219,
+          "post": 6.7272727272727275
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-27",
+          "2026-11-23"
+        ],
+        "clicks": {
+          "pre": 6,
+          "post": 2,
+          "expected_from_site_trend": 58.0,
+          "z": -7.35
+        },
+        "impressions": {
+          "pre": 87,
+          "post": 12,
+          "expected_from_site_trend": 2578.0,
+          "z": -50.54
+        },
+        "ctr": {
+          "pre": 0.06896551724137931,
+          "post": 0.16666666666666666
+        },
+        "position": {
+          "pre": 5.494252873563219,
+          "post": 7.0
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
             }
           }
         },
@@ -795,6 +1627,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-27",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0
+        },
+        "position": {
+          "pre": null,
+          "post": null
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-27",
+          "2026-11-23"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0
+        },
+        "position": {
+          "pre": null,
+          "post": null
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -876,6 +1812,110 @@
             "control": {
               "clicks": 14,
               "impressions": 196
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-30",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 1,
+          "post": 6,
+          "expected_from_site_trend": 4.4,
+          "z": 0.76
+        },
+        "impressions": {
+          "pre": 230,
+          "post": 567,
+          "expected_from_site_trend": 5086.9,
+          "z": -63.37
+        },
+        "ctr": {
+          "pre": 0.004347826086956522,
+          "post": 0.010582010582010581
+        },
+        "position": {
+          "pre": 7.339130434782609,
+          "post": 7.462081128747795
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 1
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1007
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-30",
+          "2026-11-26"
+        ],
+        "clicks": {
+          "pre": 1,
+          "post": 7,
+          "expected_from_site_trend": 6.4,
+          "z": 0.24
+        },
+        "impressions": {
+          "pre": 230,
+          "post": 826,
+          "expected_from_site_trend": 6326.5,
+          "z": -69.15
+        },
+        "ctr": {
+          "pre": 0.004347826086956522,
+          "post": 0.00847457627118644
+        },
+        "position": {
+          "pre": 7.339130434782609,
+          "post": 7.296610169491525
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 1,
+              "impressions": 19
+            },
+            "control": {
+              "clicks": 118,
+              "impressions": 5318
             }
           }
         },
@@ -966,6 +2006,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-30",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 21,
+          "post": 94,
+          "expected_from_site_trend": 16.5,
+          "z": 19.08
+        },
+        "impressions": {
+          "pre": 1682,
+          "post": 32394,
+          "expected_from_site_trend": 5046.0,
+          "z": 384.99
+        },
+        "ctr": {
+          "pre": 0.01248513674197384,
+          "post": 0.002901771933074026
+        },
+        "position": {
+          "pre": 11.540428061831154,
+          "post": 14.72399209730197
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 34,
+              "impressions": 1008
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-30",
+          "2026-11-26"
+        ],
+        "clicks": {
+          "pre": 21,
+          "post": 135,
+          "expected_from_site_trend": 21.0,
+          "z": 24.88
+        },
+        "impressions": {
+          "pre": 1682,
+          "post": 40398,
+          "expected_from_site_trend": 5046.0,
+          "z": 497.67
+        },
+        "ctr": {
+          "pre": 0.01248513674197384,
+          "post": 0.0033417495915639387
+        },
+        "position": {
+          "pre": 11.540428061831154,
+          "post": 14.736521609980691
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 119,
+              "impressions": 5337
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          }
+        },
+        "verdict": "better than the site trend predicts (not proof of cause)"
       }
     ]
   },
@@ -1047,6 +2191,110 @@
             "control": {
               "clicks": 14,
               "impressions": 197
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1,
+          "post": 4,
+          "expected_from_site_trend": 17.3,
+          "z": -3.19
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 68.0,
+          "post": 50.5
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1,
+          "post": 4,
+          "expected_from_site_trend": 22.3,
+          "z": -3.88
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 68.0,
+          "post": 50.5
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
             }
           }
         },
@@ -1136,6 +2384,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 43,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 8.488372093023257
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 43,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 8.488372093023257
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -1221,6 +2573,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 85,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 7.682352941176471
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 85,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 7.682352941176471
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -1302,6 +2758,110 @@
             "control": {
               "clicks": 14,
               "impressions": 192
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 8,
+          "post": 9,
+          "expected_from_site_trend": 40.5,
+          "z": -4.95
+        },
+        "impressions": {
+          "pre": 387,
+          "post": 448,
+          "expected_from_site_trend": 8341.4,
+          "z": -86.43
+        },
+        "ctr": {
+          "pre": 0.020671834625323,
+          "post": 0.020089285714285716
+        },
+        "position": {
+          "pre": 11.219638242894057,
+          "post": 12.033482142857142
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 10
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 998
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 8,
+          "post": 13,
+          "expected_from_site_trend": 62.5,
+          "z": -6.26
+        },
+        "impressions": {
+          "pre": 387,
+          "post": 636,
+          "expected_from_site_trend": 10763.9,
+          "z": -97.62
+        },
+        "ctr": {
+          "pre": 0.020671834625323,
+          "post": 0.020440251572327043
+        },
+        "position": {
+          "pre": 11.219638242894057,
+          "post": 11.926100628930818
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 10
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5327
             }
           }
         },
@@ -1393,6 +2953,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 35,
+          "expected_from_site_trend": 5.0,
+          "z": 13.42
+        },
+        "impressions": {
+          "pre": 193,
+          "post": 21065,
+          "expected_from_site_trend": 1257.5,
+          "z": 558.57
+        },
+        "ctr": {
+          "pre": 0.010362694300518135,
+          "post": 0.001661523854735343
+        },
+        "position": {
+          "pre": 8.813471502590673,
+          "post": 9.996202231189177
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 16,
+              "impressions": 342
+            },
+            "control": {
+              "clicks": 18,
+              "impressions": 666
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 55,
+          "expected_from_site_trend": 7.5,
+          "z": 17.28
+        },
+        "impressions": {
+          "pre": 193,
+          "post": 26617,
+          "expected_from_site_trend": 1695.7,
+          "z": 605.2
+        },
+        "ctr": {
+          "pre": 0.010362694300518135,
+          "post": 0.002066348574219484
+        },
+        "position": {
+          "pre": 8.813471502590673,
+          "post": 9.994439643836646
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 56,
+              "impressions": 2390
+            },
+            "control": {
+              "clicks": 63,
+              "impressions": 2947
+            }
+          }
+        },
+        "verdict": "better than the site trend predicts (not proof of cause)"
       }
     ]
   },
@@ -1474,6 +3138,110 @@
             "control": {
               "clicks": 14,
               "impressions": 197
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 45,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 29.555555555555557
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1008
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 0,
+          "post": 59,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "ctr": {
+          "pre": 0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": null,
+          "post": 27.52542372881356
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5337
             }
           }
         },
@@ -1560,6 +3328,110 @@
             "control": {
               "clicks": 14,
               "impressions": 196
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1,
+          "post": 2,
+          "expected_from_site_trend": 17.3,
+          "z": -3.68
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 9.0,
+          "post": 2.5
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 6
+            },
+            "control": {
+              "clicks": 34,
+              "impressions": 1002
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1,
+          "post": 2,
+          "expected_from_site_trend": 22.3,
+          "z": -4.3
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 9.0,
+          "post": 2.5
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 13
+            },
+            "control": {
+              "clicks": 119,
+              "impressions": 5324
             }
           }
         },
@@ -1651,6 +3523,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 4,
+          "post": 30,
+          "expected_from_site_trend": 12.0,
+          "z": 5.2
+        },
+        "impressions": {
+          "pre": 540,
+          "post": 7325,
+          "expected_from_site_trend": 10154.7,
+          "z": -28.08
+        },
+        "ctr": {
+          "pre": 0.007407407407407408,
+          "post": 0.004095563139931741
+        },
+        "position": {
+          "pre": 11.653703703703703,
+          "post": 11.356723549488054
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 12,
+              "impressions": 314
+            },
+            "control": {
+              "clicks": 22,
+              "impressions": 694
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-10-31",
+          "2026-11-27"
+        ],
+        "clicks": {
+          "pre": 4,
+          "post": 48,
+          "expected_from_site_trend": 18.0,
+          "z": 7.07
+        },
+        "impressions": {
+          "pre": 540,
+          "post": 9147,
+          "expected_from_site_trend": 13254.5,
+          "z": -35.68
+        },
+        "ctr": {
+          "pre": 0.007407407407407408,
+          "post": 0.005247622171203673
+        },
+        "position": {
+          "pre": 11.653703703703703,
+          "post": 11.55602929922379
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 57,
+              "impressions": 2092
+            },
+            "control": {
+              "clicks": 62,
+              "impressions": 3245
+            }
+          }
+        },
+        "verdict": "better than the site trend predicts (not proof of cause)"
       }
     ]
   },
@@ -1728,6 +3704,110 @@
           }
         },
         "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-01",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 5,
+          "post": 10,
+          "expected_from_site_trend": 18.3,
+          "z": -1.95
+        },
+        "impressions": {
+          "pre": 421,
+          "post": 972,
+          "expected_from_site_trend": 7400.6,
+          "z": -74.73
+        },
+        "ctr": {
+          "pre": 0.011876484560570071,
+          "post": 0.0102880658436214
+        },
+        "position": {
+          "pre": 11.779097387173397,
+          "post": 12.738683127572017
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 3,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 4,
+              "impressions": 57
+            },
+            "control": {
+              "clicks": 30,
+              "impressions": 951
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-01",
+          "2026-11-28"
+        ],
+        "clicks": {
+          "pre": 5,
+          "post": 20,
+          "expected_from_site_trend": 27.9,
+          "z": -1.49
+        },
+        "impressions": {
+          "pre": 421,
+          "post": 1419,
+          "expected_from_site_trend": 10051.5,
+          "z": -86.1
+        },
+        "ctr": {
+          "pre": 0.011876484560570071,
+          "post": 0.014094432699083862
+        },
+        "position": {
+          "pre": 11.779097387173397,
+          "post": 13.203664552501762
+        },
+        "bing": {
+          "pre_weeks": 0,
+          "post_weeks": 8,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 0,
+              "impressions": 0
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 11,
+              "impressions": 119
+            },
+            "control": {
+              "clicks": 108,
+              "impressions": 5218
+            }
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
       }
     ]
   },
@@ -1762,7 +3842,129 @@
         "clicks": 12,
         "impressions": 305
       }
-    }
+    },
+    "evaluations": [
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-10",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 789,
+          "post": 974,
+          "expected_from_site_trend": 1136.7,
+          "z": -4.83
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 14.711026615969581,
+          "post": 17.130390143737166
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 1,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 16,
+              "impressions": 608
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-10",
+          "2026-12-07"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 1,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 789,
+          "post": 1980,
+          "expected_from_site_trend": 2903.0,
+          "z": -17.13
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.000505050505050505
+        },
+        "position": {
+          "pre": 14.711026615969581,
+          "post": 17.058585858585857
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 6,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 101,
+              "impressions": 4937
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      }
+    ]
   },
   {
     "id": "2026-11-07-trig-table-title",
@@ -1771,7 +3973,7 @@
       "670e595"
     ],
     "pages_regex": "^/study/quant/trigonometric-ratios-table\\.html$",
-    "change": "Title 'Trigonometric Ratios Table for 0° to 90° | AspirantDaily' -> 'Trigonometry Table: sin, cos, tan Values for 0° to 90°'; description reworded to lead with 'Trigonometry table of sin, cos, tan...'. Body unchanged.",
+    "change": "Title 'Trigonometric Ratios Table for 0\u00b0 to 90\u00b0 | AspirantDaily' -> 'Trigonometry Table: sin, cos, tan Values for 0\u00b0 to 90\u00b0'; description reworded to lead with 'Trigonometry table of sin, cos, tan...'. Body unchanged.",
     "hypothesis": "The page ranks 1-5 for trigonometry table queries (about 85 impressions in 28 days) but got 0 clicks. Leading with the searchers' words 'trigonometry table' and 'sin, cos, tan' should raise CTR.",
     "metric": "ctr",
     "secondary_metrics": [
@@ -1796,7 +3998,129 @@
         "clicks": 12,
         "impressions": 305
       }
-    }
+    },
+    "evaluations": [
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-10",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 1,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 164,
+          "post": 248,
+          "expected_from_site_trend": 234.0,
+          "z": 0.92
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.004032258064516129
+        },
+        "position": {
+          "pre": 5.073170731707317,
+          "post": 8.306451612903226
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 1,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 16,
+              "impressions": 608
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-10",
+          "2026-12-07"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 2,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 164,
+          "post": 1341,
+          "expected_from_site_trend": 581.6,
+          "z": 31.49
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0014914243102162564
+        },
+        "position": {
+          "pre": 5.073170731707317,
+          "post": 8.583892617449665
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 6,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 101,
+              "impressions": 4937
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      }
+    ]
   },
   {
     "id": "2026-11-10-zero-click-retitles",
@@ -1830,7 +4154,129 @@
         "clicks": 11,
         "impressions": 301
       }
-    }
+    },
+    "evaluations": [
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-13",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1436,
+          "post": 842,
+          "expected_from_site_trend": 957.7,
+          "z": -3.74
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 10.004178272980502,
+          "post": 10.18289786223278
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 1,
+          "pre": {
+            "treatment": {
+              "clicks": 1,
+              "impressions": 4
+            },
+            "control": {
+              "clicks": 11,
+              "impressions": 301
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 9
+            },
+            "control": {
+              "clicks": 16,
+              "impressions": 599
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 1.5,
+            "z": -1.21
+          },
+          "impressions": {
+            "expected_from_site_trend": 8.0,
+            "z": 0.37
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-13",
+          "2026-12-10"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 4,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 1436,
+          "post": 2466,
+          "expected_from_site_trend": 3942.6,
+          "z": -23.52
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0016220600162206002
+        },
+        "position": {
+          "pre": 10.004178272980502,
+          "post": 11.248175182481752
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 6,
+          "pre": {
+            "treatment": {
+              "clicks": 1,
+              "impressions": 4
+            },
+            "control": {
+              "clicks": 11,
+              "impressions": 301
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 132
+            },
+            "control": {
+              "clicks": 101,
+              "impressions": 4805
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 9.2,
+            "z": -3.03
+          },
+          "impressions": {
+            "expected_from_site_trend": 63.9,
+            "z": 8.53
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      }
+    ]
   },
   {
     "id": "2026-11-10-formula-retitles",
@@ -1853,7 +4299,140 @@
     "status": "running",
     "confounders": "Most impressions come from anonymised queries, so the visible 'formula' queries may not represent them. Pages are in 2026-10-28-study-series-nav; pipeline reshuffles prev/next links.",
     "next_action": "On 2026-12-08 compare CTR and clicks with the baseline; if CTR is still under 1% at position <= 10, check the SERP for a featured snippet or image pack.",
-    "holds_back": false
+    "holds_back": false,
+    "bing_baseline": {
+      "weeks": 1,
+      "treatment": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "control": {
+        "clicks": 12,
+        "impressions": 305
+      }
+    },
+    "evaluations": [
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-13",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 0,
+          "expected_from_site_trend": 0.8,
+          "z": -0.89
+        },
+        "impressions": {
+          "pre": 1679,
+          "post": 355,
+          "expected_from_site_trend": 1193.7,
+          "z": -24.28
+        },
+        "ctr": {
+          "pre": 0.0011911852293031567,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 8.329958308516975,
+          "post": 9.966197183098592
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 1,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 16,
+              "impressions": 608
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-13",
+          "2026-12-10"
+        ],
+        "clicks": {
+          "pre": 2,
+          "post": 0,
+          "expected_from_site_trend": 4.4,
+          "z": -2.1
+        },
+        "impressions": {
+          "pre": 1679,
+          "post": 887,
+          "expected_from_site_trend": 4865.9,
+          "z": -57.04
+        },
+        "ctr": {
+          "pre": 0.0011911852293031567,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 8.329958308516975,
+          "post": 11.305524239007891
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 6,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 27
+            },
+            "control": {
+              "clicks": 101,
+              "impressions": 4910
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      }
+    ]
   },
   {
     "id": "2026-11-10-memory-units-after-yb",
@@ -1876,6 +4455,139 @@
     "status": "running",
     "confounders": "Very low volume; pipeline re-render also reshuffled prev/next links in the computer series.",
     "next_action": "On 2026-12-08 check position for the 'yb' query cluster and clicks; low volume means a directional read only.",
-    "holds_back": false
+    "holds_back": false,
+    "bing_baseline": {
+      "weeks": 1,
+      "treatment": {
+        "clicks": 0,
+        "impressions": 0
+      },
+      "control": {
+        "clicks": 12,
+        "impressions": 305
+      }
+    },
+    "evaluations": [
+      {
+        "run_date": "2026-11-23",
+        "post_window": [
+          "2026-11-13",
+          "2026-11-20"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 114,
+          "post": 171,
+          "expected_from_site_trend": 74.6,
+          "z": 11.17
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 8.280701754385966,
+          "post": 8.146198830409357
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 1,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 16,
+              "impressions": 608
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      },
+      {
+        "run_date": "2026-12-28",
+        "post_window": [
+          "2026-11-13",
+          "2026-12-10"
+        ],
+        "clicks": {
+          "pre": 0,
+          "post": 0,
+          "expected_from_site_trend": 0.0,
+          "z": 0
+        },
+        "impressions": {
+          "pre": 114,
+          "post": 422,
+          "expected_from_site_trend": 301.9,
+          "z": 6.91
+        },
+        "ctr": {
+          "pre": 0.0,
+          "post": 0.0
+        },
+        "position": {
+          "pre": 8.280701754385966,
+          "post": 9.118483412322275
+        },
+        "bing": {
+          "pre_weeks": 1,
+          "post_weeks": 6,
+          "pre": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 12,
+              "impressions": 305
+            }
+          },
+          "post": {
+            "treatment": {
+              "clicks": 0,
+              "impressions": 0
+            },
+            "control": {
+              "clicks": 101,
+              "impressions": 4937
+            }
+          },
+          "clicks": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          },
+          "impressions": {
+            "expected_from_site_trend": 0.0,
+            "z": 0
+          }
+        },
+        "verdict": "interim -- not conclusive yet"
+      }
+    ]
   }
 ]
