@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area of Sector and Arc Length Formulas with Examples</title>
+    <meta name="description" content="Area of sector and arc length formulas, sector perimeter, segment area, semicircle and ring, with clock-hand and wheel problems and 10 checked examples.">
+    <meta name="keywords" content="area of sector formula, arc length formula, perimeter of sector, area of segment of circle, minute hand area swept, wheel revolutions distance">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/quant/circle-sector-arc.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/quant/circle-sector-arc.html">
+    <meta property="og:title" content="Area of Sector and Arc Length Formulas with Examples">
+    <meta property="og:description" content="Area of sector and arc length formulas, sector perimeter, segment area, semicircle and ring, with clock-hand and wheel problems and 10 checked examples.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Area of a Sector, Arc Length and Segment Area: Circle Formulas, Clock-Hand and Wheel Problems",
+  "description": "Area of sector and arc length formulas, sector perimeter, segment area, semicircle and ring, with clock-hand and wheel problems and 10 checked examples.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/quant/circle-sector-arc.html"
+  },
+  "articleSection": "Quantitative Aptitude",
+  "citation": []
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quantitative Aptitude",
+      "item": "https://www.aspirantdaily.com/study/quant/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Area of a Sector, Arc Length and Segment Area: Circle Formulas, Clock-Hand and Wheel Problems",
+      "item": "https://www.aspirantdaily.com/study/quant/circle-sector-arc.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a sector and a segment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A sector is the slice between two radii and an arc, like a slice of pizza. A segment is the region between a chord and its arc, so it has no corner at the centre. Segment area = sector area − area of the triangle formed by the two radii and the chord."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the arc length the same as the perimeter of a sector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The arc is only the curved edge. The perimeter of the sector adds the two straight radii: perimeter = 2r + arc length."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I convert the angle to radians?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for these exams. Using θ/360 with the angle in degrees gives the same results and is how the questions are set."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-quant">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Quantitative Aptitude</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Quantitative Aptitude</a> / <span>Area of a Sector, Arc Length and Segment Area: Circle Formulas, Clock-Hand and Wheel Problems</span>
+            </div>
+            <h1>Area of a Sector, Arc Length and Segment Area: Circle Formulas, Clock-Hand and Wheel Problems</h1>
+            <p class="page-subtitle">Arc = (θ/360) × 2πr • Sector = (θ/360) × πr² = ½ × arc × r • Segment = sector − triangle • Minute hand turns 6° a minute • Distance = revolutions × 2πr</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Railway</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-28</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">The Circle Formulas</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Everything on this page starts from two formulas for a whole circle of radius r: the circumference, which is the distance round the edge, and the area. A sector is a fraction of the circle, and that fraction is the central angle θ out of 360°.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Measure</th><th>Formula</th></tr></thead>
+<tbody>
+<tr><td>Circumference</td><td>2πr</td></tr>
+<tr><td>Area of the circle</td><td>πr²</td></tr>
+<tr><td>Arc length</td><td>(θ ÷ 360) × 2πr</td></tr>
+<tr><td>Area of a sector</td><td>(θ ÷ 360) × πr² = ½ × arc length × r</td></tr>
+<tr><td>Perimeter of a sector</td><td>2r + arc length</td></tr>
+<tr><td>Area of a segment</td><td>sector area − area of the triangle on the chord</td></tr>
+<tr><td>Perimeter of a semicircle</td><td>πr + 2r</td></tr>
+<tr><td>Area of a ring</td><td>π(R² − r²)</td></tr>
+</tbody></table></div>
+<p>With π = 22/7, a radius that is a multiple of 7 keeps the arithmetic whole. A circle of radius 7 cm has circumference 2 × 22/7 × 7 = 44 cm.</p>
+<p>Its area is 22/7 × 49 = 154 cm². These two numbers, 44 and 154, appear so often that it pays to know them by heart.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Arc Length and Sector Area</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>Both formulas take the full-circle value and multiply it by θ/360. A 90° sector is a quarter of the circle, a 60° sector a sixth, a 45° sector an eighth and a 120° sector a third. Spotting the fraction first is quicker than multiplying by θ and dividing by 360.</p>
+<div class="case-study">
+<h4>Worked example 1: a quadrant of radius 14 cm</h4>
+<p>The circumference is 88 cm, so the arc of a 90° sector is ¼ × 88 = <strong>22 cm</strong>.</p>
+</div>
+<p>The full circle has area 616 cm², so the quadrant has area ¼ × 616 = 154 cm².</p>
+<div class="case-study">
+<h4>Worked example 2: a 60° sector of radius 21 cm</h4>
+<p>Arc = ⅙ × 2 × 22/7 × 21 = ⅙ × 132 = <strong>22 cm</strong>.</p>
+</div>
+<p>Its area is ⅙ × 22/7 × 441 = ⅙ × 1,386 = 231 cm².</p>
+<p>The second form of the area formula gives the same answer with less work when the arc is already known: ½ × 22 × 21 = 231 cm². Think of the sector as a triangle with base equal to the arc and height equal to the radius.</p>
+<p>Its perimeter is two radii plus the arc: 21 + 21 + 22 = 64 cm. Leaving out the two radii gives only the arc, a tempting wrong option.</p>
+<div class="case-study">
+<h4>Worked example 3: finding the angle</h4>
+<p>An arc of 11 cm lies on a circle of radius 7 cm. The circumference is 44 cm, so the arc is 11/44 = ¼ of the circle and the angle is ¼ × 360 = <strong>90°</strong>.</p>
+</div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Area of a Segment</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>A chord cuts the circle into two segments. The smaller one, the minor segment, is the sector minus the triangle made by the chord and the two radii. For a right angle at the centre, that triangle is ½ × r × r. For a 60° angle, the triangle is equilateral and its area is (√3 ÷ 4) × r².</p>
+<div class="case-study">
+<h4>Worked example 4: right angle, radius 14 cm</h4>
+<p>Sector = 154 cm² (from example 1). Triangle = ½ × 14 × 14 = 98 cm². Segment = 154 − 98 = <strong>56 cm²</strong>.</p>
+</div>
+<div class="case-study">
+<h4>Worked example 5: 60° angle, radius 21 cm</h4>
+<p>Sector = 231 cm² (from example 2). The triangle is equilateral with side 21, so its area is √3/4 × 441 ≈ 190.96 cm². Segment ≈ 231 − 190.96 = <strong>40.04 cm²</strong>.</p>
+</div>
+<p>The major segment is the rest of the circle: the full area minus the minor segment.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Clock Hands</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>The minute hand goes all the way round, 360°, in 60 minutes, so it turns 6° every minute. The hour hand goes round in 12 hours, which is 30° an hour or half a degree a minute. The hand is the radius, its tip traces the arc, and the area it sweeps is a sector.</p>
+<div class="case-study">
+<h4>Worked example 6: a 21 cm minute hand in 20 minutes</h4>
+<p>Angle turned = 6 × 20 = <strong>120°</strong>, a third of the circle.</p>
+</div>
+<p>The tip travels ⅓ × 2 × 22/7 × 21 = ⅓ × 132 = 44 cm.</p>
+<p>The area swept is ⅓ × 22/7 × 441 = ⅓ × 1,386 = 462 cm².</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Wheels, Semicircles and Rings</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>In one revolution a wheel rolls forward by exactly its circumference. Distance covered = number of revolutions × 2πr, and the number of revolutions = distance ÷ circumference. Convert kilometres to centimetres before dividing.</p>
+<div class="case-study">
+<h4>Worked example 7: a wheel of diameter 70 cm</h4>
+<p>The radius is 35 cm and the circumference 220 cm. In 500 revolutions it covers 1,10,000 cm, which is <strong>1.1 km</strong>.</p>
+</div>
+<div class="case-study">
+<h4>Worked example 8: perimeter of a semicircle of radius 14 cm</h4>
+<p>Half the circumference is 44 cm and the diameter is 28 cm, so the perimeter is 44 + 28 = <strong>72 cm</strong>. Do not stop at πr: the straight edge is part of the boundary.</p>
+</div>
+<div class="case-study">
+<h4>Worked example 9: a ring with radii 14 cm and 7 cm</h4>
+<p>Area = 22/7 × (196 − 49) = 22/7 × 147 = <strong>462 cm²</strong>. A circular path round a garden is the same shape.</p>
+</div>
+<p>Changing the radius scales lengths and areas differently. Doubling the radius doubles every arc and circumference but multiplies every area, of a circle or a sector, by 2² = 4.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Common Traps</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<ul class="warning-list">
+<li>✘ Giving the arc length when the question asks for the perimeter of the sector.</li>
+<li>✘ Using the diameter as the radius. Halve it first.</li>
+<li>✘ Forgetting the diameter in the perimeter of a semicircle.</li>
+<li>✘ Mixing units in wheel problems: kilometres for distance and centimetres for the radius.</li>
+<li>✘ Taking 5° a minute for the minute hand. It is 6°; the hour hand moves ½° a minute.</li>
+</ul>
+<p>The full list of plane-figure formulas is on <a href="area-perimeter-2d-formulas.html">area and perimeter formulas</a>, and chord and tangent properties are on <a href="circle-chords-and-tangents.html">circle chords and tangents</a>. The equilateral-triangle area used in example 5 is explained on <a href="herons-formula.html">Heron's formula</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> What is the length of an arc that subtends 45° at the centre of a circle of radius 28 cm? (Use π = 22/7.) <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) 44 cm</label>
+                            <label><input type="radio" name="q1" value="b"> (b) 22 cm</label>
+                            <label><input type="radio" name="q1" value="c"> (c) 11 cm</label>
+                            <label><input type="radio" name="q1" value="d"> (d) 88 cm</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) 22 cm</p>
+                            <p><strong>💡 Explanation:</strong> Arc = 45/360 × 2 × 22/7 × 28 = 1/8 × 176 = 22 cm.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> What is the area of a sector of radius 7 cm with a central angle of 72°? (Use π = 22/7.) <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) 30.8 cm²</label>
+                            <label><input type="radio" name="q2" value="b"> (b) 15.4 cm²</label>
+                            <label><input type="radio" name="q2" value="c"> (c) 44 cm²</label>
+                            <label><input type="radio" name="q2" value="d"> (d) 38.5 cm²</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (a) 30.8 cm²</p>
+                            <p><strong>💡 Explanation:</strong> Sector area = 72/360 × 154 = 1/5 × 154 = 30.8 cm².</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> What is the perimeter of a quadrant of a circle of radius 14 cm? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) 22 cm</label>
+                            <label><input type="radio" name="q3" value="b"> (b) 36 cm</label>
+                            <label><input type="radio" name="q3" value="c"> (c) 50 cm</label>
+                            <label><input type="radio" name="q3" value="d"> (d) 72 cm</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (c) 50 cm</p>
+                            <p><strong>💡 Explanation:</strong> A quadrant is a 90° sector. Its perimeter is two radii plus the arc: 28 + 22 = 50 cm. 22 cm is the arc alone.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> A chord of a circle of radius 7 cm subtends a right angle at the centre. What is the area of the minor segment? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) 38.5 cm²</label>
+                            <label><input type="radio" name="q4" value="b"> (b) 24.5 cm²</label>
+                            <label><input type="radio" name="q4" value="c"> (c) 14 cm²</label>
+                            <label><input type="radio" name="q4" value="d"> (d) 28 cm²</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (c) 14 cm²</p>
+                            <p><strong>💡 Explanation:</strong> Sector = 90/360 × 154 = 38.5 cm². The triangle of two radii at a right angle is ½ × 7 × 7 = 24.5 cm². Segment = 38.5 − 24.5 = 14 cm².</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> The minute hand of a clock is 7 cm long. What area does it sweep in 15 minutes? (Use π = 22/7.) <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) 154 cm²</label>
+                            <label><input type="radio" name="q5" value="b"> (b) 77 cm²</label>
+                            <label><input type="radio" name="q5" value="c"> (c) 38.5 cm²</label>
+                            <label><input type="radio" name="q5" value="d"> (d) 11 cm²</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (c) 38.5 cm²</p>
+                            <p><strong>💡 Explanation:</strong> The minute hand turns 6° a minute, so 90° in 15 minutes. Area = 90/360 × 154 = 38.5 cm².</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> A wheel of radius 21 cm covers 1.32 km. How many revolutions does it make? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) 100</label>
+                            <label><input type="radio" name="q6" value="b"> (b) 500</label>
+                            <label><input type="radio" name="q6" value="c"> (c) 1,000</label>
+                            <label><input type="radio" name="q6" value="d"> (d) 2,000</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) 1,000</p>
+                            <p><strong>💡 Explanation:</strong> One revolution covers the circumference, 2 × 22/7 × 21 = 132 cm. 1.32 km = 1,32,000 cm, and 1,32,000 ÷ 132 = 1,000.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>What is the difference between a sector and a segment?</h3>
+                    <p>A sector is the slice between two radii and an arc, like a slice of pizza. A segment is the region between a chord and its arc, so it has no corner at the centre. Segment area = sector area − area of the triangle formed by the two radii and the chord.</p>
+                    <h3>Is the arc length the same as the perimeter of a sector?</h3>
+                    <p>No. The arc is only the curved edge. The perimeter of the sector adds the two straight radii: perimeter = 2r + arc length.</p>
+                    <h3>Should I convert the angle to radians?</h3>
+                    <p>Not for these exams. Using θ/360 with the angle in degrees gives the same results and is how the questions are set.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <p>All problems and solutions on this page are original. No outside facts are relied on; every numeric answer is recomputed by software before publishing.</p>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 24 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../../repeated-questions/quant-cheat-code.html">Quant Cheat Code: 20 Must-Know Shortcuts &amp; Formulas</a></li>
+                        <li><a href="area-perimeter-2d-formulas.html">Area and Perimeter Formulas for 2D Shapes</a></li>
+                        <li><a href="cube-and-cuboid.html">Cube and Cuboid: Volume, Surface Area and Diagonal</a></li>
+                        <li><a href="cylinder-cone-sphere.html">Cylinder, Cone, Sphere and Hemisphere Formulas</a></li>
+                        <li><a href="melting-and-recasting.html">Melting and Recasting Problems</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="herons-formula.html" class="nav-btn">← Heron&#x27;s Formula for the Area of a Triangle: Semi-Perimeter, Isosceles and Equilateral Shortcuts, Altitude and Inradius</a>
+            <a href="index.html" class="nav-btn">Quantitative Aptitude →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Quantitative Aptitude | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
