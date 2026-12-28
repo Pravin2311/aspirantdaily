@@ -22,9 +22,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Pages changed on different days (20-23 Oct); impressions are very small (single digits per page), so only large changes are readable. Apex-to-www consolidation is still moving impressions between URLs. 2026-11-04 (owner-approved): breadcrumb structured data fixed on indian-space-policy, one-nation-one-election, semiconductor-mission-india (incomplete microdata copy removed; JSON-LD middle step now the section index). Breadcrumb display in results may change from that date.",
-    "next_action": "Interim check weekly; decide after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -209,9 +209,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "This is a hygiene change; read it in the AdSense 'other domains' table, not in search metrics. Site-wide hygiene change: holds_back is false so it does not block page-level tests.",
-    "next_action": "Confirm in the next weekly report that other-domain ad page views are zero.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -420,9 +420,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-27",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Google's chosen canonical for this page is still the apex URL. Title only.",
-    "next_action": "Weekly interim; decide after 2026-11-27.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -610,9 +610,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-27",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Content and title changed together (deliberately, as one intent fix). Exam-season demand varies by month; compare with the site-wide control. 2026-10-24 (7cae31d): added a State PSC table (UPPSC PCS Prelims 6 Dec 2026, MPPSC, BPSC) and dateModified; title/description unchanged. Body content grew mid-test, so a click gain is not attributable to the title alone. 2026-11-01 (batch-015): new page exams/ibps-calendar-2026-27 targets IBPS exam-date queries that this page may also rank for; check whether bank-exam date impressions move to the new URL before reading a verdict. This page was not edited (the link-block guard skipped it).",
-    "next_action": "Weekly interim; re-check calendars for revisions monthly; decide after 2026-11-27.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -799,9 +799,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Separate from 2026-10-23-ca-fact-corrections (its baseline was already taken). Titles changed on two pages along with content. Very small impression counts. 2026-11-04 (owner-approved): breadcrumb structured data fixed on national-green-hydrogen-mission-india (incomplete microdata copy removed; JSON-LD middle step now the section index). Breadcrumb display in results may change from that date.",
-    "next_action": "Weekly interim; decide after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -989,9 +989,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Descriptions and one title (deepfake) changed along with content. The start-up, UCC and budget pages are in the same commit as this entry. Very small impression counts per page. 2026-11-04 (owner-approved): breadcrumb structured data fixed on chandrayan-updates, digital-personal-data-protection-act, india-usa-partnership, uniform-civil-code-debate (incomplete microdata copy removed; JSON-LD middle step now the section index). Breadcrumb display in results may change from that date.",
-    "next_action": "Weekly interim; decide after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -1182,9 +1182,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Meta description of the RRB Group D page changed along with content. Most economy/polity pages had near-zero impressions before. Custom 404 page shipped the same day (1347712), site-wide but only affects missing URLs. ccdbbb6 (11-01) added a pipeline link block to the held judiciary-and-landmark-cases page by mistake; the pipeline now skips held pages.",
-    "next_action": "Weekly interim; decide after 2026-11-20. Consider an RRB Group D title test only after this is evaluated.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -1372,9 +1372,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-21",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Meta descriptions changed with content. Pages had little or no impressions before; the geography post was not indexed. Study-notes updates shipped the same days. a94f873 (same day) made wording-only edits to 3 other blog posts and the share descriptions of 10 cheat codes; not tracked separately. Pipeline link blocks were added to the held quant-cheat-code page after the start, by mistake (holds_back defaults to true): 86a576e and dd20dd1 (10-24), 63a158c (10-29) and b8fb2ba (11-01) each appended links to new quant pages. The pipeline now skips held pages (11-01).",
-    "next_action": "Weekly interim; decide after 2026-11-21. Check indexing status of the geography post in Search Console.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-26",
@@ -1561,9 +1561,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-21",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Site-wide trust change; overlaps every running experiment. Home page footer gained an About link during the home-title test.",
-    "next_action": "Note as a confounder in all evaluations after 2026-10-24; no decision needed.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "baseline": {
       "window": [
@@ -1751,9 +1751,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-27",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Only 24 of the 136 baseline impressions had a visible query (the rest anonymised), so query-level intent rests on a small sample. Impressions began only in this window, so demand may still be ramping up. Site-wide AdSense host guard and About page changes overlap.",
-    "next_action": "Weekly interim; decide after 2026-11-27.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-29",
@@ -1940,9 +1940,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-27",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Site-wide technical change; overlaps every running experiment. Watch hub pages for any impression shift between /x/ and /x/index.html.",
-    "next_action": "Note as a confounder in evaluations after 2026-10-27; no decision needed.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "holds_back": false,
     "baseline": {
       "window": [
@@ -2130,9 +2130,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "The page had no Search impressions and was 'Discovered - currently not indexed' on 2026-10-23, so any change may simply be Google crawling it for the first time; a manual indexing request would overlap too. Site-wide headers/hub redirects (2026-10-27) overlap. 2026-11-01 (batch-013): new pages exams/ibps-po-syllabus-exam-pattern, exams/ibps-clerk-syllabus-exam-pattern and exams/sbi-po-syllabus-exam-pattern target overlapping bank-syllabus queries and may draw impressions from this page (cannibalisation). Compare this page's impressions with the three new URLs' before reading a verdict. The page itself was not edited (the link-block guard skipped it).",
-    "next_action": "Check coverage state with seo/inspect_all.py; decide after 2026-11-25.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -2319,9 +2319,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "The page had no Search impressions and was 'Discovered - currently not indexed' on 2026-10-23, so any change may simply be Google crawling it for the first time; a manual indexing request would overlap too. Title and body changed together, so a gain cannot be credited to either alone. Site-wide headers/hub redirects (2026-10-27) overlap.",
-    "next_action": "Check coverage state with seo/inspect_all.py; decide after 2026-11-25.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -2508,9 +2508,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "The page had no Search impressions and was 'Discovered - currently not indexed' on 2026-10-23, so any change may simply be Google crawling it for the first time; a manual indexing request would overlap too. Title, target commissions (UPPSC dropped, BPSC added) and body changed together. Site-wide headers/hub redirects (2026-10-27) overlap. 2026-11-01 (batch-016): new page exams/tnpsc-group-4-syllabus targets TNPSC Group 4 queries and links to this page; this page covers TNPSC Group 1, not Group 4, so overlap should be small, but check whether 'tnpsc' impressions shift to the new URL before reading a verdict. This page was not edited (the link-block guard skipped it).",
-    "next_action": "Check coverage state with seo/inspect_all.py; decide after 2026-11-25. Add UPPSC once its PCS notice can be read on the official site.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -2697,9 +2697,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Replaces 2026-10-23-home-title after 5 days, so the before window mixes both titles. Google treats the apex as canonical for the home page; impressions may move between apex and www. Title, description, schema and cards changed together, so a result can't be pinned to one of them. Hero google-anno-skip (628fb5b, 2026-10-28) overlaps.",
-    "next_action": "Weekly interim; decide after 2026-11-25.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -2886,10 +2886,10 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "holds_back": false,
     "confounders": "Most of these pages are young, so impressions would grow anyway; compare indexed share against the older study subjects. IndexNow and manual indexing requests on 2026-10-28 overlap. Only the 9 pages already getting impressions give a click baseline.",
-    "next_action": "Weekly interim; on 2026-11-25 compare the indexed count of these 74 (inspection) with today's, and impressions with the baseline.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -3077,10 +3077,10 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "holds_back": false,
     "confounders": "New pages, so there is no before window; judge on absolute impressions/clicks and indexing. Same-day study-series-nav (59c8eba) also adds crawl paths. Pages may compete with the cheat-code pages for some MCQ queries; check for cannibalisation. Titles shortened on day 0 (2026-10-28) to fit Google's ~60-character display; question count moved out of the title.",
-    "next_action": "After deploy: IndexNow and request indexing for practice/index.html and 2-3 subject pages; weekly interim; decide after 2026-11-25.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -3266,10 +3266,10 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "holds_back": false,
     "confounders": "Small expected effect. Same-day practice pages add links to several of these hubs, and study-series-nav adds crawl paths. Some blog posts had indexing requests on 2026-10-28.",
-    "next_action": "Check Search Console > Breadcrumbs enhancement report for errors after recrawl; decide after 2026-11-25. Add breadcrumbs to the 12 held pages after their verdicts.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -3456,10 +3456,10 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "holds_back": false,
     "confounders": "Low volume: only 50 of the 120 pages had any impressions (417 in 28 days), so CTR will be noisy. Overlaps 2026-10-28-breadcrumbs (39 of the same pages), study-series-nav and practice-mcq-pages links. Google may rewrite titles regardless.",
-    "next_action": "Weekly interim; on 2026-11-25 compare CTR and clicks against baseline, and check which titles Google rewrote in the SERP.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "baseline": {
       "window": [
         "2026-09-30",
@@ -3648,9 +3648,9 @@
     "baseline": "GSC 2026-09-30..2026-10-27 for these 42 pages: 2 clicks, 303 impressions, position 11.8, 31 pages with impressions.",
     "window_days": 28,
     "evaluate_after": "2026-11-26",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Site is young and Bing only started reporting on 2026-10-23, so organic growth from age alone is likely. Cheat codes also gain inbound links (they are not held). Overlaps titles-meta-sweep and practice-mcq-pages. Index state from seo/inspect_all.py on 2026-10-29 is the indexing baseline.",
-    "next_action": "On 2026-11-26 compare impressions and index state; after the 2026-11-20..27 verdicts add the box to held notes too.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "evaluations": [
       {
@@ -3828,9 +3828,9 @@
     "baseline": "GSC 2026-10-08..2026-11-04 (domain property): 'types of network topology' 21 impr pos 41.2; 'types of topology' 13 pos 40.7; 'network topology types' 10 pos 34.2; 0 clicks for the cluster.",
     "window_days": 28,
     "evaluate_after": "2026-12-05",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Batch-006 re-render bumped dateModified and refreshed link blocks on 5 sibling computer pages and changed the page's prev/next neighbours. Site-wide experiments (headers, adsense host guard) still running. Low volume, so a single-page result is noisy. The 670e595 re-render restored the page's original prev/next neighbours.",
-    "next_action": "On 2026-12-05 compare cluster position and impressions; if it moved to page 1-2, apply the same query-phrase retarget to other pages ranking 30+ for clear clusters.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 1,
@@ -3984,9 +3984,9 @@
     "baseline": "GSC 2026-10-08..2026-11-04 (domain property): 'trigonometry ratio table' 48 impr pos 1.2; 'trigonometric ratio table' 8 pos 2.8; 'trigonometric ratios table' 8 pos 5.4; 'trig ratio table' 6 pos 1.0; 0 clicks for the cluster.",
     "window_days": 28,
     "evaluate_after": "2026-12-05",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Google may show the table itself in the results page, so zero clicks may persist whatever the title. Page is also in 2026-10-28-study-series-nav (74 pages). Low volume.",
-    "next_action": "On 2026-12-05 compare clicks and CTR for the cluster; if still 0 with position <= 3, treat it as a SERP-feature query and stop spending effort on it.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 1,
@@ -4140,9 +4140,9 @@
     "baseline": "GSC domain property, 28 days 2026-10-12..2026-11-08, www+apex combined: dice-problems 440 impr pos 7.1; calendar-odd-days 359 pos 8.3; polygon-angles 327 pos 16.2; standard-deviation-variance 64 pos 10; election-of-president 57 pos 8; ordinance-making-power-article-123 53 pos 10. All 0 clicks.",
     "window_days": 28,
     "evaluate_after": "2026-12-08",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Low volumes (SD, election, ordinance under 70 impressions); impressions rising site-wide since late October; quant/reasoning pages are also in 2026-10-28-study-series-nav, and the pipeline reshuffles prev/next links at each publish. dice, calendar and polygon were edited by hand (pipeline refuses hand-edited files).",
-    "next_action": "On 2026-12-08 compare clicks and CTR per page against the baseline; keep titles that earned clicks, and for pages still at 0 clicks with position <= 10 look at the snippet and SERP features instead.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 1,
@@ -4296,9 +4296,9 @@
     "baseline": "Weekly report 2026-11-10 (GSC 28d 2026-10-11..2026-11-07): cube-cutting-and-painting 904 impressions, pos 8.7, CTR 0.1% (1 click); counting-figures 522 impressions, pos 7.9, CTR 0.2% (1 click). Most queries anonymised: only 42 and 5 impressions had visible queries.",
     "window_days": 28,
     "evaluate_after": "2026-12-08",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Most impressions come from anonymised queries, so the visible 'formula' queries may not represent them. Pages are in 2026-10-28-study-series-nav; pipeline reshuffles prev/next links.",
-    "next_action": "On 2026-12-08 compare CTR and clicks with the baseline; if CTR is still under 1% at position <= 10, check the SERP for a featured snippet or image pack.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 1,
@@ -4452,9 +4452,9 @@
     "baseline": "GSC domain property 28d 2026-10-12..2026-11-08: page 107 impressions, avg position 8.3, 0 clicks; '1024 yb is equal to' 7 impr pos 10.1, '1024 yb' 3 pos 9.7, '1yb is equal to' 2 pos 11, 'what is after yb' 1 pos 9.",
     "window_days": 28,
     "evaluate_after": "2026-12-08",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Very low volume; pipeline re-render also reshuffled prev/next links in the computer series.",
-    "next_action": "On 2026-12-08 check position for the 'yb' query cluster and clicks; low volume means a directional read only.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 1,
