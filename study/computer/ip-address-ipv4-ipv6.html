@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IPv4 vs IPv6: IP Address Size, Classes and Notation</title>
     <meta name="description" content="IPv4 and IPv6 from the IETF standards: 32-bit vs 128-bit addresses, notation, classes A, B and C, private ranges, loopback, CIDR /24 and key differences.">
-    <meta name="keywords" content="ipv4 vs ipv6, difference between ipv4 and ipv6, ip address classes, private ip address range, ipv6 address length, loopback address, cidr notation, computer awareness networking">
+    <meta name="keywords" content="ipv4 vs ipv6, difference between ipv4 and ipv6, ip address classes, class d and class e ip address, private ip address range, ipv6 address length, loopback address, cidr notation, computer awareness networking">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html">
     <meta property="og:type" content="article">
@@ -19,7 +19,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask",
+  "headline": "IPv4 vs IPv6: Address Length, Notation, Classes A to E, Private Ranges, CIDR and the Differences Exams Ask",
   "description": "IPv4 and IPv6 from the IETF standards: 32-bit vs 128-bit addresses, notation, classes A, B and C, private ranges, loopback, CIDR /24 and key differences.",
   "image": "https://www.aspirantdaily.com/og-image.jpg",
   "author": {
@@ -44,6 +44,7 @@
   "articleSection": "Computer Awareness",
   "citation": [
     "https://www.rfc-editor.org/rfc/rfc791",
+    "https://www.rfc-editor.org/rfc/rfc1112",
     "https://www.rfc-editor.org/rfc/rfc8200",
     "https://www.rfc-editor.org/rfc/rfc4291",
     "https://www.rfc-editor.org/rfc/rfc1918",
@@ -78,7 +79,7 @@
     {
       "@type": "ListItem",
       "position": 4,
-      "name": "IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask",
+      "name": "IPv4 vs IPv6: Address Length, Notation, Classes A to E, Private Ranges, CIDR and the Differences Exams Ask",
       "item": "https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html"
     }
   ]
@@ -144,10 +145,10 @@
     <header class="page-header">
         <div class="container">
             <div class="breadcrumb">
-                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask</span>
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>IPv4 vs IPv6: Address Length, Notation, Classes A to E, Private Ranges, CIDR and the Differences Exams Ask</span>
             </div>
-            <h1>IPv4 vs IPv6: Address Length, Notation, Classes A to C, Private Ranges, CIDR and the Differences Exams Ask</h1>
-            <p class="page-subtitle">IPv4 32 bits, IPv6 128 bits • 192.168.1.1 vs 2001:DB8::8:800:200C:417A • Class A 0–127, B 128–191, C 192–223 • Private 10/8, 172.16/12, 192.168/16 • Loopback 127.0.0.0/8 and ::1</p>
+            <h1>IPv4 vs IPv6: Address Length, Notation, Classes A to E, Private Ranges, CIDR and the Differences Exams Ask</h1>
+            <p class="page-subtitle">IPv4 32 bits, IPv6 128 bits • 192.168.1.1 vs 2001:DB8::8:800:200C:417A • Class A 0–127, B 128–191, C 192–223, D 224–239 (multicast), E 240–255 (reserved) • Private 10/8, 172.16/12, 192.168/16 • Loopback 127.0.0.0/8 and ::1</p>
             <div class="page-meta">
                 <span class="badge badge-secondary">SSC</span>
                 <span class="badge badge-secondary">Banking</span>
@@ -223,23 +224,26 @@
         <section class="study-section collapsible" data-section="4">
             <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
                 <span class="section-number">4️⃣</span>
-                <span class="section-title">IPv4 Classes A, B and C</span>
+                <span class="section-title">IPv4 Classes A to E</span>
                 <span class="toggle-icon">▼</span>
             </button>
             <div class="section-content" id="section-4">
                 <div class="content-box">
-<p>RFC 791 split an IPv4 address into a network number followed by a local address, and defined three classes by their first bits. The first bits fix the range of the first octet, which is how exam questions identify a class.</p>
+<p>RFC 791 split an IPv4 address into a network number followed by a local address, and defined three classes by their first bits. RFC 1112 later named two more: class D for multicast and class E, held in reserve. The first bits fix the range of the first octet, which is how exam questions identify a class.</p>
 <div class="table-wrap"><table class="data-table">
 <thead><tr><th>Class</th><th>First bits</th><th>Network bits</th><th>Local (host) bits</th><th>First octet</th></tr></thead>
 <tbody>
 <tr><td>A</td><td>0</td><td>7</td><td>24</td><td>0–127</td></tr>
 <tr><td>B</td><td>10</td><td>14</td><td>16</td><td>128–191</td></tr>
 <tr><td>C</td><td>110</td><td>21</td><td>8</td><td>192–223</td></tr>
+<tr><td>D (multicast)</td><td>1110</td><td colspan="2">No network/host split: the address names a host group</td><td>224–239</td></tr>
+<tr><td>E (reserved)</td><td>1111</td><td colspan="2">Reserved for future addressing modes</td><td>240–255</td></tr>
 </tbody></table></div>
 <p>A first bit of 0 allows first octets from 0 up to 2⁷ − 1 = 127, the class A range.</p>
 <p>Starting with 10 allows 128 up to 128 + 64 − 1 = 191, the class B range.</p>
 <p>Starting with 110 allows 192 up to 128 + 64 + 32 − 1 = 223, the class C range.</p>
-<p>Above class C, RFC 6890 lists 240.0.0.0/4 as reserved and 255.255.255.255 as the limited broadcast address.</p>
+<p>Starting with 1110 allows 224 up to 128 + 64 + 32 + 16 − 1 = 239, the class D range. RFC 1112 states it directly: host group addresses run from 224.0.0.0 to 239.255.255.255. A class D address does not name one computer. It names a host group, and a datagram sent to it goes to every member of the group. The address 224.0.0.1 is the permanent group of all IP hosts.</p>
+<p>Starting with 1111 gives first octets from 128 + 64 + 32 + 16 = 240 up to 255, the class E range. RFC 1112 reserves it for future addressing modes, and RFC 6890 still lists 240.0.0.0/4 as reserved. The one exception at the top is 255.255.255.255, which RFC 6890 lists as the limited broadcast address.</p>
                 </div>
             </div>
         </section>
@@ -295,6 +299,7 @@
 <li><strong>Dots vs colons:</strong> IPv4 uses decimal with dots; IPv6 uses hexadecimal with colons.</li>
 <li><strong>127.0.0.0/8 vs ::1:</strong> loopback in IPv4 and in IPv6.</li>
 <li><strong>Broadcast:</strong> exists in IPv4, absent in IPv6.</li>
+<li><strong>Class D vs class E:</strong> multicast (224–239) vs reserved (240–255).</li>
 <li><strong>Anycast:</strong> a new address type in IPv6, delivered to the nearest of a group.</li>
 <li><strong>TTL vs Hop Limit:</strong> the same idea in IPv4 and IPv6.</li>
 <li><strong>172.16–172.31 vs 172.32:</strong> inside vs outside the private block.</li>
@@ -306,7 +311,7 @@
         <section class="study-section collapsible" data-section="8">
             <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
                 <span class="section-number">8️⃣</span>
-                <span class="section-title">Practice Questions (6)</span>
+                <span class="section-title">Practice Questions (7)</span>
                 <span class="toggle-icon">▼</span>
             </button>
             <div class="section-content" id="section-8">
@@ -382,18 +387,32 @@
                         <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
                     </div>
                     <div class="mcq-item">
-                        <p class="mcq-question"><strong>Q6.</strong> How many addresses does a /24 IPv4 block contain? <span class="badge badge-secondary">medium</span></p>
+                        <p class="mcq-question"><strong>Q6.</strong> The address 224.0.0.1 belongs to which class? <span class="badge badge-secondary">medium</span></p>
                         <div class="mcq-options">
-                            <label><input type="radio" name="q6" value="a"> (a) 24</label>
-                            <label><input type="radio" name="q6" value="b"> (b) 254</label>
-                            <label><input type="radio" name="q6" value="c"> (c) 256</label>
-                            <label><input type="radio" name="q6" value="d"> (d) 65,536</label>
+                            <label><input type="radio" name="q6" value="a"> (a) Class B</label>
+                            <label><input type="radio" name="q6" value="b"> (b) Class C</label>
+                            <label><input type="radio" name="q6" value="c"> (c) Class D</label>
+                            <label><input type="radio" name="q6" value="d"> (d) Class E</label>
                         </div>
                         <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) Class D</p>
+                            <p><strong>💡 Explanation:</strong> Class D runs from 224.0.0.0 to 239.255.255.255 and is used for multicast host groups. RFC 1112 assigns 224.0.0.1 to the group of all IP hosts.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q7.</strong> How many addresses does a /24 IPv4 block contain? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q7" value="a"> (a) 24</label>
+                            <label><input type="radio" name="q7" value="b"> (b) 254</label>
+                            <label><input type="radio" name="q7" value="c"> (c) 256</label>
+                            <label><input type="radio" name="q7" value="d"> (d) 65,536</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q7">
                             <p><strong>✅ Answer:</strong> (c) 256</p>
                             <p><strong>💡 Explanation:</strong> A /24 fixes 24 of the 32 bits, leaving 8: 2⁸ = 256 addresses, as RFC 4632&#x27;s table shows.</p>
                         </div>
-                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                        <button class="btn-show-answer" onclick="showAnswer('q7')">Show Answer</button>
                     </div>
                 </div>
             </div>
@@ -425,6 +444,7 @@
                 <div class="content-box">
                     <ul class="bullet-list">
                         <li><a href="https://www.rfc-editor.org/rfc/rfc791" rel="noopener">RFC 791: Internet Protocol</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: IPv4 address length and the class a, b and c formats; the Time to Live field..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc1112" rel="noopener">RFC 1112: Host Extensions for IP Multicasting</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: class D (multicast host group) and class E (reserved) IPv4 addresses and the class D range..</li>
                         <li><a href="https://www.rfc-editor.org/rfc/rfc8200" rel="noopener">RFC 8200: Internet Protocol, Version 6 (IPv6) Specification</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: the changes from IPv4 to IPv6: address size, header simplification, flow labels, the Hop Limit field and source-only fragmentation..</li>
                         <li><a href="https://www.rfc-editor.org/rfc/rfc4291" rel="noopener">RFC 4291: IP Version 6 Addressing Architecture</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: IPv6 address types, the absence of broadcast, the text notation, :: compression and the loopback and unspecified addresses..</li>
                         <li><a href="https://www.rfc-editor.org/rfc/rfc1918" rel="noopener">RFC 1918: Address Allocation for Private Internets</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: the three private IPv4 address blocks..</li>
@@ -432,7 +452,7 @@
                         <li><a href="https://www.rfc-editor.org/rfc/rfc4632" rel="noopener">RFC 4632: Classless Inter-domain Routing (CIDR)</a>, IETF (RFC Editor) (accessed 2026-12-28). Used for: CIDR slash notation, the class B and C examples and the /24 block size..</li>
                     </ul>
                     <div class="highlight-box">
-                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 8 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 10 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
                         <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
                     </div>
                 </div>
@@ -450,6 +470,7 @@
                         <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
                         <li><a href="computer-networks-lan-man-wan.html">Computer Networks: LAN, MAN, WAN and PAN</a></li>
                         <li><a href="network-topologies.html">Network Topologies: Bus, Star, Ring, Mesh</a></li>
+                        <li><a href="internet-protocols.html">HTTP, FTP, SMTP, POP3 and IMAP</a></li>
                         <li><a href="transmission-media.html">Transmission Media: Wired and Wireless</a></li>
                         <li><a href="networking-devices.html">Hub, Switch, Router, Modem and Gateway</a></li>
                     </ul>
@@ -459,8 +480,7 @@
 
         <div class="page-navigation">
             <a href="windows-keyboard-shortcuts.html" class="nav-btn">← Windows Keyboard Shortcuts: Windows Key Combinations, Alt and Ctrl Shortcuts, File Explorer and Screenshot Keys</a>
-            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
-            <a href="internet-protocols.html" class="nav-btn">Internet Protocols HTTP, HTTPS, FTP, SMTP, POP3, IMAP and DNS: What Each Does and Its Default Port →</a>
+            <a href="index.html" class="nav-btn">Computer Awareness →</a>
         </div>
     </main>
 
