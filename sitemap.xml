@@ -314,6 +314,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/computer/iot-and-blockchain-basics.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/computer/ip-address-ipv4-ipv6.html</loc>
@@ -1344,6 +1345,9 @@
     <lastmod>2026-11-01</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/algebra-mcqs.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/algebraic-identities.html</loc>
     <lastmod>2026-10-23</lastmod>
   </url>
@@ -1373,6 +1377,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/average-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/average-speed-formula.html</loc>
@@ -1451,6 +1456,12 @@
     <lastmod>2026-11-03</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/frustum-of-cone.html</loc>
+  </url>
+  <url>
+    <loc>https://www.aspirantdaily.com/study/quant/geometry-mcqs.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/handshakes-and-diagonals.html</loc>
     <lastmod>2026-11-02</lastmod>
   </url>
@@ -1480,6 +1491,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/interest-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/lcm-with-remainders.html</loc>
@@ -1514,6 +1526,9 @@
     <lastmod>2026-11-02</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/mensuration-mcqs.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/mixed-graph-di.html</loc>
     <lastmod>2026-10-24</lastmod>
   </url>
@@ -1527,6 +1542,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/number-system-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/partnership-problems.html</loc>
@@ -1550,6 +1566,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/percentage-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/permutations-and-combinations.html</loc>
@@ -1580,8 +1597,14 @@
     <lastmod>2026-11-02</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/prism-and-pyramid.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/probability-basics.html</loc>
     <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.aspirantdaily.com/study/quant/probability-mcqs.html</loc>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/problems-on-ages.html</loc>
@@ -1597,6 +1620,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/profit-loss-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/pythagorean-triplets.html</loc>
@@ -1620,6 +1644,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/ratio-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/ratio-of-income-and-expenditure.html</loc>
@@ -1686,6 +1711,9 @@
     <lastmod>2026-11-01</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/stocks-and-shares.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/successive-discount-formula.html</loc>
     <lastmod>2026-10-20</lastmod>
   </url>
@@ -1711,6 +1739,7 @@
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/time-work-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/trailing-zeros-in-factorial.html</loc>
@@ -1725,6 +1754,9 @@
     <lastmod>2026-11-02</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/triangle-inequality-and-counting.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/trigonometric-identities.html</loc>
     <lastmod>2026-10-23</lastmod>
   </url>
@@ -1737,7 +1769,11 @@
     <lastmod>2026-11-02</lastmod>
   </url>
   <url>
+    <loc>https://www.aspirantdaily.com/study/quant/trigonometry-mcqs.html</loc>
+  </url>
+  <url>
     <loc>https://www.aspirantdaily.com/study/quant/tsd-mcqs.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://www.aspirantdaily.com/study/quant/unit-digit-of-powers.html</loc>

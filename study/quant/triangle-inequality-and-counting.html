@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number of Triangles with Integer Sides: Triangle Inequality</title>
+    <meta name="description" content="Count the number of triangles with integer sides for a given perimeter, find every possible third side with the triangle inequality, and test acute or obtuse.">
+    <meta name="keywords" content="number of triangles with integer sides, triangle inequality, possible third side of triangle, triangles with given perimeter, acute or obtuse triangle test, can these sides form a triangle">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/quant/triangle-inequality-and-counting.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/quant/triangle-inequality-and-counting.html">
+    <meta property="og:title" content="Number of Triangles with Integer Sides: Triangle Inequality">
+    <meta property="og:description" content="Count the number of triangles with integer sides for a given perimeter, find every possible third side with the triangle inequality, and test acute or obtuse.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Triangle Inequality and Counting Triangles: Possible Third Sides, Triangles with a Given Perimeter, and Acute or Obtuse Tests",
+  "description": "Count the number of triangles with integer sides for a given perimeter, find every possible third side with the triangle inequality, and test acute or obtuse.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/quant/triangle-inequality-and-counting.html"
+  },
+  "articleSection": "Quantitative Aptitude",
+  "citation": []
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quantitative Aptitude",
+      "item": "https://www.aspirantdaily.com/study/quant/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Triangle Inequality and Counting Triangles: Possible Third Sides, Triangles with a Given Perimeter, and Acute or Obtuse Tests",
+      "item": "https://www.aspirantdaily.com/study/quant/triangle-inequality-and-counting.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why must the sum of two sides be greater than the third?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The straight line is the shortest path between two points. Going from one end of the long side to the other along the two shorter sides must therefore be longer; if it were equal, the three points would lie on one line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is the p²/48 rule for counting triangles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is exact once rounded to the nearest whole number. For an even perimeter use p²/48 and for an odd one (p + 3)²/48. For small perimeters you can also list the triangles to confirm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to test all three pairs of sides?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If the two shorter sides add to more than the longest side, the other two tests always pass, so one check is enough."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-quant">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Quantitative Aptitude</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Quantitative Aptitude</a> / <span>Triangle Inequality and Counting Triangles: Possible Third Sides, Triangles with a Given Perimeter, and Acute or Obtuse Tests</span>
+            </div>
+            <h1>Triangle Inequality and Counting Triangles: Possible Third Sides, Triangles with a Given Perimeter, and Acute or Obtuse Tests</h1>
+            <p class="page-subtitle">Any two sides add to more than the third • Third side c: |a − b| &lt; c &lt; a + b • Integer third sides: 2 × (shorter side) − 1 • Triangles of perimeter p: nearest whole number to p²/48 (p even) or (p + 3)²/48 (p odd)</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">The Triangle Inequality</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Three lengths can form a triangle only if <strong>any two of them add up to more than the third</strong>. This is the triangle inequality. If two sides add up to exactly the third, the three points lie on a straight line and there is no triangle; if they add up to less, the sides cannot even meet.</p>
+<p>In practice you only need one test: add the two shorter lengths and compare the total with the longest. If the total is greater, the other two tests pass automatically.</p>
+<div class="case-study">
+<h4>Worked example 1: can 4, 7 and 12 form a triangle?</h4>
+<p>The two shorter sides add to 4 + 7 = <strong>11</strong>, which is less than 12. So no triangle is possible.</p>
+</div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Possible Lengths of the Third Side</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>When two sides a and b are known, the third side c must satisfy |a − b| &lt; c &lt; a + b. It must be longer than the difference of the two sides and shorter than their sum. Both ends are strict, because equality would give a straight line.</p>
+<div class="case-study">
+<h4>Worked example 2: two sides are 5 cm and 9 cm</h4>
+<p>The third side is greater than 9 − 5 = 4, so the smallest whole-number length is <strong>5 cm</strong>.</p>
+</div>
+<p>It is less than 9 + 5 = 14, so the largest whole-number length is 13 cm.</p>
+<p>The possible whole-number lengths are 5 to 13, which is 9 values. There is a shortcut: the count is always 2 × (shorter side) − 1, here 2 × 5 − 1 = 9.</p>
+<p>The same rule answers isosceles questions. If the two equal sides are 6 cm each, the base must be greater than 6 − 6 = 0 and less than 6 + 6 = 12, so it can be any whole number from 1 to 11: that is 2 × 6 − 1 = 11 possible bases.</p>
+<p>The longest possible base is therefore 6 + 6 − 1 = 11 cm. A base of 12 cm would flatten the triangle into a straight line, which is why exam options often include it as a trap.</p>
+<p>The shortcut works because the range from |a − b| + 1 to a + b − 1 always contains 2 × min(a, b) − 1 whole numbers, whichever side is longer.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Counting Triangles with a Given Perimeter</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>A harder question asks how many different triangles with whole-number sides have a given perimeter p. Triangles with the same three side lengths in a different order count once. For small perimeters you can list them, keeping a ≤ b ≤ c and checking a + b &gt; c. For larger ones there is a formula:</p>
+<ul>
+<li>If p is even, the count is the nearest whole number to p² ÷ 48.</li>
+<li>If p is odd, the count is the nearest whole number to (p + 3)² ÷ 48.</li>
+</ul>
+<div class="case-study">
+<h4>Worked example 3: perimeter 12</h4>
+<p>12² ÷ 48 = 144 ÷ 48 = <strong>3</strong>. Listing confirms it: (2, 5, 5), (3, 4, 5) and (4, 4, 4).</p>
+</div>
+<div class="case-study">
+<h4>Worked example 4: perimeter 15</h4>
+<p>(15 + 3)² ÷ 48 = 324 ÷ 48 = 6.75, which rounds to <strong>7</strong>: (1,7,7), (2,6,7), (3,5,7), (3,6,6), (4,4,7), (4,5,6) and (5,5,5).</p>
+</div>
+<p>For a perimeter of 24, 24² ÷ 48 = 576 ÷ 48 = 12 triangles. Listing 12 cases by hand is slow, which is where the formula saves time.</p>
+<p>When listing, a useful limit is that the longest side must be less than half the perimeter. For a perimeter of 15 the longest side is at most 7.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Acute, Right or Obtuse</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Once you know three lengths form a triangle, compare the square of the longest side c with the sum of the squares of the other two:</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Test</th><th>Triangle</th></tr></thead>
+<tbody>
+<tr><td>a² + b² &gt; c²</td><td>acute</td></tr>
+<tr><td>a² + b² = c²</td><td>right-angled</td></tr>
+<tr><td>a² + b² &lt; c²</td><td>obtuse</td></tr>
+</tbody></table></div>
+<p>For 5, 6 and 9: 5² + 6² = 61, which is less than 9² = 81, so the triangle is obtuse.</p>
+<p>For 6, 8 and 10: 6² + 8² = 100 = 10², so the triangle is right-angled. It is the 3-4-5 triple doubled.</p>
+<p>For more on right triangles, see <a href="pythagorean-triplets.html">Pythagorean triplets</a>, and for areas from three sides, <a href="herons-formula.html">Heron's formula</a>. More practice is in the <a href="geometry-mcqs.html">geometry MCQs</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Two sides of a triangle are 6 cm and 10 cm. How many whole-number lengths are possible for the third side? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) 10</label>
+                            <label><input type="radio" name="q1" value="b"> (b) 11</label>
+                            <label><input type="radio" name="q1" value="c"> (c) 16</label>
+                            <label><input type="radio" name="q1" value="d"> (d) 9</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) 11</p>
+                            <p><strong>💡 Explanation:</strong> The third side must lie strictly between 10 − 6 = 4 and 10 + 6 = 16, so it can be 5 to 15: 11 values, which is 2 × 6 − 1.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Two sides of a triangle are 7 cm and 12 cm. What is the largest whole-number length of the third side? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) 19 cm</label>
+                            <label><input type="radio" name="q2" value="b"> (b) 17 cm</label>
+                            <label><input type="radio" name="q2" value="c"> (c) 18 cm</label>
+                            <label><input type="radio" name="q2" value="d"> (d) 12 cm</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) 18 cm</p>
+                            <p><strong>💡 Explanation:</strong> The third side must be less than 7 + 12 = 19, so the largest whole number is 18 cm. 19 would make a flat line.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> How many triangles with whole-number sides have a perimeter of 9? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) 3</label>
+                            <label><input type="radio" name="q3" value="b"> (b) 2</label>
+                            <label><input type="radio" name="q3" value="c"> (c) 4</label>
+                            <label><input type="radio" name="q3" value="d"> (d) 5</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (a) 3</p>
+                            <p><strong>💡 Explanation:</strong> For odd p use (p + 3)² ÷ 48 = 144 ÷ 48 = 3. They are (1, 4, 4), (2, 3, 4) and (3, 3, 3).</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> How many triangles with whole-number sides have a perimeter of 18? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) 6</label>
+                            <label><input type="radio" name="q4" value="b"> (b) 8</label>
+                            <label><input type="radio" name="q4" value="c"> (c) 5</label>
+                            <label><input type="radio" name="q4" value="d"> (d) 7</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) 7</p>
+                            <p><strong>💡 Explanation:</strong> For even p use p² ÷ 48 = 324 ÷ 48 = 6.75, which rounds to 7: (2,8,8), (3,7,8), (4,6,8), (4,7,7), (5,5,8), (5,6,7) and (6,6,6).</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> How many triangles with whole-number sides have a perimeter of 11? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) 3</label>
+                            <label><input type="radio" name="q5" value="b"> (b) 4</label>
+                            <label><input type="radio" name="q5" value="c"> (c) 5</label>
+                            <label><input type="radio" name="q5" value="d"> (d) 6</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) 4</p>
+                            <p><strong>💡 Explanation:</strong> For odd p use (p + 3)² ÷ 48 = 196 ÷ 48 ≈ 4.08, which rounds to 4: (1,5,5), (2,4,5), (3,3,5) and (3,4,4).</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which set of lengths can form a triangle? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) 3, 4, 8</label>
+                            <label><input type="radio" name="q6" value="b"> (b) 2, 5, 7</label>
+                            <label><input type="radio" name="q6" value="c"> (c) 1, 2, 3</label>
+                            <label><input type="radio" name="q6" value="d"> (d) 5, 6, 10</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (d) 5, 6, 10</p>
+                            <p><strong>💡 Explanation:</strong> Test the two shorter sides against the longest: 3 + 4 &lt; 8, 2 + 5 = 7 and 1 + 2 = 3 all fail, while 5 + 6 = 11 &gt; 10 works.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+                    <h3>Why must the sum of two sides be greater than the third?</h3>
+                    <p>The straight line is the shortest path between two points. Going from one end of the long side to the other along the two shorter sides must therefore be longer; if it were equal, the three points would lie on one line.</p>
+                    <h3>How accurate is the p²/48 rule for counting triangles?</h3>
+                    <p>It is exact once rounded to the nearest whole number. For an even perimeter use p²/48 and for an odd one (p + 3)²/48. For small perimeters you can also list the triangles to confirm.</p>
+                    <h3>Do I need to test all three pairs of sides?</h3>
+                    <p>No. If the two shorter sides add to more than the longest side, the other two tests always pass, so one check is enough.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <p>All problems and solutions on this page are original. No outside facts are relied on; every numeric answer is recomputed by software before publishing.</p>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 16 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../../repeated-questions/quant-cheat-code.html">Quant Cheat Code: 20 Must-Know Shortcuts &amp; Formulas</a></li>
+                        <li><a href="triangle-centres.html">Centroid, Incentre, Circumcentre and Orthocentre</a></li>
+                        <li><a href="similar-triangles-and-bpt.html">Similar Triangles and the Basic Proportionality Theorem</a></li>
+                        <li><a href="pythagorean-triplets.html">Pythagorean Triplets and Right Triangles</a></li>
+                        <li><a href="circle-chords-and-tangents.html">Circle Theorems: Chords, Tangents and Angles</a></li>
+                        <li><a href="polygon-angles.html">Interior and Exterior Angles of Polygons</a></li>
+                        <li><a href="coordinate-geometry-basics.html">Coordinate Geometry: Distance, Section and Area Formulas</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="stocks-and-shares.html" class="nav-btn">← Stocks and Shares Problems for Exams: Face Value, Market Value, Dividend, Annual Income, Yield and Brokerage</a>
+            <a href="index.html" class="nav-btn">Quantitative Aptitude →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Quantitative Aptitude | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>

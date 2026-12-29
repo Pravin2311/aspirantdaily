@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frustum Volume Formula, Slant Height and Surface Area</title>
+    <meta name="description" content="Frustum volume formula ⅓πh(R² + r² + Rr), slant height, curved and total surface area, bucket capacity and cones cut parallel to the base, with checked examples.">
+    <meta name="keywords" content="frustum volume formula, frustum of a cone, curved surface area of frustum, slant height of frustum, bucket volume frustum, cone cut parallel to base">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/quant/frustum-of-cone.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/quant/frustum-of-cone.html">
+    <meta property="og:title" content="Frustum Volume Formula, Slant Height and Surface Area">
+    <meta property="og:description" content="Frustum volume formula ⅓πh(R² + r² + Rr), slant height, curved and total surface area, bucket capacity and cones cut parallel to the base, with checked examples.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Frustum of a Cone: Volume, Slant Height, Curved and Total Surface Area, with Bucket and Cut-Cone Problems",
+  "description": "Frustum volume formula ⅓πh(R² + r² + Rr), slant height, curved and total surface area, bucket capacity and cones cut parallel to the base, with checked examples.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/quant/frustum-of-cone.html"
+  },
+  "articleSection": "Quantitative Aptitude",
+  "citation": []
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quantitative Aptitude",
+      "item": "https://www.aspirantdaily.com/study/quant/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Frustum of a Cone: Volume, Slant Height, Curved and Total Surface Area, with Bucket and Cut-Cone Problems",
+      "item": "https://www.aspirantdaily.com/study/quant/frustum-of-cone.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where does the frustum volume formula come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A frustum is a large cone with a smaller, similar cone cut off its top. Subtracting the small cone's volume from the large one and simplifying gives ⅓πh(R² + r² + Rr), where h is the frustum's own height."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between the height and the slant height of a frustum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The height is the straight vertical distance between the two circular faces. The slant height is measured along the sloping side, and it is always longer: l = √(h² + (R − r)²)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an open bucket use the total surface area?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. An open bucket has a curved side and a bottom only, so its surface is π(R + r)l + πr², where r is the radius of the base. Leave out the top circle."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-quant">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Quantitative Aptitude</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Quantitative Aptitude</a> / <span>Frustum of a Cone: Volume, Slant Height, Curved and Total Surface Area, with Bucket and Cut-Cone Problems</span>
+            </div>
+            <h1>Frustum of a Cone: Volume, Slant Height, Curved and Total Surface Area, with Bucket and Cut-Cone Problems</h1>
+            <p class="page-subtitle">Volume = ⅓πh(R² + r² + Rr) • Slant height l = √(h² + (R − r)²) • Curved surface = π(R + r)l • Total = π(R + r)l + πR² + πr² • Cut at half the height: frustum = 7/8 of the cone</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Railways</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">What a Frustum Is</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Cut a cone with a plane parallel to its base and lift off the small cone at the top. The part that remains, with a circle at the bottom and a smaller circle at the top, is a <strong>frustum</strong>. A bucket, a lampshade, a drinking glass that widens upward and a tub of ice cream are all frustums.</p>
+<p>Every frustum question uses four measurements: the radius of the larger circle R, the radius of the smaller circle r, the vertical height h between the two circles, and the slant height l measured along the sloping side.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Measure</th><th>Formula</th></tr></thead>
+<tbody>
+<tr><td>Volume</td><td>⅓πh(R² + r² + Rr)</td></tr>
+<tr><td>Slant height</td><td>l = √(h² + (R − r)²)</td></tr>
+<tr><td>Curved surface area</td><td>π(R + r)l</td></tr>
+<tr><td>Total surface area (closed)</td><td>π(R + r)l + πR² + πr²</td></tr>
+<tr><td>Open bucket (no top)</td><td>π(R + r)l + πr², with r the base radius</td></tr>
+</tbody></table></div>
+<p>Two checks are worth remembering. If r becomes 0, the volume formula turns into ⅓πR²h, the volume of a cone. If r equals R, it gives ⅓πh × 3R² = πR²h, the volume of a cylinder. A frustum sits between the two.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Volume of a Frustum</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>Square both radii, multiply them together, add the three results and multiply by ⅓πh. With π = 22/7, radii that are multiples of 7 keep the arithmetic whole.</p>
+<div class="case-study">
+<h4>Worked example 1: radii 14 cm and 7 cm, height 6 cm</h4>
+<p>R² + r² + Rr = 196 + 49 + 98 = 343. Volume = ⅓ × 22/7 × 6 × 343 = 22 × 2 × 49 = <strong>2,156 cm³</strong>.</p>
+</div>
+<p>A common slip is to use the slant height in the volume formula. Volume always uses the vertical height h. The slant height appears only in the surface area.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Slant Height and Surface Area</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>Picture a vertical cut through the frustum's axis. The sloping edge, the height and the difference of the radii form a right triangle, so the slant height comes from Pythagoras.</p>
+<div class="case-study">
+<h4>Worked example 2: radii 10 cm and 4 cm, height 8 cm</h4>
+<p>R − r = 6, so l = √(8² + 6²) = √100 = <strong>10 cm</strong>.</p>
+</div>
+<p>The curved surface is π(R + r)l = 22/7 × 14 × 10 = 440 cm².</p>
+<p>For a closed frustum, add both circles: 440 + 22/7 × (100 + 16) = 22/7 × 256 ≈ 804.57 cm². An open container leaves out the circle that is missing, usually the top.</p>
+<p>Notice that the slant height uses the difference of the radii, while the curved surface uses their sum. Swapping the two is the most frequent mistake in this topic.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Buckets and Capacity</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Capacity questions ask how much a container holds, usually in litres. Find the volume in cubic centimetres and divide by 1,000, since 1 litre = 1,000 cm³.</p>
+<div class="case-study">
+<h4>Worked example 3: a bucket with radii 21 cm and 7 cm, depth 15 cm</h4>
+<p>R² + r² + Rr = 441 + 49 + 147 = 637. Volume = ⅓ × 22/7 × 15 × 637 = 22 × 5 × 91 = <strong>10,010 cm³</strong>, which is 10.01 litres.</p>
+</div>
+<p>If the question gives diameters, halve them before using the formula. If it asks for the cost of milk or water filling the bucket, multiply the capacity in litres by the price per litre.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Cones Cut Parallel to the Base</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>When a cone is cut parallel to its base, the small cone on top is similar to the whole cone. If the cut is at a fraction k of the height measured from the vertex, the small cone's volume is k³ of the whole, and the frustum keeps the rest.</p>
+<p>For a cut halfway down, k = 1/2, so the small cone is 1/8 of the volume and the frustum is 1 − 1/8 = 7/8 of it.</p>
+<div class="case-study">
+<h4>Worked example 4: a cone of radius 15 cm and height 30 cm, cut halfway</h4>
+<p>The whole cone has volume ⅓ × 22/7 × 225 × 30. The frustum is 7/8 of that, which works out to <strong>6,187.5 cm³</strong>.</p>
+</div>
+<p>The same idea gives areas: the small cone's curved surface is k² of the whole. Cube for volumes, square for areas.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Exam Checklist</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<ul>
+<li>Volume uses the vertical height h; surface area uses the slant height l.</li>
+<li>Slant height uses R − r; curved surface uses R + r.</li>
+<li>Convert diameters to radii before you start.</li>
+<li>Open containers leave out the missing circle.</li>
+<li>1,000 cm³ = 1 litre.</li>
+<li>For a cone cut parallel to the base, cube the height ratio for volume.</li>
+</ul>
+<p>For the full cone, cylinder and sphere formulas, see <a href="cylinder-cone-sphere.html">cylinder, cone and sphere</a>, and for recasting questions, <a href="melting-and-recasting.html">melting and recasting</a>. More practice is in the <a href="mensuration-mcqs.html">mensuration MCQs</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> A frustum has radii 6 cm and 3 cm and height 4 cm. What is its slant height? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) 7 cm</label>
+                            <label><input type="radio" name="q1" value="b"> (b) 5 cm</label>
+                            <label><input type="radio" name="q1" value="c"> (c) √52 cm</label>
+                            <label><input type="radio" name="q1" value="d"> (d) 4 cm</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) 5 cm</p>
+                            <p><strong>💡 Explanation:</strong> l = √(h² + (R − r)²) = √(16 + 9) = √25 = 5 cm. Using R + r instead of R − r gives the wrong √97.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> For the same frustum (R = 6 cm, r = 3 cm, l = 5 cm), what is the curved surface area? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) 282.86 cm²</label>
+                            <label><input type="radio" name="q2" value="b"> (b) 94.29 cm²</label>
+                            <label><input type="radio" name="q2" value="c"> (c) 141.43 cm²</label>
+                            <label><input type="radio" name="q2" value="d"> (d) 113.14 cm²</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) 141.43 cm²</p>
+                            <p><strong>💡 Explanation:</strong> Curved surface = π(R + r)l = 22/7 × 9 × 5 = 990/7 ≈ 141.43 cm².</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> A frustum has radii 14 cm and 7 cm and height 3 cm. What is its volume? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) 1,078 cm³</label>
+                            <label><input type="radio" name="q3" value="b"> (b) 3,234 cm³</label>
+                            <label><input type="radio" name="q3" value="c"> (c) 924 cm³</label>
+                            <label><input type="radio" name="q3" value="d"> (d) 1,232 cm³</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (a) 1,078 cm³</p>
+                            <p><strong>💡 Explanation:</strong> R² + r² + Rr = 196 + 49 + 98 = 343. Volume = ⅓ × 22/7 × 3 × 343 = 1,078 cm³.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> If the top radius of a frustum shrinks to 0, with R = 7 cm and h = 6 cm, what volume does the formula give? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) 924 cm³</label>
+                            <label><input type="radio" name="q4" value="b"> (b) 616 cm³</label>
+                            <label><input type="radio" name="q4" value="c"> (c) 154 cm³</label>
+                            <label><input type="radio" name="q4" value="d"> (d) 308 cm³</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) 308 cm³</p>
+                            <p><strong>💡 Explanation:</strong> With r = 0 the formula becomes ⅓πR²h, the volume of a cone: ⅓ × 22/7 × 49 × 6 = 308 cm³.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> A bucket is a frustum with radii 14 cm and 7 cm and depth 9 cm. How many litres does it hold? (Use π = 22/7.) <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) 3.234 litres</label>
+                            <label><input type="radio" name="q5" value="b"> (b) 1.078 litres</label>
+                            <label><input type="radio" name="q5" value="c"> (c) 32.34 litres</label>
+                            <label><input type="radio" name="q5" value="d"> (d) 9.702 litres</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (a) 3.234 litres</p>
+                            <p><strong>💡 Explanation:</strong> Volume = ⅓ × 22/7 × 9 × 343 = 3,234 cm³. Since 1,000 cm³ = 1 litre, it holds 3.234 litres.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> A cone of volume 2,700 cm³ is cut parallel to its base one-third of the way down from the vertex. What is the volume of the frustum? <span class="badge badge-secondary">hard</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) 1,800 cm³</label>
+                            <label><input type="radio" name="q6" value="b"> (b) 2,400 cm³</label>
+                            <label><input type="radio" name="q6" value="c"> (c) 2,600 cm³</label>
+                            <label><input type="radio" name="q6" value="d"> (d) 900 cm³</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) 2,600 cm³</p>
+                            <p><strong>💡 Explanation:</strong> The small cone is similar with scale 1/3, so its volume is (1/3)³ = 1/27 of 2,700, which is 100 cm³. The frustum is 2,700 − 100 = 2,600 cm³.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>Where does the frustum volume formula come from?</h3>
+                    <p>A frustum is a large cone with a smaller, similar cone cut off its top. Subtracting the small cone&#x27;s volume from the large one and simplifying gives ⅓πh(R² + r² + Rr), where h is the frustum&#x27;s own height.</p>
+                    <h3>What is the difference between the height and the slant height of a frustum?</h3>
+                    <p>The height is the straight vertical distance between the two circular faces. The slant height is measured along the sloping side, and it is always longer: l = √(h² + (R − r)²).</p>
+                    <h3>Does an open bucket use the total surface area?</h3>
+                    <p>No. An open bucket has a curved side and a bottom only, so its surface is π(R + r)l + πr², where r is the radius of the base. Leave out the top circle.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <p>All problems and solutions on this page are original. No outside facts are relied on; every numeric answer is recomputed by software before publishing.</p>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 13 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../../repeated-questions/quant-cheat-code.html">Quant Cheat Code: 20 Must-Know Shortcuts &amp; Formulas</a></li>
+                        <li><a href="area-perimeter-2d-formulas.html">Area and Perimeter Formulas for 2D Shapes</a></li>
+                        <li><a href="herons-formula.html">Area of a Triangle: Heron&#x27;s Formula and Special Cases</a></li>
+                        <li><a href="circle-sector-arc.html">Circle, Sector and Arc Length Formulas</a></li>
+                        <li><a href="cube-and-cuboid.html">Cube and Cuboid: Volume, Surface Area and Diagonal</a></li>
+                        <li><a href="cylinder-cone-sphere.html">Cylinder, Cone, Sphere and Hemisphere Formulas</a></li>
+                        <li><a href="melting-and-recasting.html">Melting and Recasting Problems</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="probability-mcqs.html" class="nav-btn">← Probability MCQs with Worked Solutions: 20 Practice Questions on Coins, Dice, Cards, Balls in a Bag, Calendars, Odds and Independent Events</a>
+            <a href="index.html" class="nav-btn">↑ Quantitative Aptitude</a>
+            <a href="prism-and-pyramid.html" class="nav-btn">Volume and Surface Area of Prisms and Pyramids: Triangular and Hexagonal Prisms, Square Pyramids and Slant Height →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Quantitative Aptitude | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>

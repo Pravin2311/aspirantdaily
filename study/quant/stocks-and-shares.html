@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stocks and Shares Problems: Income, Yield and Brokerage</title>
+    <meta name="description" content="Face value vs market value, dividend on face value, annual income, yield, brokerage, selling and reinvesting, and comparing two stocks, with checked examples.">
+    <meta name="keywords" content="stocks and shares problems, face value and market value, dividend on shares, yield on investment, brokerage on shares, 10 percent stock at 120">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/quant/stocks-and-shares.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/quant/stocks-and-shares.html">
+    <meta property="og:title" content="Stocks and Shares Problems: Income, Yield and Brokerage">
+    <meta property="og:description" content="Face value vs market value, dividend on face value, annual income, yield, brokerage, selling and reinvesting, and comparing two stocks, with checked examples.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Stocks and Shares Problems for Exams: Face Value, Market Value, Dividend, Annual Income, Yield and Brokerage",
+  "description": "Face value vs market value, dividend on face value, annual income, yield, brokerage, selling and reinvesting, and comparing two stocks, with checked examples.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/quant/stocks-and-shares.html"
+  },
+  "articleSection": "Quantitative Aptitude",
+  "citation": []
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quantitative Aptitude",
+      "item": "https://www.aspirantdaily.com/study/quant/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Stocks and Shares Problems for Exams: Face Value, Market Value, Dividend, Annual Income, Yield and Brokerage",
+      "item": "https://www.aspirantdaily.com/study/quant/stocks-and-shares.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is dividend calculated on face value or market value?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On face value. A 15% dividend on a ₹10 share is ₹1.50 per share, whatever the share costs in the market. Market value matters only for how much you pay and for the yield."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does '10% stock at 120' mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It means stock of face value ₹100 that pays a 10% dividend, ₹10 a year, and is bought in the market for ₹120. Unless stated otherwise, stock questions take the face value as ₹100."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between dividend percent and yield?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dividend percent is measured on the face value and is fixed by the company. Yield is the same rupee income measured on what you paid, the market value, so it falls when the price rises."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-quant">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Quantitative Aptitude</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Quantitative Aptitude</a> / <span>Stocks and Shares Problems for Exams: Face Value, Market Value, Dividend, Annual Income, Yield and Brokerage</span>
+            </div>
+            <h1>Stocks and Shares Problems for Exams: Face Value, Market Value, Dividend, Annual Income, Yield and Brokerage</h1>
+            <p class="page-subtitle">Dividend is paid on face value • Investment = number of shares × market value • Income = number of shares × face value × dividend% • Yield = dividend on face value ÷ market value × 100 • Brokerage: add when buying, subtract when selling</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">The Terms You Need</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Stocks and shares problems use a few fixed terms. Once they are clear, the arithmetic is the same as simple percentages.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Face value (FV)</td><td>the value printed on the share, also called nominal or par value</td></tr>
+<tr><td>Market value (MV)</td><td>the price at which the share is bought or sold</td></tr>
+<tr><td>At par, premium, discount</td><td>MV equal to, above or below FV</td></tr>
+<tr><td>Dividend</td><td>the yearly payment, always a percentage of face value</td></tr>
+<tr><td>Yield</td><td>dividend in rupees ÷ market value × 100</td></tr>
+<tr><td>Brokerage</td><td>the broker's charge, a percentage of market value</td></tr>
+</tbody></table></div>
+<p>The phrase "10% stock at 120" means stock with face value ₹100, paying a dividend of 10% of ₹100 = ₹10 a year, and bought for ₹120. Unless told otherwise, take the face value of stock as ₹100.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Income and Yield</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>Two formulas do almost all the work:</p>
+<ul>
+<li>Number of shares = investment ÷ market value.</li>
+<li>Annual income = number of shares × dividend per share, and dividend per share = face value × dividend% ÷ 100.</li>
+</ul>
+<div class="case-study">
+<h4>Worked example 1: the yield on a 10% stock at 125</h4>
+<p>Each unit pays ₹10 and costs ₹125, so the yield is 10 ÷ 125 × 100 = <strong>8%</strong>. The investor's real return is 8%, not 10%, because he paid more than face value.</p>
+</div>
+<div class="case-study">
+<h4>Worked example 2: ₹6,000 invested in a 10% stock at 120</h4>
+<p>₹6,000 buys 6,000 ÷ 120 = 50 units, each paying ₹10, so the annual income is <strong>₹500</strong>.</p>
+</div>
+<p>The most common trap is to take the dividend percentage of the amount invested, which here would give ₹600. Dividend is always paid on face value.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Shares with Any Face Value</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>Company shares often have a face value of ₹10 or ₹1 rather than ₹100. The method does not change: investment uses the market value and income uses the face value.</p>
+<div class="case-study">
+<h4>Worked example 3: 200 shares of face value ₹10 bought at ₹25, dividend 15%</h4>
+<p>Investment = 200 × 25 = <strong>₹5,000</strong>.</p>
+</div>
+<p>Dividend per share is 15% of ₹10 = ₹1.50, so the income is 200 × ₹10 × 15% = ₹300.</p>
+<p>The yield is 300 ÷ 5,000 × 100 = 6%. A 15% dividend becomes a 6% return because the shares cost two and a half times their face value.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Brokerage</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Brokerage is the broker's fee, charged as a percentage of the market value. It makes buying dearer and selling cheaper:</p>
+<ul>
+<li>When <strong>buying</strong>, the cost per share = MV + brokerage.</li>
+<li>When <strong>selling</strong>, the money received per share = MV − brokerage.</li>
+</ul>
+<p>For stock at ₹95 with 1% brokerage, the buyer pays 95 × 1.01 = ₹95.95 per unit. A seller at the same price receives 95 × 0.99 = ₹94.05.</p>
+<p>Use the cost including brokerage when you work out the number of shares bought or the yield.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Comparing Two Investments</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>To choose the better of two stocks, compare their yields, not their dividend rates. A higher dividend can still give a lower return if the stock costs much more.</p>
+<p>An 8% stock at 120 yields 8 ÷ 120 × 100 ≈ 6.67%.</p>
+<p>A 10% stock at 160 yields 10 ÷ 160 × 100 = 6.25%. So the 8% stock is the better investment even though its dividend is lower.</p>
+<div class="case-study">
+<h4>Worked example 4: the investment needed for ₹1,500 a year from a 12% stock at 96</h4>
+<p>Each unit earns ₹12, so ₹1,500 needs 1,500 ÷ 12 = 125 units costing 125 × 96 = <strong>₹12,000</strong>.</p>
+</div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Selling and Reinvesting</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<p>When stock is sold, the seller receives the market value at the time of sale, less any brokerage. The gain or loss is the difference between the selling and buying prices, multiplied by the number of units.</p>
+<p>An investor who bought 50 units of a 10% stock at 120 and sells them at 130 gains 50 × (130 − 120) = ₹500 on the sale.</p>
+<p>If he puts the ₹6,500 he receives into an 8% stock at par, he buys 65 units and earns 65 × ₹8 = ₹520 a year, which is ₹20 more than the ₹500 he earned before. Questions about switching stocks always work this way: sell at the current price, reinvest, and compare the two incomes.</p>
+<p>The same idea, income ÷ dividend per unit × market value, answers every "how much must be invested" question. For the underlying percentage steps, see the <a href="percentage-mcqs.html">percentage MCQs</a>, and for interest on deposits, <a href="simple-interest-problems.html">simple interest problems</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> What is the yield on a 12% stock bought at ₹150? (Face value ₹100.) <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) 12%</label>
+                            <label><input type="radio" name="q1" value="b"> (b) 18%</label>
+                            <label><input type="radio" name="q1" value="c"> (c) 8%</label>
+                            <label><input type="radio" name="q1" value="d"> (d) 10%</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (c) 8%</p>
+                            <p><strong>💡 Explanation:</strong> Each share pays 12% of ₹100 = ₹12 but costs ₹150, so the yield is 12 ÷ 150 × 100 = 8%.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> ₹9,600 is invested in an 8% stock at ₹96. What is the annual income? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) ₹768</label>
+                            <label><input type="radio" name="q2" value="b"> (b) ₹800</label>
+                            <label><input type="radio" name="q2" value="c"> (c) ₹960</label>
+                            <label><input type="radio" name="q2" value="d"> (d) ₹1,000</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (b) ₹800</p>
+                            <p><strong>💡 Explanation:</strong> ₹9,600 buys 9,600 ÷ 96 = 100 units of ₹100 stock. Each pays ₹8, so the income is ₹800. Taking 8% of 9,600 gives the trap ₹768.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> How much must be invested in a 10% stock at ₹110 to earn ₹1,000 a year? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) ₹10,000</label>
+                            <label><input type="radio" name="q3" value="b"> (b) ₹9,091</label>
+                            <label><input type="radio" name="q3" value="c"> (c) ₹12,100</label>
+                            <label><input type="radio" name="q3" value="d"> (d) ₹11,000</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (d) ₹11,000</p>
+                            <p><strong>💡 Explanation:</strong> Each unit at ₹110 earns ₹10, so ₹1,000 needs 100 units costing 100 × 110 = ₹11,000.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> A man owns 500 shares of face value ₹10 bought at ₹40 each. The company declares a 20% dividend. What is his income? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) ₹1,000</label>
+                            <label><input type="radio" name="q4" value="b"> (b) ₹4,000</label>
+                            <label><input type="radio" name="q4" value="c"> (c) ₹2,000</label>
+                            <label><input type="radio" name="q4" value="d"> (d) ₹400</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (a) ₹1,000</p>
+                            <p><strong>💡 Explanation:</strong> Dividend is paid on face value: 500 × ₹10 × 20% = ₹1,000. Using the ₹40 market price gives the trap ₹4,000.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> In the same question (500 shares of ₹10 bought at ₹40, 20% dividend), what is his yield on investment? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) 20%</label>
+                            <label><input type="radio" name="q5" value="b"> (b) 5%</label>
+                            <label><input type="radio" name="q5" value="c"> (c) 8%</label>
+                            <label><input type="radio" name="q5" value="d"> (d) 50%</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) 5%</p>
+                            <p><strong>💡 Explanation:</strong> He invested 500 × 40 = ₹20,000 and earns ₹1,000, a return of 1,000 ÷ 20,000 × 100 = 5%.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> At what price should a 10% stock be bought to give a yield of 8%? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) ₹80</label>
+                            <label><input type="radio" name="q6" value="b"> (b) ₹108</label>
+                            <label><input type="radio" name="q6" value="c"> (c) ₹125</label>
+                            <label><input type="radio" name="q6" value="d"> (d) ₹118</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) ₹125</p>
+                            <p><strong>💡 Explanation:</strong> The stock pays ₹10. For ₹10 to be 8% of the price, the price must be 10 ÷ 8 × 100 = ₹125.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>Is dividend calculated on face value or market value?</h3>
+                    <p>On face value. A 15% dividend on a ₹10 share is ₹1.50 per share, whatever the share costs in the market. Market value matters only for how much you pay and for the yield.</p>
+                    <h3>What does &#x27;10% stock at 120&#x27; mean?</h3>
+                    <p>It means stock of face value ₹100 that pays a 10% dividend, ₹10 a year, and is bought in the market for ₹120. Unless stated otherwise, stock questions take the face value as ₹100.</p>
+                    <h3>What is the difference between dividend percent and yield?</h3>
+                    <p>Dividend percent is measured on the face value and is fixed by the company. Yield is the same rupee income measured on what you paid, the market value, so it falls when the price rises.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <p>All problems and solutions on this page are original. No outside facts are relied on; every numeric answer is recomputed by software before publishing.</p>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 17 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../../repeated-questions/quant-cheat-code.html">Quant Cheat Code: 20 Must-Know Shortcuts &amp; Formulas</a></li>
+                        <li><a href="simple-interest-problems.html">Simple Interest Formula and Problems</a></li>
+                        <li><a href="compound-interest-formulas.html">Compound Interest: Annual, Half-Yearly and Quarterly</a></li>
+                        <li><a href="ci-si-difference-formula.html">Difference Between CI and SI for 2 and 3 Years</a></li>
+                        <li><a href="installment-problems.html">Instalment Problems in Simple and Compound Interest</a></li>
+                        <li><a href="interest-mcqs.html">Simple and Compound Interest MCQs with Solutions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="prism-and-pyramid.html" class="nav-btn">← Volume and Surface Area of Prisms and Pyramids: Triangular and Hexagonal Prisms, Square Pyramids and Slant Height</a>
+            <a href="index.html" class="nav-btn">↑ Quantitative Aptitude</a>
+            <a href="triangle-inequality-and-counting.html" class="nav-btn">Triangle Inequality and Counting Triangles: Possible Third Sides, Triangles with a Given Perimeter, and Acute or Obtuse Tests →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Quantitative Aptitude | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
