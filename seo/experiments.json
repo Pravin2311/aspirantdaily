@@ -3973,7 +3973,7 @@
       "670e595"
     ],
     "pages_regex": "^/study/quant/trigonometric-ratios-table\\.html$",
-    "change": "Title 'Trigonometric Ratios Table for 0\u00b0 to 90\u00b0 | AspirantDaily' -> 'Trigonometry Table: sin, cos, tan Values for 0\u00b0 to 90\u00b0'; description reworded to lead with 'Trigonometry table of sin, cos, tan...'. Body unchanged.",
+    "change": "Title 'Trigonometric Ratios Table for 0° to 90° | AspirantDaily' -> 'Trigonometry Table: sin, cos, tan Values for 0° to 90°'; description reworded to lead with 'Trigonometry table of sin, cos, tan...'. Body unchanged.",
     "hypothesis": "The page ranks 1-5 for trigonometry table queries (about 85 impressions in 28 days) but got 0 clicks. Leading with the searchers' words 'trigonometry table' and 'sin, cos, tan' should raise CTR.",
     "metric": "ctr",
     "secondary_metrics": [
@@ -4589,5 +4589,27 @@
         "verdict": "interim -- not conclusive yet"
       }
     ]
+  },
+  {
+    "id": "2026-12-29-near-page1-retitles",
+    "date": "2026-12-29",
+    "commits": [
+      "7b808bb"
+    ],
+    "pages_regex": "^/study/(quant/(squares-and-cubes-table|trigonometric-ratios-table|number-of-factors|mean-median-mode|cylinder-cone-sphere|weighted-average|ci-si-difference-formula|compound-interest-formulas|men-days-hours-formula|successive-percentage-change|successive-discount-formula|train-problems|relative-speed|boats-and-streams)|reasoning/clock-angle-problems|computer/(network-topologies|ms-word-shortcuts|networking-devices|computer-memory-types)|history/vijayanagara-empire)\\.html$",
+    "change": "20 pages at avg position 5-20 (GSC 28d to 2026-12-25), top by impressions: titles and descriptions reworded to the queries each page gets. Seven also got new body content for their missing queries (cubes 31-50; 15/75 degree values; sum of even factors of 360; grouped vs ungrouped data; cone/cylinder with hemisphere; weighted average in three steps; M1D1 = M2D2) plus FAQ entries. Computer pages and Vijayanagara: title and description only.",
+    "hypothesis": "Matching the searchers' wording, and answering the missing queries, lifts CTR and position on these pages; the November title-only retitles did not, so content was added this time.",
+    "metric": "clicks",
+    "secondary_metrics": [
+      "impressions",
+      "position",
+      "ctr"
+    ],
+    "window_days": 28,
+    "evaluate_after": "2027-01-26",
+    "status": "running",
+    "confounders": "Batches paused the same day, so fewer new pages compete for crawl. Google's December updates and exam-season demand (SSC CGL, bank results). Seven pages have content changes and thirteen only title changes, so the two cannot be told apart with 20 pages; title-only vs content can be compared roughly as two groups. No held-out control group.",
+    "next_action": "After 2027-01-26: compare clicks and CTR against the pre-period and the site trend, and the content group against the title-only group.",
+    "holds_back": true
   }
 ]
