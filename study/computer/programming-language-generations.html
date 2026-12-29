@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Low Level and High Level Language: Compiler, Interpreter</title>
+    <meta name="description" content="Machine language, assembly language and high-level languages compared, with what an assembler, compiler and interpreter do, plus source code, object code and IDEs.">
+    <meta name="keywords" content="low level and high level language, compiler vs interpreter, assembler compiler interpreter, machine language and assembly language, source code and object code, language translator, types of programming languages, ide examples">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/programming-language-generations.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/programming-language-generations.html">
+    <meta property="og:title" content="Low Level and High Level Language: Compiler, Interpreter">
+    <meta property="og:description" content="Machine language, assembly language and high-level languages compared, with what an assembler, compiler and interpreter do, plus source code, object code and IDEs.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Programming Languages for Computer Awareness: Machine, Assembly and High-Level, and How Assembler, Compiler and Interpreter Differ",
+  "description": "Machine language, assembly language and high-level languages compared, with what an assembler, compiler and interpreter do, plus source code, object code and IDEs.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/programming-language-generations.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://ncert.nic.in/textbook/pdf/kecs101.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Programming Languages for Computer Awareness: Machine, Assembly and High-Level, and How Assembler, Compiler and Interpreter Differ",
+      "item": "https://www.aspirantdaily.com/study/computer/programming-language-generations.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the main difference between a compiler and an interpreter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A compiler converts the whole source code into machine code, and after that it is not needed. An interpreter translates and runs one line at a time, so it is needed every time the program runs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is assembly language a low-level or high-level language?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Low-level. NCERT puts machine language and assembly language in the low-level, machine-dependent category, and languages such as C++, Java and Python in the high-level category."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Programming Languages for Computer Awareness: Machine, Assembly and High-Level, and How Assembler, Compiler and Interpreter Differ</span>
+            </div>
+            <h1>Programming Languages for Computer Awareness: Machine, Assembly and High-Level, and How Assembler, Compiler and Interpreter Differ</h1>
+            <p class="page-subtitle">Low-level: machine language (1s and 0s) and assembly language • High-level: C++, Java, Python • Assembler, compiler, interpreter • Source code to object code • From NCERT Class XI Computer Science, Chapter 1</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">Two Kinds of Programming Language</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Computers and people understand different languages. People write programs in high-level languages, but computers understand only machine language, so a translator is always needed between them. NCERT sorts programming languages into two major categories: low-level and high-level.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Type</th><th>Language</th><th>What to remember</th></tr></thead>
+<tbody>
+<tr><td rowspan="2">Low-level (machine dependent)</td><td>Machine language</td><td>Written in 1s and 0s; the computer understands and executes it directly; hard to write and hard to find errors in</td></tr>
+<tr><td>Assembly language</td><td>English-like words and symbols instead of 1s and 0s; code for one type of CPU cannot be used on another</td></tr>
+<tr><td>High-level (machine independent)</td><td>C++, Java, Python and others</td><td>English-like sentences that follow rules, like natural languages; simpler to write, but the computer cannot read them directly</td></tr>
+</tbody></table></div>
+<p>Machine language is difficult because the programmer must remember every operation code and machine address. Assembly language made coding easier but stayed tied to one processor. High-level languages work on any machine, at the cost of needing a translator.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Assembler, Compiler and Interpreter</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>Program code written in assembly or a high-level language is the <strong>source code</strong>. A translator converts it into the machine-readable <strong>object code</strong>, also called machine code. NCERT lists three types of translator.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Translator</th><th>Converts</th><th>Key point</th></tr></thead>
+<tbody>
+<tr><td>Assembler</td><td>Assembly language to machine language</td><td>Each assembler understands one microprocessor's instruction set, so its machine code is not portable</td></tr>
+<tr><td>Compiler</td><td>High-level source code to machine code</td><td>Translates the program; the code runs if it follows the language's rules; once translated, the compiler is not needed</td></tr>
+<tr><td>Interpreter</td><td>High-level source code, one line at a time</td><td>Converts a line, then repeats for every line; it is needed every time the source code runs</td></tr>
+</tbody></table></div>
+<p>The comparison exams ask most often is compiler vs interpreter. A compiler translates the whole program at one go. An interpreter works line by line and must be present on every run.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Editors, IDEs and Debuggers</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>To write a program you first need an <strong>editor</strong>, software for typing the instructions and saving them as source code. A translator then produces the object code.</p>
+<p>An <strong>Integrated Development Environment (IDE)</strong> combines a text editor, building tools and a debugger, so a program can be typed, compiled and debugged from one place. NCERT's examples are Python IDLE, Netbeans, Eclipse, Atom and Lazarus. A <strong>debugger</strong> is the software that detects and corrects errors in the source code.</p>
+<p>Translators, editors and IDEs belong to NCERT's programming tools, a third category of software alongside system and application software; see <a href="system-vs-application-software.html">system vs application software</a>. For more practice, try the <a href="computer-awareness-mcqs-basics.html">computer basics MCQs</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Which language is directly understood and executed by the computer? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) Assembly language</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Machine language</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Python</label>
+                            <label><input type="radio" name="q1" value="d"> (d) C++</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) Machine language</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says machine language uses 1s and 0s that the computer directly understands and executes, with no translator needed.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Which translator converts assembly language into machine language? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Compiler</label>
+                            <label><input type="radio" name="q2" value="b"> (b) Interpreter</label>
+                            <label><input type="radio" name="q2" value="c"> (c) Assembler</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Debugger</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) Assembler</p>
+                            <p><strong>💡 Explanation:</strong> An assembler converts assembly code into machine language. A compiler and an interpreter translate high-level languages instead.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Which translator converts and runs a program one line at a time? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) Interpreter</label>
+                            <label><input type="radio" name="q3" value="b"> (b) Compiler</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Assembler</label>
+                            <label><input type="radio" name="q3" value="d"> (d) Linker</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (a) Interpreter</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says an interpreter translates one line at a time instead of the whole program, so it is needed every time the code runs.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Program code written in a high-level language is called: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) Object code</label>
+                            <label><input type="radio" name="q4" value="b"> (b) Machine code</label>
+                            <label><input type="radio" name="q4" value="c"> (c) Binary code</label>
+                            <label><input type="radio" name="q4" value="d"> (d) Source code</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) Source code</p>
+                            <p><strong>💡 Explanation:</strong> Code written in assembly or high-level language is source code. The translator turns it into object, or machine, code.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> Why is assembly language called machine dependent? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) It uses only 1s and 0s</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Code for one type of CPU cannot be used on another</label>
+                            <label><input type="radio" name="q5" value="c"> (c) It needs an interpreter</label>
+                            <label><input type="radio" name="q5" value="d"> (d) It runs only on the internet</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) Code for one type of CPU cannot be used on another</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says the main drawback of assembly code is that it is computer specific: code for one type of CPU cannot be used for another.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which of these is NOT an IDE named by NCERT? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) Eclipse</label>
+                            <label><input type="radio" name="q6" value="b"> (b) Netbeans</label>
+                            <label><input type="radio" name="q6" value="c"> (c) Python IDLE</label>
+                            <label><input type="radio" name="q6" value="d"> (d) Ubuntu</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (d) Ubuntu</p>
+                            <p><strong>💡 Explanation:</strong> NCERT names Python IDLE, Netbeans, Eclipse, Atom and Lazarus as IDEs. Ubuntu is an operating system, not an IDE.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+                    <h3>What is the main difference between a compiler and an interpreter?</h3>
+                    <p>A compiler converts the whole source code into machine code, and after that it is not needed. An interpreter translates and runs one line at a time, so it is needed every time the program runs.</p>
+                    <h3>Is assembly language a low-level or high-level language?</h3>
+                    <p>Low-level. NCERT puts machine language and assembly language in the low-level, machine-dependent category, and languages such as C++, Java and Python in the high-level category.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://ncert.nic.in/textbook/pdf/kecs101.pdf" rel="noopener">Computer Science, Class XI, Chapter 1: Computer System (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: the classification of programming languages, the three language translators and program development tools (section 1.7.3)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="operating-system-types.html">Operating System: Functions and Types</a></li>
+                        <li><a href="system-vs-application-software.html">System Software vs Application Software</a></li>
+                        <li><a href="dbms-basics.html">DBMS Basics: Keys, Normalisation and SQL Commands</a></li>
+                        <li><a href="file-extensions-list.html">File Extensions and File Types</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="windows-keyboard-shortcuts.html" class="nav-btn">← Windows Keyboard Shortcuts: Windows Key Combinations, Alt and Ctrl Shortcuts, File Explorer and Screenshot Keys</a>
+            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
+            <a href="open-source-software.html" class="nav-btn">Open Source vs Proprietary Software: FOSS Examples, GPL and Creative Commons Licences, Freeware, Piracy, and Copyright, Patent and Trademark →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
