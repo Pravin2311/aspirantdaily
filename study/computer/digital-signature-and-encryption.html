@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Signature Meaning, Keys and Certificates: IT Act</title>
+    <meta name="description" content="What a digital signature is under the IT Act 2000: private and public keys, hash function, Digital Signature Certificate, Certifying Authorities, CCA and eSign.">
+    <meta name="keywords" content="digital signature meaning, digital signature certificate, private key and public key, asymmetric crypto system, hash function it act, certifying authority, controller of certifying authorities, electronic signature it act, encryption">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/digital-signature-and-encryption.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/digital-signature-and-encryption.html">
+    <meta property="og:title" content="Digital Signature Meaning, Keys and Certificates: IT Act">
+    <meta property="og:description" content="What a digital signature is under the IT Act 2000: private and public keys, hash function, Digital Signature Certificate, Certifying Authorities, CCA and eSign.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Digital Signature Explained for Exams: Private and Public Keys, Hash Function, Digital Signature Certificate, Certifying Authorities and the CCA under the IT Act, 2000",
+  "description": "What a digital signature is under the IT Act 2000: private and public keys, hash function, Digital Signature Certificate, Certifying Authorities, CCA and eSign.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/digital-signature-and-encryption.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content",
+    "https://ncert.nic.in/textbook/pdf/kecs111.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Digital Signature Explained for Exams: Private and Public Keys, Hash Function, Digital Signature Certificate, Certifying Authorities and the CCA under the IT Act, 2000",
+      "item": "https://www.aspirantdaily.com/study/computer/digital-signature-and-encryption.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a digital signature and an electronic signature?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the IT Act, a digital signature is the key-pair-and-hash method of section 3. An electronic signature is the wider term: any reliable technique in the Second Schedule, such as Aadhaar e-authentication, and it includes the digital signature."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who issues a Digital Signature Certificate in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Certifying Authority licensed under section 24 of the IT Act. The Certifying Authorities are supervised by the Controller of Certifying Authorities, appointed by the Central Government under section 17."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if my private key is stolen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Section 42 says you must tell the Certifying Authority without delay, and you remain liable until you have informed it that the key was compromised."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Digital Signature Explained for Exams: Private and Public Keys, Hash Function, Digital Signature Certificate, Certifying Authorities and the CCA under the IT Act, 2000</span>
+            </div>
+            <h1>Digital Signature Explained for Exams: Private and Public Keys, Hash Function, Digital Signature Certificate, Certifying Authorities and the CCA under the IT Act, 2000</h1>
+            <p class="page-subtitle">Private key creates the signature, public key verifies it • Hash function: same input, same result, cannot be reversed • DSC issued by a licensed Certifying Authority • Controller of Certifying Authorities under section 17 • Encryption methods prescribed under section 84A</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">What a Digital Signature Is</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>NCERT describes digital signatures as the digital equivalent of a paper certificate. They work on a unique digital ID issued to the user by a Certified Authority, and signing a document digitally means attaching the user's identity so that it can be authenticated.</p>
+<p>The Information Technology Act, 2000 gives the legal definition. A <strong>digital signature</strong> is the authentication of an electronic record by a subscriber, by an electronic method that follows section 3 of the Act. The <strong>subscriber</strong> is the person in whose name the certificate is issued. Under section 5, where a law requires a document to be signed, an electronic signature affixed in the prescribed way meets that requirement.</p>
+<p>The Act also uses a wider term, <strong>electronic signature</strong>. It means authentication by any electronic technique listed in the Act's Second Schedule, and it includes the digital signature. Section 3A allows such techniques if they are considered reliable and are listed in the Schedule. The Schedule's first entry is e-authentication using Aadhaar or other e-KYC services.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Private Key, Public Key and Hash Function</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>A digital signature rests on an <strong>asymmetric crypto system</strong>, a secure key pair made of two keys.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Term</th><th>Meaning in the IT Act</th></tr></thead>
+<tbody>
+<tr><td>Private key</td><td>The key of the pair used to <strong>create</strong> a digital signature</td></tr>
+<tr><td>Public key</td><td>The key used to <strong>verify</strong> a digital signature; it is listed in the Digital Signature Certificate</td></tr>
+<tr><td>Key pair</td><td>A private key and its mathematically related public key, so that the public key can verify a signature made by the private key</td></tr>
+<tr><td>Hash function</td><td>An algorithm that turns a sequence of bits into a generally smaller "hash result"</td></tr>
+</tbody></table></div>
+<p>The Act sets two conditions for the hash function. The same record must give the same hash result every time. It must also be computationally infeasible to rebuild the original record from the hash result, or to find two records that give the same hash result.</p>
+<p>Both keys are unique to the subscriber and together form a functioning key pair. Section 15 adds that a signature is a <strong>secure electronic signature</strong> only if the signature creation data was under the signatory's exclusive control when the signature was affixed. For a digital signature, that data is the private key.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">How Signing and Verifying Work</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>Section 3 describes the process in legal terms.</p>
+<ol>
+<li>The subscriber authenticates an electronic record by affixing their digital signature.</li>
+<li>An asymmetric crypto system and a hash function "envelop and transform" the original record into another electronic record.</li>
+<li>Anyone who has the subscriber's public key can then verify the record.</li>
+</ol>
+<p>Only the holder of the private key can create the signature, but anyone can check it with the public key. That is why the public key is published in the certificate while the private key must stay secret.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Digital Signature Certificates and Certifying Authorities</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>A <strong>Certifying Authority (CA)</strong> is a person granted a licence under section 24 to issue electronic signature certificates. Above the CAs sits the <strong>Controller of Certifying Authorities</strong>, whom the Central Government appoints under section 17. Under section 18 the Controller supervises the activities of CAs, certifies their public keys and lays down the standards they must maintain.</p>
+<ul>
+<li><strong>Applying (section 35):</strong> any person may apply to a CA for a certificate. The fee cannot exceed twenty-five thousand rupees. The CA may grant the certificate or reject it with written reasons, but not before the applicant has had a reasonable chance to show cause.</li>
+<li><strong>Issuing (section 36):</strong> the CA certifies, among other things, that the subscriber holds the private key matching the public key in the certificate, that the two form a functioning key pair, and that the certificate's information is accurate.</li>
+<li><strong>Suspending (section 37):</strong> a certificate cannot be suspended for more than fifteen days unless the subscriber has been given a chance to be heard.</li>
+<li><strong>Revoking (section 38):</strong> a CA may revoke a certificate if the subscriber asks, on the subscriber's death, or on the dissolution of the firm or winding up of the company. It may also revoke one if a material fact in it is false, if an issuing requirement was not met, or if the CA's own private key or security system was compromised.</li>
+</ul>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">The Subscriber&#x27;s Duty to Protect the Private Key</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>Section 42 puts the burden on the key holder. Every subscriber must take reasonable care to keep control of the private key and take all steps to prevent its disclosure. If the private key is compromised, the subscriber must tell the Certifying Authority without delay. The Act makes the subscriber liable until the CA has been told.</p>
+<p>Misusing someone's electronic signature is a crime: section 66C of the Act, on identity theft, covers fraudulent use of another person's electronic signature or password. See <a href="social-media-and-it-act.html">IT Act 2000 sections</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Encryption</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<p>NCERT notes that the privacy of sensitive data can be protected through encryption, authentication and other secure methods, so that only authorised users can access it for a legitimate purpose. Encryption can also be used against a victim: in a ransomware attack, the attacker blocks access, usually by encrypting the data, and demands payment.</p>
+<p>The IT Act does not fix a particular cipher. Section 84A lets the Central Government prescribe the modes or methods of encryption, for secure use of the electronic medium and to promote e-governance and e-commerce. For related terms, see <a href="cyber-security-terms.html">cyber security terms</a> and <a href="malware-types.html">malware types</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (8)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Under the IT Act, which key is used to create a digital signature? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) Private key</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Public key</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Hash key</label>
+                            <label><input type="radio" name="q1" value="d"> (d) Master key</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (a) Private key</p>
+                            <p><strong>💡 Explanation:</strong> Section 2(1)(zc) defines the private key as the key of a key pair used to create a digital signature.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Which key verifies a digital signature and is listed in the Digital Signature Certificate? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Private key</label>
+                            <label><input type="radio" name="q2" value="b"> (b) Session key</label>
+                            <label><input type="radio" name="q2" value="c"> (c) Public key</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Secret key</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) Public key</p>
+                            <p><strong>💡 Explanation:</strong> Section 2(1)(zd) defines the public key as the key used to verify a digital signature and listed in the certificate.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Section 3 says a digital signature uses an asymmetric crypto system together with a: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) Firewall</label>
+                            <label><input type="radio" name="q3" value="b"> (b) Hash function</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Password</label>
+                            <label><input type="radio" name="q3" value="d"> (d) Captcha</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (b) Hash function</p>
+                            <p><strong>💡 Explanation:</strong> Section 3(2) says authentication is effected by an asymmetric crypto system and a hash function, which transform the record.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Who supervises Certifying Authorities and certifies their public keys? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) CERT-In</label>
+                            <label><input type="radio" name="q4" value="b"> (b) RBI</label>
+                            <label><input type="radio" name="q4" value="c"> (c) TRAI</label>
+                            <label><input type="radio" name="q4" value="d"> (d) The Controller of Certifying Authorities</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) The Controller of Certifying Authorities</p>
+                            <p><strong>💡 Explanation:</strong> Section 18 gives the Controller of Certifying Authorities, appointed under section 17, the job of supervising CAs and certifying their public keys.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> A Digital Signature Certificate cannot be suspended beyond how many days without a hearing? <span class="badge badge-secondary">hard</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) 7</label>
+                            <label><input type="radio" name="q5" value="b"> (b) 30</label>
+                            <label><input type="radio" name="q5" value="c"> (c) 15</label>
+                            <label><input type="radio" name="q5" value="d"> (d) 90</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (c) 15</p>
+                            <p><strong>💡 Explanation:</strong> Section 37(2) says a certificate shall not be suspended for more than fifteen days unless the subscriber has been heard.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which of these is NOT a ground in section 38(1) for revoking a certificate? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) The subscriber asks for it</label>
+                            <label><input type="radio" name="q6" value="b"> (b) The subscriber dies</label>
+                            <label><input type="radio" name="q6" value="c"> (c) The company is wound up</label>
+                            <label><input type="radio" name="q6" value="d"> (d) The certificate is used abroad</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (d) The certificate is used abroad</p>
+                            <p><strong>💡 Explanation:</strong> Section 38(1) lists the subscriber&#x27;s request, death, and dissolution of the firm or winding up of the company. Use abroad is not listed.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q7.</strong> Which section empowers the Central Government to prescribe modes or methods of encryption? <span class="badge badge-secondary">hard</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q7" value="a"> (a) Section 84A</label>
+                            <label><input type="radio" name="q7" value="b"> (b) Section 66F</label>
+                            <label><input type="radio" name="q7" value="c"> (c) Section 70B</label>
+                            <label><input type="radio" name="q7" value="d"> (d) Section 43A</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q7">
+                            <p><strong>✅ Answer:</strong> (a) Section 84A</p>
+                            <p><strong>💡 Explanation:</strong> Section 84A lets the Central Government prescribe encryption methods for secure use of the electronic medium and to promote e-governance and e-commerce.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q7')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q8.</strong> Under the IT Act, the &#x27;signature creation data&#x27; of a digital signature is the: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q8" value="a"> (a) Public key</label>
+                            <label><input type="radio" name="q8" value="b"> (b) Private key</label>
+                            <label><input type="radio" name="q8" value="c"> (c) Hash result</label>
+                            <label><input type="radio" name="q8" value="d"> (d) Certificate number</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q8">
+                            <p><strong>✅ Answer:</strong> (b) Private key</p>
+                            <p><strong>💡 Explanation:</strong> The explanation to section 15 says that in a digital signature, signature creation data means the subscriber&#x27;s private key.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q8')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>What is the difference between a digital signature and an electronic signature?</h3>
+                    <p>Under the IT Act, a digital signature is the key-pair-and-hash method of section 3. An electronic signature is the wider term: any reliable technique in the Second Schedule, such as Aadhaar e-authentication, and it includes the digital signature.</p>
+                    <h3>Who issues a Digital Signature Certificate in India?</h3>
+                    <p>A Certifying Authority licensed under section 24 of the IT Act. The Certifying Authorities are supervised by the Controller of Certifying Authorities, appointed by the Central Government under section 17.</p>
+                    <h3>What happens if my private key is stolen?</h3>
+                    <p>Section 42 says you must tell the Certifying Authority without delay, and you remain liable until you have informed it that the key was compromised.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content" rel="noopener">The Information Technology Act, 2000 (Act No. 21 of 2000), as on 27 June 2025</a>, India Code, Legislative Department, Government of India (accessed 2026-12-29). Used for: the definitions in section 2, sections 3, 3A, 5, 14, 15, 17, 18, 35 to 38, 40, 42 and 84A, and the Second Schedule..</li>
+                        <li><a href="https://ncert.nic.in/textbook/pdf/kecs111.pdf" rel="noopener">Computer Science, Class XI, Chapter 11: Societal Impact (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: the plain-language description of digital signatures, encryption of sensitive data and ransomware..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="../current-affairs/cybersecurity-policy-india.html">🔐 Cybersecurity Policy in India</a></li>
+                        <li><a href="malware-types.html">Malware: Virus, Worm, Trojan, Ransomware and Spyware</a></li>
+                        <li><a href="cyber-security-terms.html">Cyber Security Terms: Phishing, Vishing, Firewall and 2FA</a></li>
+                        <li><a href="social-media-and-it-act.html">IT Act 2000: Key Sections for Exams</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="email-terms.html" class="nav-btn">← Email Terms for Computer Awareness: To, CC and BCC, From, Sender and Reply-To, Subject and Re:, Header and Body, and the Mail Protocols</a>
+            <a href="index.html" class="nav-btn">Computer Awareness →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC and BCC Difference, and Other Email Terms Explained</title>
+    <meta name="description" content="What To, CC and BCC mean and how they differ, plus From, Sender, Reply-To, Subject, Message-ID, header and body, and SMTP, POP3 and IMAP, from the email standards.">
+    <meta name="keywords" content="cc and bcc difference, cc full form in email, bcc full form, email terms, reply to meaning in email, email header fields, pop3 vs imap, email computer awareness">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/email-terms.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/email-terms.html">
+    <meta property="og:title" content="CC and BCC Difference, and Other Email Terms Explained">
+    <meta property="og:description" content="What To, CC and BCC mean and how they differ, plus From, Sender, Reply-To, Subject, Message-ID, header and body, and SMTP, POP3 and IMAP, from the email standards.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Email Terms for Computer Awareness: To, CC and BCC, From, Sender and Reply-To, Subject and Re:, Header and Body, and the Mail Protocols",
+  "description": "What To, CC and BCC mean and how they differ, plus From, Sender, Reply-To, Subject, Message-ID, header and body, and SMTP, POP3 and IMAP, from the email standards.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/email-terms.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://www.rfc-editor.org/rfc/rfc5322.txt",
+    "https://www.rfc-editor.org/rfc/rfc5321.txt",
+    "https://www.rfc-editor.org/rfc/rfc1939.txt",
+    "https://www.rfc-editor.org/rfc/rfc9051.txt",
+    "https://www.rfc-editor.org/rfc/rfc8314.txt"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Email Terms for Computer Awareness: To, CC and BCC, From, Sender and Reply-To, Subject and Re:, Header and Body, and the Mail Protocols",
+      "item": "https://www.aspirantdaily.com/study/computer/email-terms.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between CC and BCC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both send a copy of the email. Addresses in CC are visible to every recipient. Addresses in BCC, Blind Carbon Copy, are not revealed to the other recipients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If I reply to all, do BCC recipients get my reply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard says BCC addresses should not appear in the To or CC fields of a reply. How reply-all buttons behave is left to each mail program."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Email Terms for Computer Awareness: To, CC and BCC, From, Sender and Reply-To, Subject and Re:, Header and Body, and the Mail Protocols</span>
+            </div>
+            <h1>Email Terms for Computer Awareness: To, CC and BCC, From, Sender and Reply-To, Subject and Re:, Header and Body, and the Mail Protocols</h1>
+            <p class="page-subtitle">CC = Carbon Copy • BCC = Blind Carbon Copy, hidden from other recipients • Only Date and From are required • Re: comes from Latin &#x27;in re&#x27; • SMTP sends, POP3 downloads, IMAP manages mail on the server</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">To, CC and BCC</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Every email has three possible recipient fields, To, CC and BCC. The email standard, RFC 5322, says they have the same form, and the only difference between them is how each is used.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Field</th><th>Full form</th><th>Who goes here</th><th>Seen by other recipients?</th></tr></thead>
+<tbody>
+<tr><td>To</td><td>-</td><td>The primary recipients</td><td>Yes</td></tr>
+<tr><td>CC</td><td>Carbon Copy</td><td>Others who should receive it, though the message may not be directed at them</td><td>Yes</td></tr>
+<tr><td>BCC</td><td>Blind Carbon Copy</td><td>Recipients whose addresses must not be revealed to the other recipients</td><td>No</td></tr>
+</tbody></table></div>
+<p>The name "Carbon Copy" comes from making a copy on a typewriter using carbon paper. With BCC, one common method removes the BCC line before the message goes out, while every recipient, including those in BCC, still gets a copy. Which method is used depends on the mail program. A BCC field may even be sent with no addresses, to tell recipients that blind copies went to someone.</p>
+<p>When you reply to all, the standard says the original To and CC addresses may go in the reply's CC. BCC addresses should not appear in the To or CC of a reply.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Other Header Fields</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>A message is made of <strong>header fields</strong> followed, optionally, by a <strong>body</strong>. The only header fields the standard requires are the date and the originator address; all others are optional. An email address is a local part, then the @ sign, then an Internet domain.</p>
+<ul>
+<li><strong>Date:</strong> when the creator made the message ready to send, for example by pressing "send", not when it is actually transported.</li>
+<li><strong>From:</strong> the author of the message.</li>
+<li><strong>Sender:</strong> the agent that actually sends it. If a secretary sends a message for someone else, the secretary is the Sender and the author is the From.</li>
+<li><strong>Reply-To:</strong> the addresses the author suggests replies go to. Without it, replies go to the From address.</li>
+<li><strong>Subject:</strong> the most common informational field, a short string giving the topic. A reply may start it with "Re: ", from the Latin <em>in re</em>, meaning "in the matter of".</li>
+<li><strong>Message-ID:</strong> a unique, machine-readable identifier for a particular version of a message.</li>
+</ul>
+<p>Each line must be no more than 998 characters and should be no more than 78. The basic standard allows only US-ASCII characters 1 to 127; the MIME documents extend it to other characters.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Sending and Receiving: SMTP, POP3 and IMAP</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Protocol</th><th>Job</th><th>Secure port</th></tr></thead>
+<tbody>
+<tr><td>SMTP</td><td>Transfers mail reliably and efficiently</td><td>465 (message submission over TLS)</td></tr>
+<tr><td>POP3</td><td>Lets a device retrieve mail the server holds for it; mail is normally downloaded and then deleted</td><td>995</td></tr>
+<tr><td>IMAP</td><td>Lets a client access and manipulate mail on the server, with remote folders that work like local ones</td><td>993</td></tr>
+</tbody></table></div>
+<p>For the plain ports and the other internet protocols, see <a href="internet-protocols.html">internet protocols and ports</a>. For more computer terms, see <a href="internet-terms.html">internet terms</a> and <a href="computer-abbreviations.html">computer abbreviations</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> In email, CC stands for: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) Carbon Copy</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Central Copy</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Common Contact</label>
+                            <label><input type="radio" name="q1" value="d"> (d) Closed Copy</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (a) Carbon Copy</p>
+                            <p><strong>💡 Explanation:</strong> RFC 5322 says Cc means Carbon Copy, after making a copy on a typewriter with carbon paper.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Recipients whose addresses must be hidden from the other recipients should be put in: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) To</label>
+                            <label><input type="radio" name="q2" value="b"> (b) CC</label>
+                            <label><input type="radio" name="q2" value="c"> (c) BCC</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Reply-To</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) BCC</p>
+                            <p><strong>💡 Explanation:</strong> BCC, Blind Carbon Copy, holds recipients whose addresses are not to be revealed to the other recipients of the message.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Which two header fields are the only required ones in an email message? <span class="badge badge-secondary">hard</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) To and Subject</label>
+                            <label><input type="radio" name="q3" value="b"> (b) From and Subject</label>
+                            <label><input type="radio" name="q3" value="c"> (c) To and CC</label>
+                            <label><input type="radio" name="q3" value="d"> (d) Date and From</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (d) Date and From</p>
+                            <p><strong>💡 Explanation:</strong> RFC 5322 says the only required header fields are the origination date and the originator address; all others are optional.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> If a secretary sends an email on behalf of a manager, the secretary&#x27;s address belongs in the: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) From field</label>
+                            <label><input type="radio" name="q4" value="b"> (b) Sender field</label>
+                            <label><input type="radio" name="q4" value="c"> (c) Reply-To field</label>
+                            <label><input type="radio" name="q4" value="d"> (d) BCC field</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (b) Sender field</p>
+                            <p><strong>💡 Explanation:</strong> From holds the author, the manager. Sender holds the agent who actually transmits the message, here the secretary.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> The &#x27;Re:&#x27; at the start of a reply&#x27;s subject comes from: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Latin &#x27;in re&#x27;, meaning &#x27;in the matter of&#x27;</label>
+                            <label><input type="radio" name="q5" value="b"> (b) &#x27;Reply&#x27;</label>
+                            <label><input type="radio" name="q5" value="c"> (c) &#x27;Return&#x27;</label>
+                            <label><input type="radio" name="q5" value="d"> (d) &#x27;Received&#x27;</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (a) Latin &#x27;in re&#x27;, meaning &#x27;in the matter of&#x27;</p>
+                            <p><strong>💡 Explanation:</strong> RFC 5322 says &#x27;Re: &#x27; is an abbreviation of the Latin &#x27;in re&#x27;, meaning &#x27;in the matter of&#x27;.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which protocol normally downloads mail and then deletes it from the server? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) SMTP</label>
+                            <label><input type="radio" name="q6" value="b"> (b) IMAP</label>
+                            <label><input type="radio" name="q6" value="c"> (c) POP3</label>
+                            <label><input type="radio" name="q6" value="d"> (d) HTTP</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) POP3</p>
+                            <p><strong>💡 Explanation:</strong> RFC 1939 says that with POP3 mail is normally downloaded and then deleted; IMAP instead manages mail kept on the server.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+                    <h3>What is the difference between CC and BCC?</h3>
+                    <p>Both send a copy of the email. Addresses in CC are visible to every recipient. Addresses in BCC, Blind Carbon Copy, are not revealed to the other recipients.</p>
+                    <h3>If I reply to all, do BCC recipients get my reply?</h3>
+                    <p>The standard says BCC addresses should not appear in the To or CC fields of a reply. How reply-all buttons behave is left to each mail program.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc5322.txt" rel="noopener">RFC 5322: Internet Message Format (October 2008)</a>, IETF (RFC Editor) (accessed 2026-12-29). Used for: the message structure, the address format and every header field described (sections 2.1, 3.4.1 and 3.6)..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc5321.txt" rel="noopener">RFC 5321: Simple Mail Transfer Protocol (October 2008)</a>, IETF (RFC Editor) (accessed 2026-12-29). Used for: the purpose of SMTP (section 2)..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc1939.txt" rel="noopener">RFC 1939: Post Office Protocol - Version 3 (May 1996)</a>, IETF (RFC Editor) (accessed 2026-12-29). Used for: what POP3 does (section 1)..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc9051.txt" rel="noopener">RFC 9051: Internet Message Access Protocol (IMAP) Version 4rev2 (August 2021)</a>, IETF (RFC Editor) (accessed 2026-12-29). Used for: what IMAP does (abstract)..</li>
+                        <li><a href="https://www.rfc-editor.org/rfc/rfc8314.txt" rel="noopener">RFC 8314: Cleartext Considered Obsolete: Use of TLS for Email Submission and Access (January 2018)</a>, IETF (RFC Editor) (accessed 2026-12-29). Used for: the secure ports 995, 993 and 465 (section 3)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="internet-terms.html">Internet Terms: URL, DNS, ISP, Browser and Cookies</a></li>
+                        <li><a href="cloud-computing-types.html">Cloud Computing: IaaS, PaaS, SaaS</a></li>
+                        <li><a href="artificial-intelligence-basics.html">AI, Machine Learning and Generative AI Basics</a></li>
+                        <li><a href="upi-and-digital-payment-systems.html">UPI, IMPS, NEFT and RTGS Compared</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="windows-keyboard-shortcuts.html" class="nav-btn">← Windows Keyboard Shortcuts: Windows Key Combinations, Alt and Ctrl Shortcuts, File Explorer and Screenshot Keys</a>
+            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
+            <a href="digital-signature-and-encryption.html" class="nav-btn">Digital Signature Explained for Exams: Private and Public Keys, Hash Function, Digital Signature Certificate, Certifying Authorities and the CCA under the IT Act, 2000 →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
