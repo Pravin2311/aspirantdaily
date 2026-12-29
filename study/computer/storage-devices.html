@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primary vs Secondary Memory: RAM, ROM, Cache, HDD and SSD</title>
+    <meta name="description" content="Primary and secondary memory from NCERT: RAM vs ROM, volatile vs non-volatile, cache, HDD, SSD, CD/DVD and pen drives, plus the data, address and control bus.">
+    <meta name="keywords" content="primary and secondary memory, difference between ram and rom, volatile and non volatile memory, cache memory, secondary storage devices, hdd vs ssd, data bus address bus control bus, computer awareness memory questions">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/storage-devices.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/storage-devices.html">
+    <meta property="og:title" content="Primary vs Secondary Memory: RAM, ROM, Cache, HDD and SSD">
+    <meta property="og:description" content="Primary and secondary memory from NCERT: RAM vs ROM, volatile vs non-volatile, cache, HDD, SSD, CD/DVD and pen drives, plus the data, address and control bus.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Primary and Secondary Memory: RAM vs ROM, Cache, Storage Devices like HDD, SSD and Pen Drive, and the System Bus",
+  "description": "Primary and secondary memory from NCERT: RAM vs ROM, volatile vs non-volatile, cache, HDD, SSD, CD/DVD and pen drives, plus the data, address and control bus.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/storage-devices.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://ncert.nic.in/textbook/pdf/kecs101.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Primary and Secondary Memory: RAM vs ROM, Cache, Storage Devices like HDD, SSD and Pen Drive, and the System Bus",
+      "item": "https://www.aspirantdaily.com/study/computer/storage-devices.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does a computer need both RAM and a hard disk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RAM is fast and the CPU works with it directly, but it is volatile and limited in size. The hard disk is non-volatile and much larger, so it keeps programs and files when the power is off. Its contents are brought into RAM when the CPU needs them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is cache faster than RAM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NCERT explains that RAM is faster than secondary storage but slower than the processor, so a very high speed cache is placed between them to hold copies of frequently used data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is an SSD faster than an HDD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NCERT says SSDs support very fast data transfer compared with earlier HDDs. Both are secondary storage and keep data when the power is off."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Primary and Secondary Memory: RAM vs ROM, Cache, Storage Devices like HDD, SSD and Pen Drive, and the System Bus</span>
+            </div>
+            <h1>Primary and Secondary Memory: RAM vs ROM, Cache, Storage Devices like HDD, SSD and Pen Drive, and the System Bus</h1>
+            <p class="page-subtitle">RAM volatile, ROM non-volatile • Cache sits between CPU and RAM • Secondary memory: non-volatile, larger, slower, cheaper • HDD, SSD, CD/DVD, memory card, pen drive • Data bus two-way, address and control bus one-way</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">Two Kinds of Memory</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>A computer needs memory to hold the data and instructions it is processing. When people talk about a computer's memory, they usually mean its <strong>primary memory</strong>, also called main memory. <strong>Secondary memory</strong>, also called a storage device, keeps data, instructions and results permanently for later use.</p>
+<p>Programs and data have to be loaded into primary memory before the CPU can process them, because the CPU reads and writes primary memory directly. It cannot reach secondary memory directly: anything stored on a disk is first brought into main memory.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">RAM vs ROM</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>Primary memory is of two types, RAM (Random Access Memory) and ROM (Read Only Memory).</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Feature</th><th>RAM</th><th>ROM</th></tr></thead>
+<tbody>
+<tr><td>Volatility</td><td>Volatile: contents wiped out when power is off</td><td>Non-volatile: contents kept when power is off</td></tr>
+<tr><td>Use</td><td>Holds data temporarily while the computer works; programs are loaded here when they start</td><td>Small, fast permanent store for contents that rarely change</td></tr>
+<tr><td>Example</td><td>The program you are running and its data</td><td>The boot loader that loads the operating system</td></tr>
+<tr><td>Other name</td><td>Main memory</td><td></td></tr>
+</tbody></table></div>
+<p>Whenever the computer starts or an application is launched, the program and data it needs are loaded into RAM, which is faster than secondary storage.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Cache Memory</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>RAM is faster than secondary storage but still not as fast as the processor, so the CPU could be kept waiting. To prevent this, a very high speed memory called <strong>cache</strong> is placed between the CPU and primary memory. It keeps copies of the data from the memory locations used most often. When the CPU needs data, it checks the cache first. If the data is there, it is read from the cache; if not, the CPU goes to primary memory.</p>
+<p>That gives a simple speed order to remember: registers inside the CPU, then cache, then RAM, then secondary storage.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Secondary Memory and Storage Devices</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Primary memory is limited in size, and it is either volatile (RAM) or read-only (ROM). So a computer also needs secondary memory to store data and instructions permanently. Secondary memory is:</p>
+<ul>
+<li><strong>non-volatile</strong>, so it keeps data without power;</li>
+<li><strong>larger</strong> than primary memory;</li>
+<li><strong>slower and cheaper</strong> than main memory;</li>
+<li><strong>not directly accessible</strong> by the CPU.</li>
+</ul>
+<p>NCERT's examples are the hard disk drive (HDD), CD/DVD and memory card. Newer solid state drives (SSDs) transfer data much faster than earlier HDDs, and small portable flash or pen drives have made it easy to move data between computers.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">The System Bus</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>Data travels between the parts of a computer over physical wires called a <strong>bus</strong>, for example between a USB port and the hard disk, or between the hard disk and main memory. There are three buses, and together they make the <strong>system bus</strong>:</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Bus</th><th>Carries</th><th>Direction</th></tr></thead>
+<tbody>
+<tr><td>Data bus</td><td>Data between components</td><td>Bidirectional</td></tr>
+<tr><td>Address bus</td><td>The memory address the CPU wants to read or write</td><td>Unidirectional</td></tr>
+<tr><td>Control bus</td><td>Control signals, such as read or write</td><td>Unidirectional</td></tr>
+</tbody></table></div>
+<p>The data bus is two-way because the CPU both reads data from memory and writes data to it. A memory controller manages the flow of data into and out of main memory.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Pairs Exams Like to Swap</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<ul>
+<li><strong>RAM vs ROM:</strong> volatile vs non-volatile.</li>
+<li><strong>Primary vs secondary:</strong> CPU accesses directly vs must be loaded into RAM first.</li>
+<li><strong>Cache vs RAM:</strong> faster and smaller, between CPU and RAM vs main memory.</li>
+<li><strong>HDD vs SSD:</strong> both secondary storage; SSD transfers data much faster.</li>
+<li><strong>Data bus vs address bus:</strong> two-way vs one-way.</li>
+</ul>
+<p>Related notes: <a href="memory-units-bit-to-yottabyte.html">memory units from bit to yottabyte</a>, <a href="input-output-devices.html">input and output devices</a> and <a href="operating-system-types.html">the operating system</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Which memory loses its contents when the power is switched off? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) ROM</label>
+                            <label><input type="radio" name="q1" value="b"> (b) RAM</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Hard disk</label>
+                            <label><input type="radio" name="q1" value="d"> (d) SSD</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) RAM</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says RAM is volatile: as soon as the power supply is turned off, all the contents of RAM are wiped out. ROM, HDD and SSD are non-volatile.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> The boot loader that loads the operating system is stored in: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Cache</label>
+                            <label><input type="radio" name="q2" value="b"> (b) RAM</label>
+                            <label><input type="radio" name="q2" value="c"> (c) ROM</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Registers</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) ROM</p>
+                            <p><strong>💡 Explanation:</strong> NCERT gives the startup program, or boot loader, as its example of what is stored in ROM.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Cache memory is placed between: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) RAM and hard disk</label>
+                            <label><input type="radio" name="q3" value="b"> (b) CPU and primary memory</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Keyboard and CPU</label>
+                            <label><input type="radio" name="q3" value="d"> (d) ROM and RAM</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (b) CPU and primary memory</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says a very high speed memory called cache is placed between the CPU and the primary memory to speed up the CPU.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Which statement about secondary memory is correct? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) It is volatile</label>
+                            <label><input type="radio" name="q4" value="b"> (b) The CPU accesses it directly</label>
+                            <label><input type="radio" name="q4" value="c"> (c) It is slower and cheaper than main memory</label>
+                            <label><input type="radio" name="q4" value="d"> (d) It is smaller than primary memory</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (c) It is slower and cheaper than main memory</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says secondary memory is non-volatile, larger than primary memory, slower and cheaper, and cannot be accessed directly by the CPU.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> Which bus is bidirectional? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Address bus</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Control bus</label>
+                            <label><input type="radio" name="q5" value="c"> (c) Data bus</label>
+                            <label><input type="radio" name="q5" value="d"> (d) None of them</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (c) Data bus</p>
+                            <p><strong>💡 Explanation:</strong> The data bus carries data both to and from memory, so NCERT calls it bidirectional. The address and control buses are unidirectional.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which of these is NOT a secondary storage device? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) SSD</label>
+                            <label><input type="radio" name="q6" value="b"> (b) Pen drive</label>
+                            <label><input type="radio" name="q6" value="c"> (c) Memory card</label>
+                            <label><input type="radio" name="q6" value="d"> (d) RAM</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (d) RAM</p>
+                            <p><strong>💡 Explanation:</strong> RAM is primary memory, also called main memory. SSD, pen drive and memory card are secondary storage devices.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>Why does a computer need both RAM and a hard disk?</h3>
+                    <p>RAM is fast and the CPU works with it directly, but it is volatile and limited in size. The hard disk is non-volatile and much larger, so it keeps programs and files when the power is off. Its contents are brought into RAM when the CPU needs them.</p>
+                    <h3>Is cache faster than RAM?</h3>
+                    <p>Yes. NCERT explains that RAM is faster than secondary storage but slower than the processor, so a very high speed cache is placed between them to hold copies of frequently used data.</p>
+                    <h3>Is an SSD faster than an HDD?</h3>
+                    <p>NCERT says SSDs support very fast data transfer compared with earlier HDDs. Both are secondary storage and keep data when the power is off.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://ncert.nic.in/textbook/pdf/kecs101.pdf" rel="noopener">Computer Science, Class XI, Chapter 1: Computer System (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: primary memory (RAM and ROM), cache, secondary memory and storage devices, and data transfer over the system bus (sections 1.3.2 and 1.4)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="../../repeated-questions/computer-awareness-cheat-code.html">Computer Awareness Cheat Code: 15 Must-Know Facts</a></li>
+                        <li><a href="computer-memory-types.html">Computer Memory: RAM, ROM, Cache and Secondary Storage</a></li>
+                        <li><a href="memory-units-bit-to-yottabyte.html">Memory Units: Bit, Byte, KB to YB</a></li>
+                        <li><a href="number-system-conversion.html">Binary, Octal, Decimal and Hexadecimal Conversion</a></li>
+                        <li><a href="computer-abbreviations.html">Computer Abbreviations and Full Forms</a></li>
+                        <li><a href="logic-gates.html">Logic Gates and Truth Tables</a></li>
+                        <li><a href="computer-history-and-pioneers.html">History of Computers and Pioneers</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="input-output-devices.html" class="nav-btn">← Input and Output Devices of a Computer: Definitions, Examples, Printers and How Data Flows Through the CPU</a>
+            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
+            <a href="system-vs-application-software.html" class="nav-btn">System Software vs Application Software: The Three Categories of Software, Utilities, Device Drivers, Programming Tools and Examples →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>

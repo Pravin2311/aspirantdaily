@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simplex, Half Duplex and Full Duplex: Modes with Examples</title>
+    <meta name="description" content="Simplex, half duplex and full duplex from NCERT: keyboard and speaker, walkie-talkie, phones, plus circuit vs packet switching and a data-rate example.">
+    <meta name="keywords" content="simplex half duplex full duplex examples, transmission modes, types of data communication, walkie talkie half duplex, full duplex example, circuit switching vs packet switching, data transfer rate, computer networking questions">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/transmission-modes.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/transmission-modes.html">
+    <meta property="og:title" content="Simplex, Half Duplex and Full Duplex: Modes with Examples">
+    <meta property="og:description" content="Simplex, half duplex and full duplex from NCERT: keyboard and speaker, walkie-talkie, phones, plus circuit vs packet switching and a data-rate example.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Transmission Modes: Simplex, Half-Duplex and Full-Duplex Communication with Examples, and Circuit vs Packet Switching",
+  "description": "Simplex, half duplex and full duplex from NCERT: keyboard and speaker, walkie-talkie, phones, plus circuit vs packet switching and a data-rate example.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/transmission-modes.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://ncert.nic.in/textbook/pdf/lecs111.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Transmission Modes: Simplex, Half-Duplex and Full-Duplex Communication with Examples, and Circuit vs Packet Switching",
+      "item": "https://www.aspirantdaily.com/study/computer/transmission-modes.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a mobile phone call simplex, half-duplex or full-duplex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Full-duplex. NCERT names mobile phones and landline telephones as examples, because both people can talk and listen at the same time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between half-duplex and full-duplex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both are two-way. In half-duplex only one side can send at a time, as with a walkie-talkie. In full-duplex both sides send and receive simultaneously, as on a phone call."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does packet switching keep the line busy for the whole message?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. In packet switching the channel is occupied only while each packet is being sent, and is then free for other users. A circuit-switched path stays dedicated for the whole connection."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Transmission Modes: Simplex, Half-Duplex and Full-Duplex Communication with Examples, and Circuit vs Packet Switching</span>
+            </div>
+            <h1>Transmission Modes: Simplex, Half-Duplex and Full-Duplex Communication with Examples, and Circuit vs Packet Switching</h1>
+            <p class="page-subtitle">Simplex: one way (keyboard, speaker, IoT appliance control) • Half-duplex: both ways, one at a time (walkie-talkie) • Full-duplex: both ways at once (mobile and landline phones) • Circuit vs packet switching</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">Three Modes of Data Communication</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Data communication happens as signals between two or more devices, over a point-to-point or multipoint channel. NCERT groups it into three types by the direction data can flow and whether both sides can send at once.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Mode</th><th>Direction</th><th>At the same time?</th><th>NCERT analogy</th><th>Examples</th></tr></thead>
+<tbody>
+<tr><td>Simplex</td><td>One way only</td><td>Not applicable</td><td>One-way street</td><td>Keyboard to computer, audio to a speaker, controlling home appliances through IoT</td></tr>
+<tr><td>Half-duplex</td><td>Both ways</td><td>No, one side at a time</td><td>Narrow bridge shared by traffic from both sides</td><td>Walkie-talkie</td></tr>
+<tr><td>Full-duplex</td><td>Both ways</td><td>Yes</td><td>Two-way road</td><td>Mobile phones, landline telephones</td></tr>
+</tbody></table></div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">Simplex, Half-Duplex and Full-Duplex in Detail</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p><strong>Simplex</strong> is one-way communication. One device only sends and the other only receives, and the whole capacity of the link carries that single direction. Typing on a keyboard and sending sound to a speaker are simplex. So is controlling fans, lights or an oven at home from the office through IoT.</p>
+<p><strong>Half-duplex</strong> is two-way, but only one device can send at a time: while one sends, the other receives, and then they swap. NCERT calls it a simplex channel whose direction can be switched. A walkie-talkie works this way. Pressing push-to-talk turns on that set's transmitter and turns off its receiver, so everyone else can only listen.</p>
+<p><strong>Full-duplex</strong> is two-way with both devices sending and receiving at the same time, as on a mobile or landline phone call. The link's capacity is shared between the two directions. That can be done with two separate simplex lines, one for each direction, or by dividing a single channel between the signals going each way.</p>
+<p>The two-lines idea explains a fact from the transmission media chapter: optical fibre is unidirectional, so two fibre cables are needed for full-duplex communication. NCERT also notes that devices using the Point to Point Protocol (PPP) must have duplex modes.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Circuit Switching vs Packet Switching</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>Giving every pair of devices its own dedicated line is too costly in a large network. Instead, <strong>switching</strong> routes data through intermediate nodes, setting up a temporary route for it. The two common techniques are:</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Point</th><th>Circuit switching</th><th>Packet switching</th></tr></thead>
+<tbody>
+<tr><td>Path</td><td>A dedicated path is set up before communication starts</td><td>No fixed path; packets travel independently</td></tr>
+<tr><td>Route of the data</td><td>Everything follows the same path</td><td>Packets of one message may take different routes</td></tr>
+<tr><td>Channel use</td><td>Reserved for the connection</td><td>Occupied only while a packet is being sent</td></tr>
+<tr><td>Example</td><td>A telephone call in earlier days</td><td>Messages split into packets with a destination header</td></tr>
+</tbody></table></div>
+<p>In packet switching, each packet has two parts: a header holding the destination address and other information, and the message part. When all the packets arrive, they are reassembled into the complete message.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Worked Example: Data Transfer Rate</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Data transfer rate, also called bit rate, is the number of bits sent from source to destination in one second, measured in bits per second (bps). NCERT's Example 11.1 asks what data rate is needed to upload a document at 10 pages every 20 seconds, if one page holds 1600 characters and each character is 8 bits.</p>
+<p>Bits in one page: 1600 × 8 = 12800 bits.</p>
+<p>Bits in 10 pages: 10 × 12800 = 128000 bits.</p>
+<p>These are sent in 20 seconds, so the rate needed is 128000 ÷ 20 = 6400 bps.</p>
+<p>For bandwidth and the cables and waves that carry these signals, see the <a href="transmission-media.html">transmission media notes</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Pairs Exams Like to Swap</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<ul>
+<li><strong>Half-duplex vs full-duplex:</strong> both are two-way; only full-duplex lets both sides send at once.</li>
+<li><strong>Walkie-talkie vs telephone:</strong> half-duplex vs full-duplex.</li>
+<li><strong>Keyboard vs walkie-talkie:</strong> simplex vs half-duplex.</li>
+<li><strong>Circuit vs packet switching:</strong> dedicated path vs independent packets.</li>
+<li><strong>Bit rate vs bandwidth:</strong> bits per second vs a range of frequencies in hertz.</li>
+</ul>
+<p>Related notes: <a href="transmission-media.html">transmission media</a>, <a href="computer-networks-lan-man-wan.html">LAN, MAN and WAN</a>, <a href="network-topologies.html">network topologies</a> and <a href="internet-protocols.html">internet protocols and ports</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> A walkie-talkie is an example of: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) Simplex</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Half-duplex</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Full-duplex</label>
+                            <label><input type="radio" name="q1" value="d"> (d) Packet switching</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) Half-duplex</p>
+                            <p><strong>💡 Explanation:</strong> NCERT gives the walkie-talkie as its half-duplex example: both sides can talk, but only one at a time, using the push-to-talk button.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Which mode allows communication in both directions at the same time? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Simplex</label>
+                            <label><input type="radio" name="q2" value="b"> (b) Half-duplex</label>
+                            <label><input type="radio" name="q2" value="c"> (c) Full-duplex</label>
+                            <label><input type="radio" name="q2" value="d"> (d) None of these</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) Full-duplex</p>
+                            <p><strong>💡 Explanation:</strong> Full-duplex lets both devices send and receive simultaneously, like a two-way road. NCERT&#x27;s examples are mobile phones and landline telephones.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Data sent from a keyboard to the computer is an example of: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) Simplex</label>
+                            <label><input type="radio" name="q3" value="b"> (b) Half-duplex</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Full-duplex</label>
+                            <label><input type="radio" name="q3" value="d"> (d) Multiplexing</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (a) Simplex</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says data entered through a keyboard and audio sent to a speaker are one-way, or simplex, communications.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> In which technique is a dedicated path set up before communication starts? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) Packet switching</label>
+                            <label><input type="radio" name="q4" value="b"> (b) Circuit switching</label>
+                            <label><input type="radio" name="q4" value="c"> (c) Half-duplex</label>
+                            <label><input type="radio" name="q4" value="d"> (d) Simplex</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (b) Circuit switching</p>
+                            <p><strong>💡 Explanation:</strong> In circuit switching a dedicated path is identified before communication starts, and all packets follow it. An old telephone call is NCERT&#x27;s example.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> Why are two optical fibre cables needed for full-duplex communication? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Fibre is expensive</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Fibre is unidirectional</label>
+                            <label><input type="radio" name="q5" value="c"> (c) Fibre carries electric signals</label>
+                            <label><input type="radio" name="q5" value="d"> (d) Fibre needs line of sight</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) Fibre is unidirectional</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says optic fibres are unidirectional, so two cables are required for full-duplex communication.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Using NCERT&#x27;s Example 11.1 (10 pages in 20 s, 1600 characters a page, 8 bits a character), the data rate needed is: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) 640 bps</label>
+                            <label><input type="radio" name="q6" value="b"> (b) 1280 bps</label>
+                            <label><input type="radio" name="q6" value="c"> (c) 6400 bps</label>
+                            <label><input type="radio" name="q6" value="d"> (d) 12800 bps</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (c) 6400 bps</p>
+                            <p><strong>💡 Explanation:</strong> One page is 1600 × 8 = 12,800 bits, so 10 pages are 128,000 bits. Sent in 20 seconds, that is 128,000 ÷ 20 = 6,400 bits per second.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <h3>Is a mobile phone call simplex, half-duplex or full-duplex?</h3>
+                    <p>Full-duplex. NCERT names mobile phones and landline telephones as examples, because both people can talk and listen at the same time.</p>
+                    <h3>What is the difference between half-duplex and full-duplex?</h3>
+                    <p>Both are two-way. In half-duplex only one side can send at a time, as with a walkie-talkie. In full-duplex both sides send and receive simultaneously, as on a phone call.</p>
+                    <h3>Does packet switching keep the line busy for the whole message?</h3>
+                    <p>No. In packet switching the channel is occupied only while each packet is being sent, and is then free for other users. A circuit-switched path stays dedicated for the whole connection.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://ncert.nic.in/textbook/pdf/lecs111.pdf" rel="noopener">Computer Science, Class XII, Chapter 11: Data Communication (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: data transfer rate (11.3.2), the three types of data communication (11.4), switching techniques (11.5), optical fibre and PPP (11.6.1, 11.8.4)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. 3 calculations on this page were recomputed by software and matched. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="computer-networks-lan-man-wan.html">Computer Networks: LAN, MAN, WAN and PAN</a></li>
+                        <li><a href="network-topologies.html">Network Topologies: Bus, Star, Ring, Mesh</a></li>
+                        <li><a href="internet-protocols.html">HTTP, FTP, SMTP, POP3 and IMAP</a></li>
+                        <li><a href="ip-address-ipv4-ipv6.html">IP Addresses: IPv4 vs IPv6</a></li>
+                        <li><a href="transmission-media.html">Transmission Media: Wired and Wireless</a></li>
+                        <li><a href="networking-devices.html">Hub, Switch, Router, Modem and Gateway</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="dbms-basics.html" class="nav-btn">← DBMS Basics: File System vs Database, Schema and Instance, Relational Model Terms and the Difference Between Primary Key, Candidate Key and Foreign Key</a>
+            <a href="index.html" class="nav-btn">Computer Awareness →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>

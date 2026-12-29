@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Software vs Application Software: Types and Examples</title>
+    <meta name="description" content="System and application software from NCERT: OS, utilities and device drivers vs general-purpose and customised apps, with programming tools and examples.">
+    <meta name="keywords" content="system software vs application software, types of software, examples of system software, examples of application software, utility software examples, device driver, general purpose and customised software, hardware and software difference">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/system-vs-application-software.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/system-vs-application-software.html">
+    <meta property="og:title" content="System Software vs Application Software: Types and Examples">
+    <meta property="og:description" content="System and application software from NCERT: OS, utilities and device drivers vs general-purpose and customised apps, with programming tools and examples.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "System Software vs Application Software: The Three Categories of Software, Utilities, Device Drivers, Programming Tools and Examples",
+  "description": "System and application software from NCERT: OS, utilities and device drivers vs general-purpose and customised apps, with programming tools and examples.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/system-vs-application-software.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://ncert.nic.in/textbook/pdf/kecs101.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "System Software vs Application Software: The Three Categories of Software, Utilities, Device Drivers, Programming Tools and Examples",
+      "item": "https://www.aspirantdaily.com/study/computer/system-vs-application-software.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is an operating system application software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. NCERT calls the operating system the most basic system software, without which other software cannot work. Application software runs on top of it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is anti-virus system software or application software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NCERT classes anti-virus as a system utility, which is a kind of system software. It is one of the utilities that do not come with the operating system but are installed to improve the system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do compilers fit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compilers, interpreters and assemblers are programming tools, NCERT's third category of software alongside system and application software. Their differences are covered in the operating system notes."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>System Software vs Application Software: The Three Categories of Software, Utilities, Device Drivers, Programming Tools and Examples</span>
+            </div>
+            <h1>System Software vs Application Software: The Three Categories of Software, Utilities, Device Drivers, Programming Tools and Examples</h1>
+            <p class="page-subtitle">System software: OS, utilities, device drivers • Programming tools: languages, translators, IDEs • Application software: general purpose (Calc, GIMP) or customised (school management) • A computer can run without apps, not without system software</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">Hardware, Software and the Three Categories</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Hardware is the physical part of a computer that can be seen and touched: RAM, keyboard, printer, monitor, CPU. But hardware is of no use on its own. It needs sets of instructions to operate it, and those instructions are <strong>software</strong>, the part of a computer that cannot be touched or seen. We cannot instruct the hardware directly, so software acts as the interface between users and the hardware.</p>
+<p>NCERT divides software into <strong>three</strong> categories by how it interacts with the hardware and what it does:</p>
+<ol>
+<li><strong>System software:</strong> runs the computer itself.</li>
+<li><strong>Programming tools:</strong> used to write and translate programs.</li>
+<li><strong>Application software:</strong> does the jobs users want done.</li>
+</ol>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">How System and Application Software Differ</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Feature</th><th>System software</th><th>Application software</th></tr></thead>
+<tbody>
+<tr><td>Purpose</td><td>Provides the basic functionality to operate the computer</td><td>Meets the different needs of different users</td></tr>
+<tr><td>Works with</td><td>The hardware, directly</td><td>Runs on top of the system software</td></tr>
+<tr><td>Kinds</td><td>Operating system, system utilities, device drivers</td><td>General purpose and customised</td></tr>
+<tr><td>Examples</td><td>Windows, Linux, Android; disk defragmenter; anti-virus</td><td>LibreOffice Calc, GIMP, Photoshop, a web browser; school management software</td></tr>
+<tr><td>Can the computer work without it?</td><td>No</td><td>Yes</td></tr>
+</tbody></table></div>
+<p>The last row is NCERT's own test. You can use a computer with no word processor installed, but not one with no operating system.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Inside System Software</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<ul>
+<li><strong>Operating system:</strong> the most basic system software; other software cannot work without it. Popular examples are Windows, Linux, Macintosh, Ubuntu, Fedora, Android and iOS.</li>
+<li><strong>System utilities:</strong> software for maintaining and configuring the computer. Some ship with the operating system, such as the disk defragmentation tool, the formatting utility and system restore. Others are installed to improve performance, such as anti-virus, disk cleaner and disk compression software.</li>
+<li><strong>Device drivers:</strong> each driver makes sure one particular device works properly. The operating system cannot handle every existing and new device by itself, so control of each device at the hardware level is handed to its driver. The driver sits between the device and the operating system, much like a language translator.</li>
+</ul>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">Programming Tools</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>Programs are written in programming languages, which come in two groups. <strong>Low-level languages</strong> (machine language and assembly language) are machine dependent. <strong>High-level languages</strong> such as C++, Java and Python are machine independent and simpler to write.</p>
+<p>Because the computer understands only machine language, a translator converts the program. The three translators are the assembler, the compiler and the interpreter; see <a href="operating-system-types.html">the operating system notes</a> for how they differ. Programmers also use an Integrated Development Environment (IDE), which combines a text editor, building tools and a debugger. Examples are Python IDLE, Netbeans, Eclipse, Atom and Lazarus.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Two Kinds of Application Software</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p><strong>General purpose software</strong> is ready-made for a wide audience to use as they need, such as the LibreOffice Calc spreadsheet, Adobe Photoshop, GIMP, the Mozilla web browser and iTunes.</p>
+<p><strong>Customised software</strong> is tailor-made for a particular organisation or person, such as a website, school management software or accounting software. NCERT compares it to buying cloth and having a garment tailored to your fit, colour and fabric.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Pairs Exams Like to Swap</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+<ul>
+<li><strong>Operating system vs word processor:</strong> system software vs an application.</li>
+<li><strong>Utility vs device driver:</strong> maintains the whole system vs runs one device.</li>
+<li><strong>Defragmenter vs anti-virus:</strong> both utilities; the first ships with the OS, the second is added.</li>
+<li><strong>General purpose vs customised:</strong> ready-made for everyone vs tailor-made for one user.</li>
+<li><strong>Low-level vs high-level language:</strong> machine dependent vs machine independent.</li>
+</ul>
+<p>Related notes: <a href="operating-system-types.html">operating system functions and translators</a>, <a href="input-output-devices.html">input and output devices</a> and <a href="ms-word-shortcuts.html">MS Word</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Practice Questions (6)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Which of these is system software? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) MS Word</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Device driver</label>
+                            <label><input type="radio" name="q1" value="c"> (c) GIMP</label>
+                            <label><input type="radio" name="q1" value="d"> (d) School management software</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) Device driver</p>
+                            <p><strong>💡 Explanation:</strong> NCERT lists operating systems, system utilities and device drivers as system software. The other three are application software.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> Anti-virus software is classified by NCERT as a: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Device driver</label>
+                            <label><input type="radio" name="q2" value="b"> (b) System utility</label>
+                            <label><input type="radio" name="q2" value="c"> (c) Programming tool</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Customised software</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (b) System utility</p>
+                            <p><strong>💡 Explanation:</strong> NCERT names anti-virus, disk cleaner and disk compression software as system utilities that are not shipped with the operating system but improve performance.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> Accounting software made for one company&#x27;s needs is: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) General purpose software</label>
+                            <label><input type="radio" name="q3" value="b"> (b) System software</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Customised software</label>
+                            <label><input type="radio" name="q3" value="d"> (d) A device driver</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (c) Customised software</p>
+                            <p><strong>💡 Explanation:</strong> Customised software is tailor-made for a specific organisation or individual. NCERT&#x27;s examples include websites, school management software and accounting software.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Without which software can a computer NOT work? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) Word processor</label>
+                            <label><input type="radio" name="q4" value="b"> (b) Web browser</label>
+                            <label><input type="radio" name="q4" value="c"> (c) Operating system</label>
+                            <label><input type="radio" name="q4" value="d"> (d) Photo editor</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (c) Operating system</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says a computer can work without application software such as a word processor, but it cannot work without system software like the operating system.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> Which is a high-level language? <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Machine language</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Assembly language</label>
+                            <label><input type="radio" name="q5" value="c"> (c) Python</label>
+                            <label><input type="radio" name="q5" value="d"> (d) Binary code</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (c) Python</p>
+                            <p><strong>💡 Explanation:</strong> NCERT gives C++, Java and Python as high-level languages. Machine language and assembly language are low-level and machine dependent.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> A disk defragmentation tool is an example of: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) A system utility</label>
+                            <label><input type="radio" name="q6" value="b"> (b) General purpose software</label>
+                            <label><input type="radio" name="q6" value="c"> (c) A compiler</label>
+                            <label><input type="radio" name="q6" value="d"> (d) Customised software</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (a) A system utility</p>
+                            <p><strong>💡 Explanation:</strong> NCERT gives disk defragmentation, formatting and system restore as system utilities that are shipped with the operating system.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <h3>Is an operating system application software?</h3>
+                    <p>No. NCERT calls the operating system the most basic system software, without which other software cannot work. Application software runs on top of it.</p>
+                    <h3>Is anti-virus system software or application software?</h3>
+                    <p>NCERT classes anti-virus as a system utility, which is a kind of system software. It is one of the utilities that do not come with the operating system but are installed to improve the system.</p>
+                    <h3>Where do compilers fit?</h3>
+                    <p>Compilers, interpreters and assemblers are programming tools, NCERT&#x27;s third category of software alongside system and application software. Their differences are covered in the operating system notes.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://ncert.nic.in/textbook/pdf/kecs101.pdf" rel="noopener">Computer Science, Class XI, Chapter 1: Computer System (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: software and hardware, the three categories of software, system software, programming tools and application software (section 1.7)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="10">
+            <button class="section-header" onclick="toggleSection(10)" aria-expanded="true" aria-controls="section-10">
+                <span class="section-number">🔟</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-10">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="operating-system-types.html">Operating System: Functions and Types</a></li>
+                        <li><a href="file-extensions-list.html">File Extensions and File Types</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="storage-devices.html" class="nav-btn">← Primary and Secondary Memory: RAM vs ROM, Cache, Storage Devices like HDD, SSD and Pen Drive, and the System Bus</a>
+            <a href="index.html" class="nav-btn">↑ Computer Awareness</a>
+            <a href="dbms-basics.html" class="nav-btn">DBMS Basics: File System vs Database, Schema and Instance, Relational Model Terms and the Difference Between Primary Key, Candidate Key and Foreign Key →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
