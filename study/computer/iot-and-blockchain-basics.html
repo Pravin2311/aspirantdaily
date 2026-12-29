@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Technology Basics and the Internet of Things</title>
+    <meta name="description" content="Blockchain technology basics and the Internet of Things from NCERT: decentralised ledgers, blocks, uses, IoT, Web of Things, smart sensors, smart cities and M2M.">
+    <meta name="keywords" content="blockchain technology basics, what is blockchain, internet of things, iot examples, web of things, smart sensor, smart city technology, m2m communication, decentralised ledger">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.aspirantdaily.com/study/computer/iot-and-blockchain-basics.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.aspirantdaily.com/study/computer/iot-and-blockchain-basics.html">
+    <meta property="og:title" content="Blockchain Technology Basics and the Internet of Things">
+    <meta property="og:description" content="Blockchain technology basics and the Internet of Things from NCERT: decentralised ledgers, blocks, uses, IoT, Web of Things, smart sensors, smart cities and M2M.">
+    <meta property="og:image" content="https://www.aspirantdaily.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Blockchain and the Internet of Things for Exams: How a Blockchain Ledger Works, IoT, Web of Things, Smart Sensors, Smart Cities and 5G",
+  "description": "Blockchain technology basics and the Internet of Things from NCERT: decentralised ledgers, blocks, uses, IoT, Web of Things, smart sensors, smart cities and M2M.",
+  "image": "https://www.aspirantdaily.com/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "url": "https://www.aspirantdaily.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "AspirantDaily",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.aspirantdaily.com/icons/icon-512.png"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.aspirantdaily.com/study/computer/iot-and-blockchain-basics.html"
+  },
+  "articleSection": "Computer Awareness",
+  "citation": [
+    "https://ncert.nic.in/textbook/pdf/keip102.pdf",
+    "https://ncert.nic.in/textbook/pdf/lecs111.pdf",
+    "https://ncert.nic.in/textbook/pdf/kecs101.pdf",
+    "https://ncert.nic.in/textbook/pdf/lecs110.pdf"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.aspirantdaily.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Study Notes",
+      "item": "https://www.aspirantdaily.com/study/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Computer Awareness",
+      "item": "https://www.aspirantdaily.com/study/computer/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Blockchain and the Internet of Things for Exams: How a Blockchain Ledger Works, IoT, Web of Things, Smart Sensors, Smart Cities and 5G",
+      "item": "https://www.aspirantdaily.com/study/computer/iot-and-blockchain-basics.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why is a blockchain hard to tamper with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every node keeps a full copy of the ledger, and a new block is added only after all nodes verify the transaction. NCERT says this makes it impossible for a single member to change or alter the data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between IoT and the Web of Things?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IoT connects devices with embedded hardware and software so they can exchange data, but each device may need its own app. The Web of Things uses web services so that all of them can be reached through the web."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=2">
+    <!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-51XLJE4TVH');
+  </script>
+  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+</head>
+<body class="study-page subject-computer">
+    <nav class="study-nav">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Computer Awareness</a>
+            <div class="nav-controls">
+                <button onclick="toggleAllSections()" class="btn-secondary">Expand/Collapse All</button>
+                <button onclick="window.print()" class="btn-primary">📄 Print/Save PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> / <a href="../index.html">Study Notes</a> / <a href="index.html">Computer Awareness</a> / <span>Blockchain and the Internet of Things for Exams: How a Blockchain Ledger Works, IoT, Web of Things, Smart Sensors, Smart Cities and 5G</span>
+            </div>
+            <h1>Blockchain and the Internet of Things for Exams: How a Blockchain Ledger Works, IoT, Web of Things, Smart Sensors, Smart Cities and 5G</h1>
+            <p class="page-subtitle">Blockchain: decentralised, shared, append-only ledger • Each node keeps a full copy • Best-known use: digital currency • IoT: devices with embedded hardware and software that exchange data • Accelerometer and gyroscope • 5G for IoT and M2M</p>
+            <div class="page-meta">
+                <span class="badge badge-secondary">SSC</span>
+                <span class="badge badge-secondary">Banking</span>
+                <span class="badge badge-secondary">📅 Last updated: 2026-12-29</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="study-section collapsible" data-section="1">
+            <button class="section-header" onclick="toggleSection(1)" aria-expanded="true" aria-controls="section-1">
+                <span class="section-number">1️⃣</span>
+                <span class="section-title">Why Blockchain Was Needed</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-1">
+                <div class="content-box">
+<p>Most digital transactions are stored in a <strong>centralised database</strong>, and each transaction updates that one database in turn. NCERT notes that this is how ticket booking websites and banks operate. Because all the data sits in one central location, it can be hacked or lost.</p>
+<p>A <strong>blockchain</strong> takes the opposite approach. It works on a <strong>decentralised and shared database</strong>, where every participating computer has its own copy. NCERT defines it as a system that allows a group of connected computers to maintain a single updated and secure ledger.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="2">
+            <button class="section-header" onclick="toggleSection(2)" aria-expanded="true" aria-controls="section-2">
+                <span class="section-number">2️⃣</span>
+                <span class="section-title">How a Blockchain Works</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-2">
+                <div class="content-box">
+<p>A <strong>block</strong> can be thought of as a secured chunk of data, or a valid transaction. Each block has data called its <strong>header</strong>, visible to every other node, while only the owner can access the block's private data. Blocks linked one after another form the chain.</p>
+<ol>
+<li>Someone requests a transaction.</li>
+<li>The request is broadcast to all nodes in the network.</li>
+<li>If every node verifies it, the block is added to the existing chain.</li>
+<li>The transaction is complete.</li>
+</ol>
+<p>Each node receives a <strong>full copy</strong> of the database. The ledger is <strong>append-only</strong> and open, and it is updated only after all the nodes in the network authenticate the transaction. Because every member keeps a copy, no single member can change or alter the data. This is the source of blockchain's security.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Feature</th><th>Centralised database</th><th>Blockchain</th></tr></thead>
+<tbody>
+<tr><td>Where data is kept</td><td>One central location</td><td>A full copy on every node</td></tr>
+<tr><td>How updates happen</td><td>Transactions update the database one by one</td><td>Added only after all nodes authenticate the transaction</td></tr>
+<tr><td>Main risk or strength</td><td>Data can be hacked or lost</td><td>No single member can alter the data</td></tr>
+<tr><td>Examples in NCERT</td><td>Ticket booking websites, banks</td><td>Digital currency</td></tr>
+</tbody></table></div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="3">
+            <button class="section-header" onclick="toggleSection(3)" aria-expanded="true" aria-controls="section-3">
+                <span class="section-number">3️⃣</span>
+                <span class="section-title">Where Blockchain Is Used</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-3">
+                <div class="content-box">
+<p>NCERT says the most popular application of blockchain is <strong>digital currency</strong>. Because it is decentralised, open and secure, blockchain is also seen as a way to bring transparency, accountability and efficiency to business and to governance.</p>
+<ul>
+<li><strong>Healthcare:</strong> better data sharing between providers, for more accurate diagnosis and more effective treatment.</li>
+<li><strong>Land records:</strong> avoiding disputes over land ownership claims and encroachments.</li>
+<li><strong>Voting:</strong> preventing vote alterations, since everything is stored in the ledger, making voting more transparent and authentic.</li>
+<li><strong>Other sectors:</strong> banking, media, telecom, travel and hospitality.</li>
+</ul>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="4">
+            <button class="section-header" onclick="toggleSection(4)" aria-expanded="true" aria-controls="section-4">
+                <span class="section-number">4️⃣</span>
+                <span class="section-title">The Internet of Things (IoT)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-4">
+                <div class="content-box">
+<p>NCERT defines the <strong>Internet of Things</strong> as a network of devices that have embedded hardware and software to communicate, meaning connect and exchange data, with other devices on the same network.</p>
+<p>Many household devices already contain microcontrollers and software, but they work in isolation and need a lot of human input. IoT brings them together into an intelligent network of things. If a microwave oven, air conditioner, door lock or CCTV camera can connect to the Internet, it can be controlled remotely from a smartphone. NCERT's Class XII chapter treats controlling home appliances this way as an example of <strong>simplex</strong> communication. Smart appliances are joining the IoT by using artificial intelligence, alongside wearables such as smart watches, lenses, headbands and headphones.</p>
+<p>One problem with IoT is that reaching n different devices may need n different apps. The <strong>Web of Things (WoT)</strong> solves this by using web services to connect anything in the physical world, paving the way for smart homes, smart offices and smart cities.</p>
+<p>NCERT's Class XII networking chapter notes that smart appliances such as TVs, air conditioners, refrigerators, fans and lights can communicate through a network, and the list keeps growing, from drones and vehicles to door locks and security cameras.</p>
+<p>The same textbook expects <strong>5G</strong> to be a milestone for IoT and for <strong>machine-to-machine (M2M)</strong> communication, the direct wired or wireless communication between devices. 5G is expected to move data in Gbps, much faster than 4G, and to support connected vehicles and the Internet of Things.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="5">
+            <button class="section-header" onclick="toggleSection(5)" aria-expanded="true" aria-controls="section-5">
+                <span class="section-number">5️⃣</span>
+                <span class="section-title">Sensors and Smart Cities</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-5">
+                <div class="content-box">
+<p>Sensors make IoT possible. When you turn your phone sideways, two sensors change the display: the <strong>accelerometer</strong> detects the phone's orientation, and the <strong>gyroscope</strong> tracks the rotation or twist of your hand. NCERT says the evolution of smart electronic sensors is contributing in a large way to the evolution of IoT.</p>
+<p>A <strong>smart sensor</strong> takes input from the physical environment and uses built-in computing resources. When it detects a specific input, it performs predefined functions and processes the data before passing it on.</p>
+<p>Cities face growing problems in managing land, water, waste, air pollution, health and sanitation, traffic and public safety. A <strong>smart city</strong> uses computer and communication technology, with IoT and WoT, to manage and distribute resources efficiently. NCERT gives three examples.</p>
+<ul>
+<li><strong>Smart building:</strong> sensors detect earthquake tremors and warn nearby buildings.</li>
+<li><strong>Smart bridge:</strong> wireless sensors detect a loose bolt, cable or crack and alert the authorities by SMS.</li>
+<li><strong>Smart tunnel:</strong> wireless sensors detect leakage or congestion and send the data to a central computer for analysis.</li>
+</ul>
+<p>The aim is for every part of city life to work in unison: transport, power plants, water supply, waste management, law enforcement, information systems, schools, libraries and hospitals, so that city operations and services run as efficiently as possible.</p>
+<p>For related emerging technologies, see <a href="cloud-computing-types.html">cloud computing types</a> and <a href="artificial-intelligence-basics.html">artificial intelligence basics</a>.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="6">
+            <button class="section-header" onclick="toggleSection(6)" aria-expanded="true" aria-controls="section-6">
+                <span class="section-number">6️⃣</span>
+                <span class="section-title">Practice Questions (8)</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-6">
+                <div class="content-box">
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q1.</strong> Blockchain technology works on the concept of a: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q1" value="a"> (a) Centralised database</label>
+                            <label><input type="radio" name="q1" value="b"> (b) Decentralised, shared database</label>
+                            <label><input type="radio" name="q1" value="c"> (c) Single private server</label>
+                            <label><input type="radio" name="q1" value="d"> (d) Paper ledger</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q1">
+                            <p><strong>✅ Answer:</strong> (b) Decentralised, shared database</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says blockchain works on a decentralised and shared database where each computer has a copy of the database.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q1')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q2.</strong> When is a blockchain ledger updated? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q2" value="a"> (a) Whenever any one member edits it</label>
+                            <label><input type="radio" name="q2" value="b"> (b) Once a day by the bank</label>
+                            <label><input type="radio" name="q2" value="c"> (c) Only after all nodes authenticate the transaction</label>
+                            <label><input type="radio" name="q2" value="d"> (d) Only when the owner approves</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q2">
+                            <p><strong>✅ Answer:</strong> (c) Only after all nodes authenticate the transaction</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says the append-only open ledger is updated only after all the nodes within the network authenticate the transaction.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q2')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q3.</strong> The most popular application of blockchain technology, according to NCERT, is: <span class="badge badge-secondary">easy</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q3" value="a"> (a) Digital currency</label>
+                            <label><input type="radio" name="q3" value="b"> (b) Email</label>
+                            <label><input type="radio" name="q3" value="c"> (c) Video streaming</label>
+                            <label><input type="radio" name="q3" value="d"> (d) Word processing</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q3">
+                            <p><strong>✅ Answer:</strong> (a) Digital currency</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says the most popular application of blockchain is in digital currency, with uses also seen in healthcare, land records and voting.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q3')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q4.</strong> Which part of a block is visible to every node in the network? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q4" value="a"> (a) The private data</label>
+                            <label><input type="radio" name="q4" value="b"> (b) The owner&#x27;s password</label>
+                            <label><input type="radio" name="q4" value="c"> (c) The whole database</label>
+                            <label><input type="radio" name="q4" value="d"> (d) The header</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q4">
+                            <p><strong>✅ Answer:</strong> (d) The header</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says each block has data called its header, visible to every other node, while only the owner can access the block&#x27;s private data.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q4')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q5.</strong> Which sensor in a phone detects its orientation? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q5" value="a"> (a) Gyroscope</label>
+                            <label><input type="radio" name="q5" value="b"> (b) Accelerometer</label>
+                            <label><input type="radio" name="q5" value="c"> (c) Barometer</label>
+                            <label><input type="radio" name="q5" value="d"> (d) Proximity sensor</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q5">
+                            <p><strong>✅ Answer:</strong> (b) Accelerometer</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says the accelerometer detects the phone&#x27;s orientation, while the gyroscope tracks rotation or twist of the hand.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q5')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q6.</strong> Which technology uses web services to connect anything in the physical world through one interface? <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q6" value="a"> (a) Web of Things</label>
+                            <label><input type="radio" name="q6" value="b"> (b) Grid computing</label>
+                            <label><input type="radio" name="q6" value="c"> (c) Blockchain</label>
+                            <label><input type="radio" name="q6" value="d"> (d) Bluetooth</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q6">
+                            <p><strong>✅ Answer:</strong> (a) Web of Things</p>
+                            <p><strong>💡 Explanation:</strong> NCERT says the Web of Things allows web services to connect anything in the physical world, instead of one app per device.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q6')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q7.</strong> Direct communication between devices, expected to grow with 5G, is called: <span class="badge badge-secondary">medium</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q7" value="a"> (a) P2P</label>
+                            <label><input type="radio" name="q7" value="b"> (b) B2C</label>
+                            <label><input type="radio" name="q7" value="c"> (c) M2M</label>
+                            <label><input type="radio" name="q7" value="d"> (d) LAN</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q7">
+                            <p><strong>✅ Answer:</strong> (c) M2M</p>
+                            <p><strong>💡 Explanation:</strong> NCERT defines machine-to-machine (M2M) as direct wired or wireless communication between devices, and expects 5G to be a milestone for it.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q7')">Show Answer</button>
+                    </div>
+                    <div class="mcq-item">
+                        <p class="mcq-question"><strong>Q8.</strong> Controlling a fan at home from your office through IoT is an example of which communication mode? <span class="badge badge-secondary">hard</span></p>
+                        <div class="mcq-options">
+                            <label><input type="radio" name="q8" value="a"> (a) Half-duplex</label>
+                            <label><input type="radio" name="q8" value="b"> (b) Full-duplex</label>
+                            <label><input type="radio" name="q8" value="c"> (c) Packet switching</label>
+                            <label><input type="radio" name="q8" value="d"> (d) Simplex</label>
+                        </div>
+                        <div class="mcq-answer" id="answer-q8">
+                            <p><strong>✅ Answer:</strong> (d) Simplex</p>
+                            <p><strong>💡 Explanation:</strong> NCERT gives controlling home appliances through IoT as an example of simplex, or one-way, communication.</p>
+                        </div>
+                        <button class="btn-show-answer" onclick="showAnswer('q8')">Show Answer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="7">
+            <button class="section-header" onclick="toggleSection(7)" aria-expanded="true" aria-controls="section-7">
+                <span class="section-number">7️⃣</span>
+                <span class="section-title">Frequently Asked Questions</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-7">
+                <div class="content-box">
+                    <h3>Why is a blockchain hard to tamper with?</h3>
+                    <p>Every node keeps a full copy of the ledger, and a new block is added only after all nodes verify the transaction. NCERT says this makes it impossible for a single member to change or alter the data.</p>
+                    <h3>What is the difference between IoT and the Web of Things?</h3>
+                    <p>IoT connects devices with embedded hardware and software so they can exchange data, but each device may need its own app. The Web of Things uses web services so that all of them can be reached through the web.</p>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="8">
+            <button class="section-header" onclick="toggleSection(8)" aria-expanded="true" aria-controls="section-8">
+                <span class="section-number">8️⃣</span>
+                <span class="section-title">Sources and Review</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-8">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="https://ncert.nic.in/textbook/pdf/keip102.pdf" rel="noopener">Informatics Practices, Class XI, Chapter 2: Emerging Trends (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: the Internet of Things, Web of Things, sensors, smart cities and blockchains (sections 2.4 and 2.7)..</li>
+                        <li><a href="https://ncert.nic.in/textbook/pdf/lecs111.pdf" rel="noopener">Computer Science, Class XII, Chapter 11: Data Communication (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: IoT as simplex communication and 5G with machine-to-machine communication (sections 11.4 and 11.7)..</li>
+                        <li><a href="https://ncert.nic.in/textbook/pdf/kecs101.pdf" rel="noopener">Computer Science, Class XI, Chapter 1: Computer System (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: wearables and smart appliances joining the IoT (section 1.1)..</li>
+                        <li><a href="https://ncert.nic.in/textbook/pdf/lecs110.pdf" rel="noopener">Computer Science, Class XII, Chapter 10: Computer Networks (Reprint 2026-27)</a>, NCERT (accessed 2026-12-29). Used for: smart devices joining the Internet (section 10.7)..</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <p><strong>How this page was prepared.</strong> Drafted with AI assistance (Claude (Anthropic AI model)) from the sources listed above. Automated checks also covered structure, internal links and duplicate text. Software checks cannot confirm facts. </p>
+                        <p>Found an error? <a href="../../contact.html">Report it</a> and we will correct the page.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="study-section collapsible" data-section="9">
+            <button class="section-header" onclick="toggleSection(9)" aria-expanded="true" aria-controls="section-9">
+                <span class="section-number">9️⃣</span>
+                <span class="section-title">Related Pages</span>
+                <span class="toggle-icon">▼</span>
+            </button>
+            <div class="section-content" id="section-9">
+                <div class="content-box">
+                    <ul class="bullet-list">
+                        <li><a href="../science-tech/computer-and-it-fundamentals.html">💻 Computer &amp; IT Fundamentals</a></li>
+                        <li><a href="internet-terms.html">Internet Terms: URL, DNS, ISP, Browser and Cookies</a></li>
+                        <li><a href="email-terms.html">Email Terms: CC, BCC, Attachments and Spam</a></li>
+                        <li><a href="cloud-computing-types.html">Cloud Computing: IaaS, PaaS, SaaS</a></li>
+                        <li><a href="artificial-intelligence-basics.html">AI, Machine Learning and Generative AI Basics</a></li>
+                        <li><a href="upi-and-digital-payment-systems.html">UPI, IMPS, NEFT and RTGS Compared</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="windows-keyboard-shortcuts.html" class="nav-btn">← Windows Keyboard Shortcuts: Windows Key Combinations, Alt and Ctrl Shortcuts, File Explorer and Screenshot Keys</a>
+            <a href="index.html" class="nav-btn">Computer Awareness →</a>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <p>Subject: Computer Awareness | Sources are listed on this page. <a href="../../contact.html">Report an error</a>.</p>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+</body>
+</html>
