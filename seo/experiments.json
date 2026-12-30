@@ -4653,8 +4653,31 @@
     "evaluate_after": "2027-01-27",
     "status": "running",
     "baseline": "GSC 28 days to 2026-12-25 (seo/data/2026-12-28/snapshot-api.json): south-indian-dynasties 1154 impr pos 8.0 5 clicks; western-vs-eastern-ghats 668 / 12.7 / 1; koppen 307 / 16.2 / 0; indian-forest-types 304 / 11.3 / 0; real-vs-nominal-gdp 265 / 14.4 / 0; tropical-vs-temperate 173 / 17.7 / 0; election-of-president 127 / 18.3 / 1; speaker-of-lok-sabha 69 / 17.6 / 0.",
-    "confounders": "Batches paused since 2026-12-29. Same-week homepage links (a3305a0) point to none of these eight. Seasonal exam traffic in January.",
+    "confounders": "Batches paused 2026-12-29 to 2026-12-30; batch 122 (03d0313) added 6 history and 2 quant pages on 12-30. Their pipeline nav edits to held pages were reverted before commit; south-indian-dynasties was held and not touched. Same-week homepage links (a3305a0) point to none of these eight. Seasonal exam traffic in January.",
     "next_action": "After 2027-01-27: compare CTR and position per page with the baseline; keep titles that gained, revert any that lost clicks.",
+    "holds_back": true
+  },
+  {
+    "id": "2026-12-30-history-quant-lookup-batch",
+    "date": "2026-12-30",
+    "commits": [
+      "03d0313"
+    ],
+    "pages_regex": "^/study/(history/(mughal-emperors-timeline|three-battles-of-panipat|delhi-sultanate-rulers-list|north-indian-dynasties-list|governor-generals-and-viceroys-reforms|congress-sessions-and-presidents)|quant/(square-root-and-cube-root-table|multiplication-tables-1-to-30))\\.html$",
+    "change": "Batch 122, the first new pages after the 12-29 pause: 6 history lookup lists (Mughal emperors, Panipat battles, Sultanate rulers, North Indian dynasties, Governors-General and Viceroys, Congress sessions) and 2 quant tables (square/cube roots 1-50, tables 1-30). Linked only from the history and quant hubs.",
+    "hypothesis": "Lookup and list pages are what this site ranks for (squares table, trig table, south-indian-dynasties at positions 6-9). A small batch is crawled and indexed within 4 weeks, unlike the ~100-pages-a-week batches of November and December, and each page reaches 100+ impressions in 8 weeks.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "indexed",
+      "position",
+      "clicks"
+    ],
+    "window_days": 28,
+    "evaluate_after": "2027-02-24",
+    "status": "running",
+    "baseline": "New pages, 0 impressions. Reference: GSC 90 days to 2026-12-27, history 208 and quant 204 impressions per page with impressions.",
+    "confounders": "Seasonal exam traffic in January; the bot guard (12-30) lowers GA4 counts but not GSC.",
+    "next_action": "On 2027-01-20 check URL Inspection for all 8; if most are indexed, start the next small batch. On 2027-02-24 compare impressions per page with the history and quant averages.",
     "holds_back": true
   }
 ]
