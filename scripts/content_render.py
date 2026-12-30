@@ -12,6 +12,7 @@ import os
 import re
 
 from content_lib import NEW_HUBS, ROOT
+from fix_bot_guard import GUARD as BOT_GUARD
 from content_validate import parse_draft, resolve_link
 from seo_lib import HOST
 
@@ -29,14 +30,7 @@ HEAD_TAGS = """    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
     <link rel="stylesheet" href="{styles}">
     <!-- Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){{dataLayer.push(arguments);}}
-    gtag('js', new Date());
-    gtag('config', 'G-51XLJE4TVH');
-  </script>
-  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){{if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);}})();</script>"""
+""" + BOT_GUARD.replace("{", "{{").replace("}", "}}")
 ANALYTICS_RE = re.compile(r"    <!-- Analytics -->.*?crossorigin=\"anonymous\"></script>", re.S)
 
 

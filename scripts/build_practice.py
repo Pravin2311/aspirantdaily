@@ -14,6 +14,7 @@ import os
 import sys
 
 from seo_lib import HOST, ROOT
+from fix_bot_guard import GUARD as BOT_GUARD
 
 OUT = "practice"
 # slug, data file, short name, h1, intro, related notes (path, label)
@@ -151,14 +152,7 @@ def head(title, desc, url, schemas, extra=""):
 {chr(10).join(ld(s) for s in schemas)}
 {extra}
   <!-- Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){{dataLayer.push(arguments);}}
-    gtag('js', new Date());
-    gtag('config', 'G-51XLJE4TVH');
-  </script>
-  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){{if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);}})();</script>
+{BOT_GUARD}
 </head>
 
 <body>

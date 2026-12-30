@@ -621,14 +621,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=optional" rel="stylesheet">
     <link rel="stylesheet" href="/styles.css?v=2">
     <!-- Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-51XLJE4TVH');
-  </script>
-  <script>/* AdSense only on the production host (not localhost or preview deployments) */(function(){if(location.hostname!=="www.aspirantdaily.com")return;var a=document.createElement("script");a.async=true;a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327";a.crossOrigin="anonymous";document.head.appendChild(a);var b=document.createElement("script");b.src="/ads.js";document.head.appendChild(b);})();</script>
+  <script>/* bot-guard: GA4 and AdSense load on the first real interaction, never for automated browsers. See scripts/fix_bot_guard.py */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){if(navigator.webdriver)return;var done=false,ev=["scroll","wheel","keydown","pointerdown","pointermove","touchstart"];function add(src,cors){var s=document.createElement("script");s.async=true;s.src=src;if(cors)s.crossOrigin="anonymous";document.head.appendChild(s);}function go(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,go,{passive:true});});gtag("js",new Date());gtag("config","G-51XLJE4TVH");add("https://www.googletagmanager.com/gtag/js?id=G-51XLJE4TVH");if(location.hostname!=="www.aspirantdaily.com")return;add("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327",true);add("/ads.js");}ev.forEach(function(e){addEventListener(e,go,{passive:true});});})();</script>
 </head>
 <body class="study-page subject-quant">
     <nav class="study-nav">
