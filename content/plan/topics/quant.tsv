@@ -149,3 +149,5 @@ handshakes-and-diagonals | Handshakes, Diagonals and Matches: Counting Problems 
 circular-permutations | Circular Permutations | probability | method | B | circular permutation formula | Arrange around a circle with and without reflection | ORIG | P3
 probability-balls-in-bag | Probability with Balls in a Bag | probability | method | S B | probability of drawing balls from bag | Compute with and without replacement | ORIG | P2
 quadratic-word-problems | Quadratic Equation Word Problems | algebra | method | S | quadratic equation word problems | Form and solve quadratics from word problems | ORIG | P3
+square-root-and-cube-root-table | Square Roots 1 to 50 and Cube Roots of Perfect Cubes Table | arithmetic-basics | method | S B R | square root 1 to 50 | Read square roots of 1 to 50 to three decimals and recognise perfect cube roots to 30 | ORIG | P1
+multiplication-tables-1-to-30 | Multiplication Tables 1 to 30 with Tricks | arithmetic-basics | method | S B R | tables 1 to 30 | Recall tables 1 to 30 and use the 11, 12-19 and 25 tricks to multiply mentally | ORIG | P1
