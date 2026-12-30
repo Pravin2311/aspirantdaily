@@ -4611,5 +4611,27 @@
     "confounders": "Batches paused the same day, so fewer new pages compete for crawl. Google's December updates and exam-season demand (SSC CGL, bank results). Seven pages have content changes and thirteen only title changes, so the two cannot be told apart with 20 pages; title-only vs content can be compared roughly as two groups. No held-out control group.",
     "next_action": "After 2027-01-26: compare clicks and CTR against the pre-period and the site trend, and the content group against the title-only group.",
     "holds_back": true
+  },
+  {
+    "id": "2026-12-30-crawled-not-indexed-improve",
+    "date": "2026-12-30",
+    "commits": [
+      "7924392"
+    ],
+    "pages_regex": "^/study/(history/(harappan-sites-and-findings|gautama-buddha-life-and-teachings|bhakti-movement-saints|sufi-silsilas)|geography/peninsular-rivers|science-tech/(diseases-and-pathogens|genetics-mendels-laws))\\.html$",
+    "change": "Seven pages Google crawled on 2026-11-06 and left 'Crawled - currently not indexed' gained NCERT-sourced sections (+200 to +470 words each), three FAQs, three to five MCQs and new descriptions.",
+    "hypothesis": "Pages that add material their broader sibling pages lack will be judged worth indexing on the next crawl.",
+    "metric": "indexed",
+    "secondary_metrics": [
+      "impressions",
+      "clicks",
+      "position"
+    ],
+    "window_days": 28,
+    "evaluate_after": "2027-01-27",
+    "status": "running",
+    "confounders": "Batches paused since 2026-12-29, so crawl budget is spread over fewer new URLs. Indexing request in Search Console is up to the owner; if made, note the date.",
+    "next_action": "After 2027-01-27: re-inspect the seven URLs; compare with the four current-affairs pages updated on 2026-12-29 and the still-unchanged Aditya-L1 and deepfake pages.",
+    "holds_back": true
   }
 ]
